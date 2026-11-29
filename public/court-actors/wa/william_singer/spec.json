@@ -29,27 +29,27 @@
     "actor_bucket_key": "wiliam singer|WA"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-cp3hqnjq/New Final Post and Capcut template/export/william_singer/image_1080.png",
+    "path": "/tmp/swm-share-pages-ysxbkdhl/New Final Post and Capcut template/export/william_singer/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "families_approved": 91,
-    "total_submissions": 163,
-    "avg_financial_loss": 306992.54,
-    "avg_months_lost": 30.4,
+    "total_submissions": 164,
+    "avg_financial_loss": 305104.1,
+    "avg_months_lost": 30.7,
     "_source_table": "movement_stats_by_state",
     "_match_value": "WA",
-    "state_family_count": 163,
-    "median_financial_loss": 126700,
-    "median_burden_sample_size": 89,
+    "state_family_count": 164,
+    "median_financial_loss": 125850,
+    "median_burden_sample_size": 90,
     "median_months_lost": 18,
-    "pro_se_pct": 58.9,
-    "pro_se_count": 96,
-    "_pdf_state_family_count": 163,
+    "pro_se_pct": 59.1,
+    "pro_se_count": 97,
+    "_pdf_state_family_count": 164,
     "_stats_source": "scripts/pdf/state_stats_for_share.py"
   },
-  "movement_total": 6675,
+  "movement_total": 6801,
   "supabase": {
     "report_count": 6,
     "actor_report_count": 6,
