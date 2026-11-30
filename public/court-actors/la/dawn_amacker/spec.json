@@ -9,19 +9,15 @@
     "role": "Judge",
     "court": "St Tammany/Washington Parish",
     "county": "St Tammany Parish",
-    "court_or_county": "St Tammany Parish",
+    "court_or_county": null,
     "state": "LA",
     "state_abbr": "LA",
-    "mention_count": 3,
+    "mention_count": null,
     "family_count": 2,
     "public_family_count": 2,
     "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 3,
-    "supabase_row_ids": [
-      "9bce5973-e82a-4a43-9aeb-c3d6ec1455c7",
-      "d19f8709-780a-403c-b4db-4577dd6904be",
-      "1dcc7d95-7faa-4621-bae7-d4bd97aadbd6"
-    ],
+    "actor_report_count": null,
+    "supabase_row_ids": null,
     "actor_row_id": null,
     "actor_bucket_key": "dawn amacker|LA"
   },
@@ -32,45 +28,33 @@
   },
   "state_stats": {
     "families_approved": 45,
-    "total_submissions": 79,
-    "avg_financial_loss": 165628.76,
+    "total_submissions": 80,
+    "avg_financial_loss": 168190.86,
     "avg_months_lost": 37.5,
     "_source_table": "movement_stats_by_state",
     "_match_value": "LA",
-    "state_family_count": 79,
-    "median_financial_loss": 181548,
-    "median_burden_sample_size": 38,
+    "state_family_count": 80,
+    "median_financial_loss": 185300,
+    "median_burden_sample_size": 39,
     "median_months_lost": 24,
-    "pro_se_pct": 55.7,
+    "pro_se_pct": 55.0,
     "pro_se_count": 44,
-    "_pdf_state_family_count": 79,
+    "_pdf_state_family_count": 80,
     "_stats_source": "scripts/pdf/state_stats_for_share.py"
   },
-  "movement_total": 6801,
+  "movement_total": 6818,
   "supabase": {
-    "report_count": 3,
-    "actor_report_count": 3,
+    "report_count": null,
+    "actor_report_count": null,
     "family_count": 2,
-    "family_reports": [
-      {
-        "body": "The last time I saw my daughters was on their first day of preschool and kindergarten, my ex (a bailiff) filed an unjust emergency order. They are now 21 years old and 22 years old.",
-        "state": "LA",
-        "county": "St Tammany",
-        "row_id": "1cea3853-eaf8-4608-b527-7e304e74dc20"
-      }
-    ],
-    "public_comments": [
-      {
-        "comment_text": "Denied all submissions of my ex husband’s history of domestic violence and child neglect, my ex was a bailiff at the time.",
-        "author": "Anonymous parent",
-        "source": "scripts/pdf/lib_supabase_rows.py",
-        "court_or_county": "St Tammany Parish"
-      }
-    ]
+    "family_reports": [],
+    "public_comments": []
   },
   "export_dir": "New Final Post and Capcut template/export/dawn_amacker",
   "unresolved": [
-    "public_family_count_api: no actors returned for state='LA'"
+    "court_actors: no rows match name~'Judge Patrice Oppeheim and Judge Dawn Amacker' state='LA'",
+    "public_family_count_api: no actors returned for state='LA'",
+    "pdf_public_actor: no 'Judge Patrice Oppeheim and Judge Dawn Amacker' in cache for LA"
   ],
   "guardrails": {
     "voice": "families reported / submitted / alleged — never 'this person did X'",
@@ -88,16 +72,7 @@
     "draft_only": true
   },
   "render": {
-    "selected_quotes": [
-      {
-        "body": "Denied all submissions of my ex husband’s history of domestic violence and child neglect, my ex was a bailiff at the time.",
-        "kind": "comment"
-      },
-      {
-        "body": "The last time I saw my daughters was on their first day of preschool and kindergarten, my ex (a bailiff) filed an unjust emergency order. They are now 21 years old and 22 years old.",
-        "kind": "family_report"
-      }
-    ],
+    "selected_quotes": [],
     "quote_page_count": 1
   },
   "cta": "STANDWITHMEG.COM ↗"

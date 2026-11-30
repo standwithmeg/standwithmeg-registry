@@ -1,0 +1,102 @@
+{
+  "schema_version": 2,
+  "actor": {
+    "slug": "patrice_patti_oppenheim",
+    "display_name": "Patrice “Patti” Oppenheim",
+    "title": "",
+    "first_name": "Patrice “Patti”",
+    "last_name": "Oppenheim",
+    "role": "Judge",
+    "court": "St Tammany",
+    "county": "St Tammany 22nd JDC Louisiana",
+    "court_or_county": "St Tammany",
+    "state": "LA",
+    "state_abbr": "LA",
+    "mention_count": 1,
+    "family_count": 1,
+    "public_family_count": 1,
+    "public_family_count_source": "local_resolver_fallback",
+    "actor_report_count": 1,
+    "supabase_row_ids": [
+      "02702887-2247-419c-bc34-7f2b0648e081"
+    ],
+    "actor_row_id": null,
+    "actor_bucket_key": "patrice “pati” openheim|LA"
+  },
+  "photo": {
+    "path": null,
+    "exists": false,
+    "policy": "covers_only"
+  },
+  "state_stats": {
+    "families_approved": 45,
+    "total_submissions": 80,
+    "avg_financial_loss": 168190.86,
+    "avg_months_lost": 37.5,
+    "_source_table": "movement_stats_by_state",
+    "_match_value": "LA",
+    "state_family_count": 80,
+    "median_financial_loss": 185300,
+    "median_burden_sample_size": 39,
+    "median_months_lost": 24,
+    "pro_se_pct": 55.0,
+    "pro_se_count": 44,
+    "_pdf_state_family_count": 80,
+    "_stats_source": "scripts/pdf/state_stats_for_share.py"
+  },
+  "movement_total": 6818,
+  "supabase": {
+    "report_count": 1,
+    "actor_report_count": 1,
+    "family_count": 1,
+    "family_reports": [
+      {
+        "body": "Family court has ruined my life!",
+        "state": "LA",
+        "county": "Washington Parish",
+        "row_id": "12ce8be0-ca72-4f8d-82c3-300e285bd623"
+      }
+    ],
+    "public_comments": [
+      {
+        "comment_text": "Ruled off hearsay alone that resulted in me loosing custody of my daughter.",
+        "author": "Anonymous parent",
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": ""
+      }
+    ]
+  },
+  "export_dir": "New Final Post and Capcut template/export/patrice_patti_oppenheim",
+  "unresolved": [
+    "public_family_count_api: no actors returned for state='LA'"
+  ],
+  "guardrails": {
+    "voice": "families reported / submitted / alleged — never 'this person did X'",
+    "footer": "Family-reported submissions.",
+    "strike_through_reserved_for": [
+      "isolated",
+      "dismissed",
+      "ignored"
+    ],
+    "no_minors": true,
+    "no_case_numbers": true
+  },
+  "public_share": {
+    "recommended_route": "/court-actors/la/patrice_patti_oppenheim/share.html",
+    "draft_only": true
+  },
+  "render": {
+    "selected_quotes": [
+      {
+        "body": "Ruled off hearsay alone that resulted in me loosing custody of my daughter.",
+        "kind": "comment"
+      },
+      {
+        "body": "Family court has ruined my life!",
+        "kind": "family_report"
+      }
+    ],
+    "quote_page_count": 1
+  },
+  "cta": "STANDWITHMEG.COM ↗"
+}

@@ -1,0 +1,102 @@
+{
+  "schema_version": 2,
+  "actor": {
+    "slug": "richard_stebbins",
+    "display_name": "Richard Stebbins",
+    "title": "",
+    "first_name": "Richard",
+    "last_name": "Stebbins",
+    "role": "Court Clerk / Court Staff",
+    "court": "Referee in Hennepin county MN",
+    "county": "Hennepin",
+    "court_or_county": "Referee in Hennepin county MN",
+    "state": "MN",
+    "state_abbr": "MN",
+    "mention_count": 1,
+    "family_count": 1,
+    "public_family_count": 1,
+    "public_family_count_source": "local_resolver_fallback",
+    "actor_report_count": 1,
+    "supabase_row_ids": [
+      "71004484-c32f-48ed-a052-230aed8c480e"
+    ],
+    "actor_row_id": null,
+    "actor_bucket_key": "richard stebins|MN"
+  },
+  "photo": {
+    "path": null,
+    "exists": false,
+    "policy": "covers_only"
+  },
+  "state_stats": {
+    "families_approved": 57,
+    "total_submissions": 97,
+    "avg_financial_loss": 132258.7,
+    "avg_months_lost": 31.1,
+    "_source_table": "movement_stats_by_state",
+    "_match_value": "MN",
+    "state_family_count": 97,
+    "median_financial_loss": 88650,
+    "median_burden_sample_size": 39,
+    "median_months_lost": 18,
+    "pro_se_pct": 55.7,
+    "pro_se_count": 54,
+    "_pdf_state_family_count": 97,
+    "_stats_source": "scripts/pdf/state_stats_for_share.py"
+  },
+  "movement_total": 6818,
+  "supabase": {
+    "report_count": 1,
+    "actor_report_count": 1,
+    "family_count": 1,
+    "family_reports": [
+      {
+        "body": "This poor excuse of a family justice system costed me my life, literally. My daughter and son are my life and the very reason I breathe, but because of a bias referee and myself not being very knowledgeable when it came to representing myself in family court, I was literally prayed upon. I thought the truth would set me free and I jumped through every hoop I was asked to and not asked to do and I proved everything my exhusband was alleging against me as false and still I lost my kids not all at once, it started little by little and eventually nothing.",
+        "state": "MN",
+        "county": "Hennepin",
+        "row_id": "0081d25f-f287-490a-99e1-d9ccb79093dd"
+      }
+    ],
+    "public_comments": [
+      {
+        "comment_text": "For the 2 months that my ex husband and I both didn’t have attorneys at the very beginning, Richard Stebbins was totally on my side, but the minute my exhusband retained his attorney Marc Kurzman, our referee Richard Stebbins was totally against me. I tried entering evidence that my ex husbands lawyer was in trouble with the bar of lawyers for frauding court documents in the past to prove why I wasn’t understanding a court order that I received and Richard Stebbins refused to allow me to explain or enter my proof he totally shut me down and told me if I tried bringing it up again I would be in trouble. My ex husbands and my initial divorce decree was so badly written that it made no sense. The referee had the order so messed up the there were times I was noted as the petitioner and my exhusband noted as the respondent and then other pages I would be the respondent and my exhusband the petitioner with the way the original divorce decree was written honestly my children’s custody could have went to either myself or my exhusband but when we went back to court the referee Richard Stebbins told and allowed my exhusband attorney Marc Kurzman to “fix” the divorce decree and of coarse my exhusbands attorney is going to word the order into my ex husbands benefit and which he did.",
+        "author": "Anonymous parent",
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Hennepin County family justice center"
+      }
+    ]
+  },
+  "export_dir": "New Final Post and Capcut template/export/richard_stebbins",
+  "unresolved": [
+    "public_family_count_api: no actors returned for state='MN'"
+  ],
+  "guardrails": {
+    "voice": "families reported / submitted / alleged — never 'this person did X'",
+    "footer": "Family-reported submissions.",
+    "strike_through_reserved_for": [
+      "isolated",
+      "dismissed",
+      "ignored"
+    ],
+    "no_minors": true,
+    "no_case_numbers": true
+  },
+  "public_share": {
+    "recommended_route": "/court-actors/mn/richard_stebbins/share.html",
+    "draft_only": true
+  },
+  "render": {
+    "selected_quotes": [
+      {
+        "body": "For the 2 months that my ex husband and I both didn’t have attorneys at the very beginning, Richard Stebbins was totally on my side, but the minute my exhusband retained his attorney Marc Kurzman, our referee Richard Stebbins was totally against me. I tried entering evidence that my ex husbands lawyer was in trouble with the bar of lawyers for frauding court documents in the past to prove why I wasn’t understanding a court order that I received and Richard Stebbins refused to allow me to explain or enter my proof he totally shut me down and told me if I tried bringing it up again I would be in trouble. My ex husbands and my initial divorce decree was so badly written that it made no sense. The referee had the order so messed up the there were times I was noted as the petitioner and my exhusband noted as the respondent and then other pages I would be the respondent and my exhusband the petitioner with the way the original divorce decree was written honestly my children’s custody could have went to either myself or my exhusband but when we went back to court the referee Richard Stebbins told and allowed my exhusband attorney Marc Kurzman to “fix” the divorce decree and of coarse my exhusbands attorney is going to word the order into my ex husbands benefit and which he did.",
+        "kind": "comment"
+      },
+      {
+        "body": "This poor excuse of a family justice system costed me my life, literally. My daughter and son are my life and the very reason I breathe, but because of a bias referee and myself not being very knowledgeable when it came to representing myself in family court, I was literally prayed upon. I thought the truth would set me free and I jumped through every hoop I was asked to and not asked to do and I proved everything my exhusband was alleging against me as false and still I lost my kids not all at once, it started little by little and eventually nothing.",
+        "kind": "family_report"
+      }
+    ],
+    "quote_page_count": 4
+  },
+  "cta": "STANDWITHMEG.COM ↗"
+}

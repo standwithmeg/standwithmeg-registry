@@ -27,27 +27,27 @@
     "actor_bucket_key": "rebecca church|MN"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-ysxbkdhl/New Final Post and Capcut template/export/rebecca_church/image_1080.png",
+    "path": "/tmp/swm-share-pages-bq55n1wc/New Final Post and Capcut template/export/rebecca_church/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "families_approved": 57,
-    "total_submissions": 95,
-    "avg_financial_loss": 134063.96,
-    "avg_months_lost": 31.7,
+    "total_submissions": 97,
+    "avg_financial_loss": 132258.7,
+    "avg_months_lost": 31.1,
     "_source_table": "movement_stats_by_state",
     "_match_value": "MN",
-    "state_family_count": 95,
-    "median_financial_loss": 99775,
-    "median_burden_sample_size": 38,
+    "state_family_count": 97,
+    "median_financial_loss": 88650,
+    "median_burden_sample_size": 39,
     "median_months_lost": 18,
-    "pro_se_pct": 55.8,
-    "pro_se_count": 53,
-    "_pdf_state_family_count": 95,
+    "pro_se_pct": 55.7,
+    "pro_se_count": 54,
+    "_pdf_state_family_count": 97,
     "_stats_source": "scripts/pdf/state_stats_for_share.py"
   },
-  "movement_total": 6801,
+  "movement_total": 6818,
   "supabase": {
     "report_count": 4,
     "actor_report_count": 4,
