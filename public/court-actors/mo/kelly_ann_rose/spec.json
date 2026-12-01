@@ -1,0 +1,92 @@
+{
+  "schema_version": 2,
+  "actor": {
+    "slug": "kelly_ann_rose",
+    "display_name": "Kelly Ann Rose",
+    "title": "",
+    "first_name": "Kelly Ann",
+    "last_name": "Rose",
+    "role": "Judge",
+    "court": "Lafayette",
+    "county": "Lafayette",
+    "court_or_county": "Lafayette",
+    "state": "MO",
+    "state_abbr": "MO",
+    "mention_count": 1,
+    "family_count": 1,
+    "public_family_count": 1,
+    "public_family_count_source": "local_resolver_fallback",
+    "actor_report_count": 1,
+    "supabase_row_ids": [
+      "0f66c875-d76a-4707-91d5-731736af0f8f"
+    ],
+    "actor_row_id": null,
+    "actor_bucket_key": "kely ann rose|MO"
+  },
+  "photo": {
+    "path": null,
+    "exists": false,
+    "policy": "covers_only"
+  },
+  "state_stats": {
+    "families_approved": 143,
+    "total_submissions": 323,
+    "avg_financial_loss": 102611.59,
+    "avg_months_lost": 36.9,
+    "_source_table": "movement_stats_by_state",
+    "_match_value": "MO",
+    "state_family_count": 323,
+    "median_financial_loss": 77650,
+    "median_burden_sample_size": 155,
+    "median_months_lost": 21,
+    "pro_se_pct": 50.8,
+    "pro_se_count": 164,
+    "_pdf_state_family_count": 323,
+    "_stats_source": "scripts/pdf/state_stats_for_share.py"
+  },
+  "movement_total": 6850,
+  "supabase": {
+    "report_count": 1,
+    "actor_report_count": 1,
+    "family_count": 1,
+    "family_reports": [
+      {
+        "body": "We’ve been denied access, visitation, alienated from my grandchildren, I was personally escorted out of the hospital in front of my grandchildren",
+        "state": "MO",
+        "county": "Lafayette",
+        "row_id": "116b8214-49f8-4e98-a927-99e03051cf55"
+      }
+    ],
+    "public_comments": []
+  },
+  "export_dir": "New Final Post and Capcut template/export/kelly_ann_rose",
+  "unresolved": [
+    "public_family_count_api: no actors returned for state='MO'",
+    "public_comments: no merged comments or raw notes available"
+  ],
+  "guardrails": {
+    "voice": "families reported / submitted / alleged — never 'this person did X'",
+    "footer": "Family-reported submissions.",
+    "strike_through_reserved_for": [
+      "isolated",
+      "dismissed",
+      "ignored"
+    ],
+    "no_minors": true,
+    "no_case_numbers": true
+  },
+  "public_share": {
+    "recommended_route": "/court-actors/mo/kelly_ann_rose/share.html",
+    "draft_only": true
+  },
+  "render": {
+    "selected_quotes": [
+      {
+        "body": "We’ve been denied access, visitation, alienated from my grandchildren, I was personally escorted out of the hospital in front of my grandchildren",
+        "kind": "family_report"
+      }
+    ],
+    "quote_page_count": 1
+  },
+  "cta": "STANDWITHMEG.COM ↗"
+}

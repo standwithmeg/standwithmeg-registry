@@ -40,27 +40,27 @@
     ]
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-bq55n1wc/New Final Post and Capcut template/export/kimberly_walson/image_1080.png",
+    "path": "/tmp/swm-share-pages-8ow3i0ab/New Final Post and Capcut template/export/kimberly_walson/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "families_approved": 69,
-    "total_submissions": 133,
-    "avg_financial_loss": 129574.38,
-    "avg_months_lost": 31.7,
+    "total_submissions": 137,
+    "avg_financial_loss": 125786.56,
+    "avg_months_lost": 31.1,
     "_source_table": "movement_stats_by_state",
     "_match_value": "KY",
-    "state_family_count": 133,
-    "median_financial_loss": 87000,
-    "median_burden_sample_size": 57,
+    "state_family_count": 137,
+    "median_financial_loss": 86099,
+    "median_burden_sample_size": 59,
     "median_months_lost": 18,
-    "pro_se_pct": 40.6,
-    "pro_se_count": 54,
-    "_pdf_state_family_count": 133,
+    "pro_se_pct": 41.6,
+    "pro_se_count": 57,
+    "_pdf_state_family_count": 137,
     "_stats_source": "scripts/pdf/state_stats_for_share.py"
   },
-  "movement_total": 6818,
+  "movement_total": 6850,
   "supabase": {
     "report_count": 9,
     "actor_report_count": 9,

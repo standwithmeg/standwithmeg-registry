@@ -1,0 +1,103 @@
+{
+  "schema_version": 2,
+  "actor": {
+    "slug": "zachary_b_pollack",
+    "display_name": "Zachary B. Pollack",
+    "title": "",
+    "first_name": "Zachary B.",
+    "last_name": "Pollack",
+    "role": "Judge",
+    "court": "Will",
+    "county": "Will county",
+    "court_or_county": "Will",
+    "state": "IL",
+    "state_abbr": "IL",
+    "mention_count": 2,
+    "family_count": 2,
+    "public_family_count": 2,
+    "public_family_count_source": "local_resolver_fallback",
+    "actor_report_count": 2,
+    "supabase_row_ids": [
+      "09115556-1944-4cdb-93ed-daa56fd667f9",
+      "be9fd2e1-8a6e-468b-b126-d8034449e70d"
+    ],
+    "actor_row_id": null,
+    "actor_bucket_key": "zachary polack|IL"
+  },
+  "photo": {
+    "path": null,
+    "exists": false,
+    "policy": "covers_only"
+  },
+  "state_stats": {
+    "families_approved": 99,
+    "total_submissions": 191,
+    "avg_financial_loss": 200499.5,
+    "avg_months_lost": 26.6,
+    "_source_table": "movement_stats_by_state",
+    "_match_value": "IL",
+    "state_family_count": 191,
+    "median_financial_loss": 126750,
+    "median_burden_sample_size": 115,
+    "median_months_lost": 14,
+    "pro_se_pct": 47.6,
+    "pro_se_count": 91,
+    "_pdf_state_family_count": 191,
+    "_stats_source": "scripts/pdf/state_stats_for_share.py"
+  },
+  "movement_total": 6850,
+  "supabase": {
+    "report_count": 2,
+    "actor_report_count": 2,
+    "family_count": 2,
+    "family_reports": [
+      {
+        "body": "Maliciousness has caused financial, physical and emotional harm. Harm to child involved",
+        "state": "IL",
+        "county": "Will County",
+        "row_id": "44808a08-2e15-4cb4-9b76-01ddaf2fcf3e"
+      }
+    ],
+    "public_comments": [
+      {
+        "comment_text": "Talking to other side and to detective, extreme bias, denied due process and evidence ,",
+        "author": "Anonymous parent",
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Will county"
+      }
+    ]
+  },
+  "export_dir": "New Final Post and Capcut template/export/zachary_b_pollack",
+  "unresolved": [
+    "public_family_count_api: no actors returned for state='IL'"
+  ],
+  "guardrails": {
+    "voice": "families reported / submitted / alleged — never 'this person did X'",
+    "footer": "Family-reported submissions.",
+    "strike_through_reserved_for": [
+      "isolated",
+      "dismissed",
+      "ignored"
+    ],
+    "no_minors": true,
+    "no_case_numbers": true
+  },
+  "public_share": {
+    "recommended_route": "/court-actors/il/zachary_b_pollack/share.html",
+    "draft_only": true
+  },
+  "render": {
+    "selected_quotes": [
+      {
+        "body": "Talking to other side and to detective, extreme bias, denied due process and evidence ,",
+        "kind": "comment"
+      },
+      {
+        "body": "Maliciousness has caused financial, physical and emotional harm. Harm to child involved",
+        "kind": "family_report"
+      }
+    ],
+    "quote_page_count": 1
+  },
+  "cta": "STANDWITHMEG.COM ↗"
+}
