@@ -32,21 +32,21 @@
   },
   "state_stats": {
     "families_approved": 69,
-    "total_submissions": 137,
-    "avg_financial_loss": 125786.56,
+    "total_submissions": 142,
+    "avg_financial_loss": 121573.77,
     "avg_months_lost": 31.1,
     "_source_table": "movement_stats_by_state",
     "_match_value": "KY",
-    "state_family_count": 137,
-    "median_financial_loss": 86099,
-    "median_burden_sample_size": 59,
+    "state_family_count": 142,
+    "median_financial_loss": 85000,
+    "median_burden_sample_size": 61,
     "median_months_lost": 18,
-    "pro_se_pct": 41.6,
-    "pro_se_count": 57,
-    "_pdf_state_family_count": 137,
+    "pro_se_pct": 40.8,
+    "pro_se_count": 58,
+    "_pdf_state_family_count": 142,
     "_stats_source": "scripts/pdf/state_stats_for_share.py"
   },
-  "movement_total": 6850,
+  "movement_total": 6894,
   "supabase": {
     "report_count": 3,
     "actor_report_count": 3,
@@ -67,21 +67,22 @@
     ],
     "public_comments": [
       {
-        "comment_text": "Friends with jugde. Will not challenge judge.",
-        "author": "Anonymous parent",
-        "source": "court_actors.notes"
-      },
-      {
         "comment_text": "Got joint custody and then just fell off, continued to charge me attorneys fees then withdrew. Believe she wouldn’t speak up or out due to conflict of interest not disclosed",
         "author": "Anonymous parent",
-        "source": "court_actors.notes"
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Clark"
+      },
+      {
+        "comment_text": "Friends with jugde. Will not challenge judge.",
+        "author": "Anonymous parent",
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Clark County"
       }
     ]
   },
   "export_dir": "New Final Post and Capcut template/export/nanci_house",
   "unresolved": [
-    "public_family_count_api: no actors returned for state='KY'",
-    "pdf_public_actor: no 'Nancy M House' in cache for KY"
+    "public_family_count_api: no actors returned for state='KY'"
   ],
   "guardrails": {
     "voice": "families reported / submitted / alleged — never 'this person did X'",
@@ -101,11 +102,11 @@
   "render": {
     "selected_quotes": [
       {
-        "body": "Friends with jugde. Will not challenge judge.",
+        "body": "Got joint custody and then just fell off, continued to charge me attorneys fees then withdrew. Believe she wouldn’t speak up or out due to conflict of interest not disclosed",
         "kind": "comment"
       },
       {
-        "body": "Got joint custody and then just fell off, continued to charge me attorneys fees then withdrew. Believe she wouldn’t speak up or out due to conflict of interest not disclosed",
+        "body": "Friends with jugde. Will not challenge judge.",
         "kind": "comment"
       },
       {

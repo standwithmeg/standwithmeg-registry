@@ -28,27 +28,27 @@
     "actor_bucket_key": null
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-_m3syql0/New Final Post and Capcut template/export/dr_eric_bernstein/image_1080.png",
+    "path": "/tmp/swm-share-pages-62ukwzef/New Final Post and Capcut template/export/dr_eric_bernstein/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
-    "families_approved": 114,
-    "total_submissions": 172,
-    "avg_financial_loss": 132663.76,
-    "avg_months_lost": 29.0,
+    "families_approved": 113,
+    "total_submissions": 174,
+    "avg_financial_loss": 135616.76,
+    "avg_months_lost": 28.8,
     "_source_table": "movement_stats_by_state",
     "_match_value": "PA",
-    "state_family_count": 172,
+    "state_family_count": 174,
     "median_financial_loss": 131300,
-    "median_burden_sample_size": 71,
+    "median_burden_sample_size": 73,
     "median_months_lost": 18,
-    "pro_se_pct": 52.3,
-    "pro_se_count": 90,
-    "_pdf_state_family_count": 172,
+    "pro_se_pct": 52.9,
+    "pro_se_count": 92,
+    "_pdf_state_family_count": 174,
     "_stats_source": "scripts/pdf/state_stats_for_share.py"
   },
-  "movement_total": 6637,
+  "movement_total": 6894,
   "supabase": {
     "report_count": 5,
     "actor_report_count": 5,

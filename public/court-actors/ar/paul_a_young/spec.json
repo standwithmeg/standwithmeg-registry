@@ -28,21 +28,21 @@
   },
   "state_stats": {
     "families_approved": 43,
-    "total_submissions": 100,
-    "avg_financial_loss": 144478.81,
-    "avg_months_lost": 35.4,
+    "total_submissions": 102,
+    "avg_financial_loss": 141451.4,
+    "avg_months_lost": 34.5,
     "_source_table": "movement_stats_by_state",
     "_match_value": "AR",
-    "state_family_count": 100,
-    "median_financial_loss": 111850,
-    "median_burden_sample_size": 44,
+    "state_family_count": 102,
+    "median_financial_loss": 108700,
+    "median_burden_sample_size": 45,
     "median_months_lost": 20,
-    "pro_se_pct": 38.0,
-    "pro_se_count": 38,
-    "_pdf_state_family_count": 100,
+    "pro_se_pct": 39.2,
+    "pro_se_count": 40,
+    "_pdf_state_family_count": 102,
     "_stats_source": "scripts/pdf/state_stats_for_share.py"
   },
-  "movement_total": 6850,
+  "movement_total": 6894,
   "supabase": {
     "report_count": 0,
     "actor_report_count": 0,
@@ -54,7 +54,8 @@
   "unresolved": [
     "public_family_count_api: no actors returned for state='AR'",
     "family_reports: no submission_ids on actor",
-    "public_comments: no merged comments or raw notes available"
+    "public_comments: no merged comments or raw notes available",
+    "pdf_public_actor: no 'Paul Allen Young' in cache for AR"
   ],
   "guardrails": {
     "voice": "families reported / submitted / alleged — never 'this person did X'",

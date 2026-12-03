@@ -12,13 +12,14 @@
     "court_or_county": "22nd Judicial Court",
     "state": "LA",
     "state_abbr": "LA",
-    "mention_count": 1,
-    "family_count": 1,
-    "public_family_count": 1,
+    "mention_count": 2,
+    "family_count": 2,
+    "public_family_count": 2,
     "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 1,
+    "actor_report_count": 2,
     "supabase_row_ids": [
-      "02702887-2247-419c-bc34-7f2b0648e081"
+      "02702887-2247-419c-bc34-7f2b0648e081",
+      "7e9cfdaf-6abb-4db8-8e19-06302b861ef2"
     ],
     "actor_row_id": null,
     "actor_bucket_key": "patrice “pati” openheim|LA"
@@ -30,25 +31,25 @@
   },
   "state_stats": {
     "families_approved": 45,
-    "total_submissions": 82,
-    "avg_financial_loss": 164001.92,
-    "avg_months_lost": 37.0,
+    "total_submissions": 87,
+    "avg_financial_loss": 158858.32,
+    "avg_months_lost": 35.6,
     "_source_table": "movement_stats_by_state",
     "_match_value": "LA",
-    "state_family_count": 82,
+    "state_family_count": 87,
     "median_financial_loss": 181548,
-    "median_burden_sample_size": 40,
+    "median_burden_sample_size": 42,
     "median_months_lost": 24,
-    "pro_se_pct": 54.9,
+    "pro_se_pct": 51.7,
     "pro_se_count": 45,
-    "_pdf_state_family_count": 82,
+    "_pdf_state_family_count": 87,
     "_stats_source": "scripts/pdf/state_stats_for_share.py"
   },
-  "movement_total": 6850,
+  "movement_total": 6894,
   "supabase": {
-    "report_count": 1,
-    "actor_report_count": 1,
-    "family_count": 1,
+    "report_count": 2,
+    "actor_report_count": 2,
+    "family_count": 2,
     "family_reports": [
       {
         "body": "Family court has ruined my life!",
