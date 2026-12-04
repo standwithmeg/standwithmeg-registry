@@ -32,22 +32,22 @@
     "policy": "covers_only"
   },
   "state_stats": {
-    "families_approved": 205,
-    "total_submissions": 322,
-    "avg_financial_loss": 99689.92,
-    "avg_months_lost": 32.1,
+    "families_approved": 204,
+    "total_submissions": 327,
+    "avg_financial_loss": 98790.49,
+    "avg_months_lost": 32.0,
     "_source_table": "movement_stats_by_state",
     "_match_value": "OH",
-    "state_family_count": 322,
-    "median_financial_loss": 72350,
-    "median_burden_sample_size": 160,
+    "state_family_count": 327,
+    "median_financial_loss": 70600,
+    "median_burden_sample_size": 162,
     "median_months_lost": 18,
-    "pro_se_pct": 51.9,
-    "pro_se_count": 167,
-    "_pdf_state_family_count": 322,
+    "pro_se_pct": 51.4,
+    "pro_se_count": 168,
+    "_pdf_state_family_count": 327,
     "_stats_source": "scripts/pdf/state_stats_for_share.py"
   },
-  "movement_total": 6894,
+  "movement_total": 6917,
   "supabase": {
     "report_count": 4,
     "actor_report_count": 4,
@@ -80,8 +80,7 @@
   },
   "export_dir": "New Final Post and Capcut template/export/annette_renee_naumoff",
   "unresolved": [
-    "public_family_count_api: no actors returned for state='OH'",
-    "pdf_public_actor: no 'Annette Naumhoff' in cache for OH"
+    "public_family_count_api: no actors returned for state='OH'"
   ],
   "guardrails": {
     "voice": "families reported / submitted / alleged — never 'this person did X'",

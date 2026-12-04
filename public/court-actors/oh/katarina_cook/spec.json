@@ -26,27 +26,27 @@
     "actor_bucket_key": "katarina cook|OH"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-62ukwzef/New Final Post and Capcut template/export/katarina_cook/image_1080.png",
+    "path": "/tmp/swm-share-pages-j064nz0r/New Final Post and Capcut template/export/katarina_cook/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
-    "families_approved": 205,
-    "total_submissions": 322,
-    "avg_financial_loss": 99689.92,
-    "avg_months_lost": 32.1,
+    "families_approved": 204,
+    "total_submissions": 327,
+    "avg_financial_loss": 98790.49,
+    "avg_months_lost": 32.0,
     "_source_table": "movement_stats_by_state",
     "_match_value": "OH",
-    "state_family_count": 322,
-    "median_financial_loss": 72350,
-    "median_burden_sample_size": 160,
+    "state_family_count": 327,
+    "median_financial_loss": 70600,
+    "median_burden_sample_size": 162,
     "median_months_lost": 18,
-    "pro_se_pct": 51.9,
-    "pro_se_count": 167,
-    "_pdf_state_family_count": 322,
+    "pro_se_pct": 51.4,
+    "pro_se_count": 168,
+    "_pdf_state_family_count": 327,
     "_stats_source": "scripts/pdf/state_stats_for_share.py"
   },
-  "movement_total": 6894,
+  "movement_total": 6917,
   "supabase": {
     "report_count": 3,
     "actor_report_count": 3,
@@ -63,8 +63,7 @@
       {
         "comment_text": "Denied hearings for over 21 months, while significant decisions were made in unrecorded status conferences with attorneys only, regarding finances, visitation and custody, and involvement of legal and mental health professionals and payment without my knowledge or consent. encouraged alienation. Allowed non-court appointed GAL to influence decisions; remove me from the marital home without any hearing based on false allegations of opposing council, denied financial support to stay at home parent, and gave minor children, after being alienated from me because of absence and only influence of the other parent, visitation authority over me.",
         "author": "Anonymous parent",
-        "source": "scripts/pdf/lib_supabase_rows.py",
-        "court_or_county": "Summit"
+        "source": "court_actors.notes"
       }
     ]
   },

@@ -37,27 +37,27 @@
     "actor_bucket_key": null
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-62ukwzef/New Final Post and Capcut template/export/mary_raatz/image_1080.png",
+    "path": "/tmp/swm-share-pages-j064nz0r/New Final Post and Capcut template/export/mary_raatz/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "families_approved": 118,
-    "total_submissions": 211,
-    "avg_financial_loss": 208677.5,
-    "avg_months_lost": 31.4,
+    "total_submissions": 213,
+    "avg_financial_loss": 209930.4,
+    "avg_months_lost": 31.1,
     "_source_table": "movement_stats_by_state",
     "_match_value": "IN",
-    "state_family_count": 211,
-    "median_financial_loss": 72400,
-    "median_burden_sample_size": 102,
+    "state_family_count": 213,
+    "median_financial_loss": 75000,
+    "median_burden_sample_size": 103,
     "median_months_lost": 19,
-    "pro_se_pct": 49.8,
-    "pro_se_count": 105,
-    "_pdf_state_family_count": 211,
+    "pro_se_pct": 50.2,
+    "pro_se_count": 107,
+    "_pdf_state_family_count": 213,
     "_stats_source": "scripts/pdf/state_stats_for_share.py"
   },
-  "movement_total": 6894,
+  "movement_total": 6917,
   "supabase": {
     "report_count": 14,
     "actor_report_count": 14,

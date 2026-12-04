@@ -1,0 +1,123 @@
+{
+  "schema_version": 2,
+  "actor": {
+    "slug": "kelly_moran",
+    "display_name": "Kelly Moran",
+    "title": "",
+    "first_name": "Kelly",
+    "last_name": "Moran",
+    "role": "Commissioner",
+    "court": "Menifee family court riverside county",
+    "county": "Menifee family court riverside county",
+    "court_or_county": "Menifee family court riverside county",
+    "state": "CA",
+    "state_abbr": "CA",
+    "mention_count": 2,
+    "family_count": 2,
+    "public_family_count": 2,
+    "public_family_count_source": "local_resolver_fallback",
+    "actor_report_count": 2,
+    "supabase_row_ids": [
+      "3bc345cc-86ce-4564-8f8b-35dbe7271f4c",
+      "91b120a8-1fbf-463f-a6a6-615c8a0e7a69"
+    ],
+    "actor_row_id": null,
+    "actor_bucket_key": "kely moran|CA"
+  },
+  "photo": {
+    "path": null,
+    "exists": false,
+    "policy": "covers_only"
+  },
+  "state_stats": {
+    "families_approved": 356,
+    "total_submissions": 546,
+    "avg_financial_loss": 259077.44,
+    "avg_months_lost": 33.4,
+    "_source_table": "movement_stats_by_state",
+    "_match_value": "CA",
+    "state_family_count": 546,
+    "median_financial_loss": 222000,
+    "median_burden_sample_size": 241,
+    "median_months_lost": 20,
+    "pro_se_pct": 59.2,
+    "pro_se_count": 323,
+    "_pdf_state_family_count": 546,
+    "_stats_source": "scripts/pdf/state_stats_for_share.py"
+  },
+  "movement_total": 6918,
+  "supabase": {
+    "report_count": 2,
+    "actor_report_count": 2,
+    "family_count": 2,
+    "family_reports": [
+      {
+        "body": "Family Court put the abusers rights before those of the innocent victims, which include the children.",
+        "state": "CA",
+        "county": "Riverside",
+        "row_id": "bc6e3fa7-0e1c-4336-9ca9-ae69242d3adb"
+      },
+      {
+        "body": "It has further enabled my abuser to abuse me Post separation labeling it as high conflict, this is not high conflict. It’s for separation abuse and it’s utilizing the court system and child protective service , and the only true victim in this matter is our child!",
+        "state": "CA",
+        "county": "Riverside",
+        "row_id": "802a95cb-b8b5-4580-8857-7390d66256bb"
+      }
+    ],
+    "public_comments": [
+      {
+        "comment_text": "Extremely biased towards whatever dad says, dismissive of me and other mothers, ignored legal precedence, and coached dad while we are actively in a hearing on how to file and where to file to remove child support",
+        "author": "Anonymous parent",
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Menifee family court riverside county"
+      },
+      {
+        "comment_text": "Ignored evidence",
+        "author": "Anonymous parent",
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Menifee family court riverside county"
+      }
+    ]
+  },
+  "export_dir": "New Final Post and Capcut template/export/kelly_moran",
+  "unresolved": [
+    "public_family_count_api: no actors returned for state='CA'"
+  ],
+  "guardrails": {
+    "voice": "families reported / submitted / alleged — never 'this person did X'",
+    "footer": "Family-reported submissions.",
+    "strike_through_reserved_for": [
+      "isolated",
+      "dismissed",
+      "ignored"
+    ],
+    "no_minors": true,
+    "no_case_numbers": true
+  },
+  "public_share": {
+    "recommended_route": "/court-actors/ca/kelly_moran/share.html",
+    "draft_only": true
+  },
+  "render": {
+    "selected_quotes": [
+      {
+        "body": "Extremely biased towards whatever dad says, dismissive of me and other mothers, ignored legal precedence, and coached dad while we are actively in a hearing on how to file and where to file to remove child support",
+        "kind": "comment"
+      },
+      {
+        "body": "Ignored evidence",
+        "kind": "comment"
+      },
+      {
+        "body": "Family Court put the abusers rights before those of the innocent victims, which include the children.",
+        "kind": "family_report"
+      },
+      {
+        "body": "It has further enabled my abuser to abuse me Post separation labeling it as high conflict, this is not high conflict. It’s for separation abuse and it’s utilizing the court system and child protective service , and the only true victim in this matter is our child!",
+        "kind": "family_report"
+      }
+    ],
+    "quote_page_count": 2
+  },
+  "cta": "STANDWITHMEG.COM ↗"
+}
