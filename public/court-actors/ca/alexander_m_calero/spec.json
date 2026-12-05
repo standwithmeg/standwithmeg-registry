@@ -26,27 +26,27 @@
     "actor_bucket_key": "alexander calero|CA"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-j064nz0r/New Final Post and Capcut template/export/alexander_m_calero/image_1080.png",
+    "path": "/tmp/swm-share-pages-jhmivz7f/New Final Post and Capcut template/export/alexander_m_calero/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "families_approved": 356,
-    "total_submissions": 546,
-    "avg_financial_loss": 259077.44,
-    "avg_months_lost": 33.4,
+    "total_submissions": 547,
+    "avg_financial_loss": 258614.45,
+    "avg_months_lost": 33.3,
     "_source_table": "movement_stats_by_state",
     "_match_value": "CA",
-    "state_family_count": 546,
-    "median_financial_loss": 222000,
-    "median_burden_sample_size": 241,
+    "state_family_count": 547,
+    "median_financial_loss": 221250,
+    "median_burden_sample_size": 242,
     "median_months_lost": 20,
     "pro_se_pct": 59.2,
-    "pro_se_count": 323,
-    "_pdf_state_family_count": 546,
+    "pro_se_count": 324,
+    "_pdf_state_family_count": 547,
     "_stats_source": "scripts/pdf/state_stats_for_share.py"
   },
-  "movement_total": 6917,
+  "movement_total": 6922,
   "supabase": {
     "report_count": 3,
     "actor_report_count": 3,

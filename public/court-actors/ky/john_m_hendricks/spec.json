@@ -9,7 +9,7 @@
     "role": "Attorney",
     "court": "Clark",
     "county": "Clark",
-    "court_or_county": "Clark",
+    "court_or_county": null,
     "state": "KY",
     "state_abbr": "KY",
     "mention_count": 0,
@@ -42,7 +42,7 @@
     "_pdf_state_family_count": 142,
     "_stats_source": "scripts/pdf/state_stats_for_share.py"
   },
-  "movement_total": 6918,
+  "movement_total": 6922,
   "supabase": {
     "report_count": 0,
     "actor_report_count": 0,
@@ -54,7 +54,8 @@
   "unresolved": [
     "public_family_count_api: no actors returned for state='KY'",
     "family_reports: no submission_ids on actor",
-    "public_comments: no merged comments or raw notes available"
+    "public_comments: no merged comments or raw notes available",
+    "pdf_public_actor: no 'John Hendrickson' in cache for KY"
   ],
   "guardrails": {
     "voice": "families reported / submitted / alleged — never 'this person did X'",
