@@ -27,27 +27,27 @@
     "actor_bucket_key": null
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-jhmivz7f/New Final Post and Capcut template/export/edie_jansson/image_1080.png",
+    "path": "/tmp/swm-share-pages-8bpo5br4/New Final Post and Capcut template/export/edie_jansson/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "families_approved": 143,
-    "total_submissions": 329,
-    "avg_financial_loss": 106236.02,
+    "total_submissions": 330,
+    "avg_financial_loss": 105893.33,
     "avg_months_lost": 37.0,
     "_source_table": "movement_stats_by_state",
     "_match_value": "MO",
-    "state_family_count": 329,
+    "state_family_count": 330,
     "median_financial_loss": 78150,
     "median_burden_sample_size": 160,
     "median_months_lost": 21,
-    "pro_se_pct": 49.8,
-    "pro_se_count": 164,
-    "_pdf_state_family_count": 329,
+    "pro_se_pct": 50.0,
+    "pro_se_count": 165,
+    "_pdf_state_family_count": 330,
     "_stats_source": "scripts/pdf/state_stats_for_share.py"
   },
-  "movement_total": 6922,
+  "movement_total": 6928,
   "supabase": {
     "report_count": 4,
     "actor_report_count": 4,

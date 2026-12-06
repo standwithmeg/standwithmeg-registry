@@ -20,8 +20,8 @@
     "supabase_row_ids": [
       "a0fb81aa-98a6-4120-a785-766d18380809",
       "893fe909-a9d7-4cc1-8da7-dd9e827dc244",
-      "65609511-8d05-489a-ac2f-c3b965812ea2",
-      "a9e97fa2-79d6-4c70-8422-3a4855279ce5"
+      "a9e97fa2-79d6-4c70-8422-3a4855279ce5",
+      "65609511-8d05-489a-ac2f-c3b965812ea2"
     ],
     "actor_row_id": null,
     "actor_bucket_key": "nicholas celebreze|OH"
@@ -33,21 +33,21 @@
   },
   "state_stats": {
     "families_approved": 204,
-    "total_submissions": 328,
-    "avg_financial_loss": 98577.61,
-    "avg_months_lost": 32.0,
+    "total_submissions": 330,
+    "avg_financial_loss": 97929.07,
+    "avg_months_lost": 31.8,
     "_source_table": "movement_stats_by_state",
     "_match_value": "OH",
-    "state_family_count": 328,
+    "state_family_count": 330,
     "median_financial_loss": 69500,
     "median_burden_sample_size": 163,
     "median_months_lost": 18,
     "pro_se_pct": 51.2,
-    "pro_se_count": 168,
-    "_pdf_state_family_count": 328,
+    "pro_se_count": 169,
+    "_pdf_state_family_count": 330,
     "_stats_source": "scripts/pdf/state_stats_for_share.py"
   },
-  "movement_total": 6922,
+  "movement_total": 6928,
   "supabase": {
     "report_count": 4,
     "actor_report_count": 4,
@@ -84,12 +84,12 @@
         "source": "court_actors.notes"
       },
       {
-        "comment_text": "He has approved decisions that contained unfounded allegations and did not comply with local rules. He has refused my subpeonas while simultaneously allowing opposing parties. Has allowed a GAL to remain in a case that expressed explicit bias",
+        "comment_text": "Ignore evidence of child abuse/ making false statements in order.",
         "author": "Anonymous parent",
         "source": "court_actors.notes"
       },
       {
-        "comment_text": "Ignore evidence of child abuse/ making false statements in order.",
+        "comment_text": "He has approved decisions that contained unfounded allegations and did not comply with local rules. He has refused my subpeonas while simultaneously allowing opposing parties. Has allowed a GAL to remain in a case that expressed explicit bias",
         "author": "Anonymous parent",
         "source": "court_actors.notes"
       }
@@ -122,11 +122,11 @@
         "kind": "comment"
       },
       {
-        "body": "He has approved decisions that contained unfounded allegations and did not comply with local rules. He has refused my subpeonas while simultaneously allowing opposing parties. Has allowed a GAL to remain in a case that expressed explicit bias",
+        "body": "Ignore evidence of child abuse/ making false statements in order.",
         "kind": "comment"
       },
       {
-        "body": "Ignore evidence of child abuse/ making false statements in order.",
+        "body": "He has approved decisions that contained unfounded allegations and did not comply with local rules. He has refused my subpeonas while simultaneously allowing opposing parties. Has allowed a GAL to remain in a case that expressed explicit bias",
         "kind": "comment"
       },
       {
