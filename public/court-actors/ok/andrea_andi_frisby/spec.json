@@ -31,22 +31,22 @@
     "policy": "covers_only"
   },
   "state_stats": {
-    "families_approved": 118,
+    "families_approved": 117,
     "total_submissions": 262,
-    "avg_financial_loss": 117194.84,
-    "avg_months_lost": 28.2,
+    "avg_financial_loss": 117213.29,
+    "avg_months_lost": 28.0,
     "_source_table": "movement_stats_by_state",
     "_match_value": "OK",
     "state_family_count": 262,
-    "median_financial_loss": 101250,
-    "median_burden_sample_size": 137,
+    "median_financial_loss": 100375,
+    "median_burden_sample_size": 138,
     "median_months_lost": 16,
     "pro_se_pct": 39.7,
     "pro_se_count": 104,
     "_pdf_state_family_count": 262,
     "_stats_source": "scripts/pdf/state_stats_for_share.py"
   },
-  "movement_total": 6928,
+  "movement_total": 6934,
   "supabase": {
     "report_count": 3,
     "actor_report_count": 3,

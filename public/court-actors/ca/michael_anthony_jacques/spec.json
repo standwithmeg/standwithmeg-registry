@@ -12,15 +12,14 @@
     "court_or_county": "Placer",
     "state": "California",
     "state_abbr": "CA",
-    "mention_count": 8,
-    "family_count": 5,
-    "public_family_count": 5,
+    "mention_count": 7,
+    "family_count": 4,
+    "public_family_count": 4,
     "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 8,
+    "actor_report_count": 7,
     "supabase_row_ids": [
       "21ac13be-2065-4378-8cc6-2bb3e7deae72",
       "2d436cba-5e9c-4be5-8e8a-8c457be07aa4",
-      "b3469ca7-ba18-48fd-af13-5df0cd099696",
       "e7a47623-ad4a-41e6-a662-3ea1af3ff6b0",
       "c9842a71-54a3-4459-8f5f-242d600b8a3c",
       "1b7fca3f-6b33-41f4-aa9e-11346c69ed21",
@@ -31,12 +30,12 @@
     "actor_bucket_key": null
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-jhmivz7f/New Final Post and Capcut template/export/michael_anthony_jacques/image_1080.png",
+    "path": "/tmp/swm-share-pages-ciowhcp6/New Final Post and Capcut template/export/michael_anthony_jacques/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
-    "families_approved": 356,
+    "families_approved": 355,
     "total_submissions": 547,
     "avg_financial_loss": 258614.45,
     "avg_months_lost": 33.3,
@@ -51,18 +50,12 @@
     "_pdf_state_family_count": 547,
     "_stats_source": "scripts/pdf/state_stats_for_share.py"
   },
-  "movement_total": 6922,
+  "movement_total": 6934,
   "supabase": {
-    "report_count": 8,
-    "actor_report_count": 8,
-    "family_count": 5,
+    "report_count": 7,
+    "actor_report_count": 7,
+    "family_count": 4,
     "family_reports": [
-      {
-        "body": "After disputed allegations I denied on the record, Placer County Family Court issued a five-year restraining order and custody restrictions that left me with only supervised video calls. My concern is that major decisions were made through a process with serious record and due-process questions, including disputed child testimony, unclear evidence rulings, Family Code 3044 findings, and a trial day with no court reporter.",
-        "state": "CA",
-        "county": "Placer County",
-        "row_id": "1ccda0e4-e795-44b0-9cba-10d36a247076"
-      },
       {
         "body": "This court system has kidnapped my child under the color of law and destroyed my entire life. My life will never be the same.",
         "state": "CA",
@@ -108,12 +101,6 @@
         "court_or_county": "Placer"
       },
       {
-        "comment_text": "Older commissioner/temporary-judge authority history. Father believes Jacques recognized some concerns in the case but moved them aside or did not resolve them, leaving commissioner-authority and fairness concerns unresolved.",
-        "author": "Anonymous parent",
-        "source": "scripts/pdf/lib_supabase_rows.py",
-        "court_or_county": "Placer County Superior Court"
-      },
-      {
         "comment_text": "commissioner. Yells at Mothers. Orders support without summons after DCSS freezes support to mother prior to request for order. Ignores evidence of fraud and domestic violence.",
         "author": "Anonymous parent",
         "source": "scripts/pdf/lib_supabase_rows.py",
@@ -155,16 +142,8 @@
         "kind": "comment"
       },
       {
-        "body": "Older commissioner/temporary-judge authority history. Father believes Jacques recognized some concerns in the case but moved them aside or did not resolve them, leaving commissioner-authority and fairness concerns unresolved.",
-        "kind": "comment"
-      },
-      {
         "body": "commissioner. Yells at Mothers. Orders support without summons after DCSS freezes support to mother prior to request for order. Ignores evidence of fraud and domestic violence.",
         "kind": "comment"
-      },
-      {
-        "body": "After disputed allegations I denied on the record, Placer County Family Court issued a five-year restraining order and custody restrictions that left me with only supervised video calls. My concern is that major decisions were made through a process with serious record and due-process questions, including disputed child testimony, unclear evidence rulings, Family Code 3044 findings, and a trial day with no court reporter.",
-        "kind": "family_report"
       },
       {
         "body": "This court system has kidnapped my child under the color of law and destroyed my entire life. My life will never be the same.",
@@ -183,7 +162,7 @@
         "kind": "family_report"
       }
     ],
-    "quote_page_count": 10
+    "quote_page_count": 8
   },
   "cta": "STANDWITHMEG.COM ↗"
 }

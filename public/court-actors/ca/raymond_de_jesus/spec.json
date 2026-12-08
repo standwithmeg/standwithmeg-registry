@@ -2,23 +2,22 @@
   "schema_version": 2,
   "actor": {
     "slug": "raymond_de_jesus",
-    "display_name": "Raymonn / Raymond DeJesus",
+    "display_name": "Raymond De Jesus",
     "title": "",
-    "first_name": "Raymonn / Raymond",
-    "last_name": "DeJesus",
+    "first_name": "Raymond",
+    "last_name": "De Jesus",
     "role": "Judge",
     "court": "Placer",
     "county": "Placer",
     "court_or_county": "Placer County Superior Court",
     "state": "California",
     "state_abbr": "CA",
-    "mention_count": 9,
-    "family_count": 7,
-    "public_family_count": 7,
+    "mention_count": 8,
+    "family_count": 6,
+    "public_family_count": 6,
     "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 9,
+    "actor_report_count": 8,
     "supabase_row_ids": [
-      "3d1fba24-f29e-4b06-a2d6-3d2d792c9198",
       "ea3dfe79-be4b-4c24-8973-fdb0c434ce64",
       "3ea1da9a-953f-4820-8b6e-af3904362958",
       "41f66154-0e33-4643-8f5d-4afda23c9b4e",
@@ -32,12 +31,12 @@
     "actor_bucket_key": null
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-jhmivz7f/New Final Post and Capcut template/export/raymond_de_jesus/image_1080.png",
+    "path": "/tmp/swm-share-pages-ciowhcp6/New Final Post and Capcut template/export/raymond_de_jesus/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
-    "families_approved": 356,
+    "families_approved": 355,
     "total_submissions": 547,
     "avg_financial_loss": 258614.45,
     "avg_months_lost": 33.3,
@@ -52,18 +51,12 @@
     "_pdf_state_family_count": 547,
     "_stats_source": "scripts/pdf/state_stats_for_share.py"
   },
-  "movement_total": 6922,
+  "movement_total": 6934,
   "supabase": {
-    "report_count": 9,
-    "actor_report_count": 9,
-    "family_count": 7,
+    "report_count": 8,
+    "actor_report_count": 8,
+    "family_count": 6,
     "family_reports": [
-      {
-        "body": "After disputed allegations I denied on the record, Placer County Family Court issued a five-year restraining order and custody restrictions that left me with only supervised video calls. My concern is that major decisions were made through a process with serious record and due-process questions, including disputed child testimony, unclear evidence rulings, Family Code 3044 findings, and a trial day with no court reporter.",
-        "state": "CA",
-        "county": "Placer County",
-        "row_id": "1ccda0e4-e795-44b0-9cba-10d36a247076"
-      },
       {
         "body": "This is a continuation of my first filed testimony.",
         "state": "CA",
@@ -96,11 +89,6 @@
       }
     ],
     "public_comments": [
-      {
-        "comment_text": "Presiding judge/judicial officer father says was the only one who let him speak fully about parental rights, constitutional rights, discrimination/bias, stolen children, harsh treatment, and lack of accountability. Father says DeJesus noted the concerns and treated him respectfully, but father believes no corrective action followed.",
-        "author": "Anonymous parent",
-        "source": "court_actors.notes"
-      },
       {
         "comment_text": "Ignores prior DV, denying req. for protection and FAM CODE 3044, continues case on courts own following disqualification, objections, DV, motions to vacate. Stopped me recently from noticing court for record because I challenged jurisdiction and said they'd decide at trial which was being pushed again despite no due process. Then vacated trial soon after at trial confirming conference when I was objecting all along due to prolonged delay, separation and harm.",
         "author": "Anonymous parent",
@@ -156,10 +144,6 @@
   "render": {
     "selected_quotes": [
       {
-        "body": "Presiding judge/judicial officer father says was the only one who let him speak fully about parental rights, constitutional rights, discrimination/bias, stolen children, harsh treatment, and lack of accountability. Father says DeJesus noted the concerns and treated him respectfully, but father believes no corrective action followed.",
-        "kind": "comment"
-      },
-      {
         "body": "Ignores prior DV, denying req. for protection and FAM CODE 3044, continues case on courts own following disqualification, objections, DV, motions to vacate. Stopped me recently from noticing court for record because I challenged jurisdiction and said they'd decide at trial which was being pushed again despite no due process. Then vacated trial soon after at trial confirming conference when I was objecting all along due to prolonged delay, separation and harm.",
         "kind": "comment"
       },
@@ -184,10 +168,6 @@
         "kind": "comment"
       },
       {
-        "body": "After disputed allegations I denied on the record, Placer County Family Court issued a five-year restraining order and custody restrictions that left me with only supervised video calls. My concern is that major decisions were made through a process with serious record and due-process questions, including disputed child testimony, unclear evidence rulings, Family Code 3044 findings, and a trial day with no court reporter.",
-        "kind": "family_report"
-      },
-      {
         "body": "This is a continuation of my first filed testimony.",
         "kind": "family_report"
       },
@@ -208,7 +188,7 @@
         "kind": "family_report"
       }
     ],
-    "quote_page_count": 12
+    "quote_page_count": 11
   },
   "cta": "STANDWITHMEG.COM ↗"
 }

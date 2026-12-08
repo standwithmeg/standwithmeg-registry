@@ -9,7 +9,7 @@
     "role": "Judge",
     "court": "White county",
     "county": "White",
-    "court_or_county": "White County District Court",
+    "court_or_county": "White County",
     "state": "Arkansas",
     "state_abbr": "AR",
     "mention_count": 4,
@@ -27,27 +27,27 @@
     "actor_bucket_key": null
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-62ukwzef/New Final Post and Capcut template/export/craig_hannah/image_1080.png",
+    "path": "/tmp/swm-share-pages-ciowhcp6/New Final Post and Capcut template/export/craig_hannah/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "families_approved": 43,
-    "total_submissions": 102,
-    "avg_financial_loss": 141451.4,
+    "total_submissions": 103,
+    "avg_financial_loss": 139946.6,
     "avg_months_lost": 34.5,
     "_source_table": "movement_stats_by_state",
     "_match_value": "AR",
-    "state_family_count": 102,
+    "state_family_count": 103,
     "median_financial_loss": 108700,
     "median_burden_sample_size": 45,
     "median_months_lost": 20,
-    "pro_se_pct": 39.2,
+    "pro_se_pct": 38.8,
     "pro_se_count": 40,
-    "_pdf_state_family_count": 102,
+    "_pdf_state_family_count": 103,
     "_stats_source": "scripts/pdf/state_stats_for_share.py"
   },
-  "movement_total": 6894,
+  "movement_total": 6934,
   "supabase": {
     "report_count": 4,
     "actor_report_count": 4,
