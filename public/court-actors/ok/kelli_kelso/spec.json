@@ -2,9 +2,9 @@
   "schema_version": 2,
   "actor": {
     "slug": "kelli_kelso",
-    "display_name": "Kelli Kelso",
+    "display_name": "Kellie Kelso",
     "title": "",
-    "first_name": "Kelli",
+    "first_name": "Kellie",
     "last_name": "Kelso",
     "role": "Attorney (Mine)",
     "court": "Cleveland County",
@@ -12,44 +12,45 @@
     "court_or_county": "Cleveland County",
     "state": "Oklahoma",
     "state_abbr": "OK",
-    "mention_count": 2,
-    "family_count": 2,
-    "public_family_count": 2,
+    "mention_count": 3,
+    "family_count": 3,
+    "public_family_count": 3,
     "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 2,
+    "actor_report_count": 3,
     "supabase_row_ids": [
       "1aa8c3b5-bd17-4f78-98bf-9fba3586c3aa",
-      "10f0e82c-c841-4810-ab6d-0f94386a3cf5"
+      "10f0e82c-c841-4810-ab6d-0f94386a3cf5",
+      "1a9def58-34e5-49b0-886a-36f57be753cb"
     ],
     "actor_row_id": "1aa8c3b5-bd17-4f78-98bf-9fba3586c3aa",
     "actor_bucket_key": "keli kelso|OK"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-ciowhcp6/New Final Post and Capcut template/export/kelli_kelso/image_1080.png",
+    "path": "/tmp/swm-share-pages-j_hta6pk/New Final Post and Capcut template/export/kelli_kelso/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "families_approved": 117,
-    "total_submissions": 262,
-    "avg_financial_loss": 117213.29,
+    "total_submissions": 263,
+    "avg_financial_loss": 116750.0,
     "avg_months_lost": 28.0,
     "_source_table": "movement_stats_by_state",
     "_match_value": "OK",
-    "state_family_count": 262,
+    "state_family_count": 263,
     "median_financial_loss": 100375,
     "median_burden_sample_size": 138,
     "median_months_lost": 16,
-    "pro_se_pct": 39.7,
+    "pro_se_pct": 39.5,
     "pro_se_count": 104,
-    "_pdf_state_family_count": 262,
+    "_pdf_state_family_count": 263,
     "_stats_source": "scripts/pdf/state_stats_for_share.py"
   },
-  "movement_total": 6934,
+  "movement_total": 6938,
   "supabase": {
-    "report_count": 2,
-    "actor_report_count": 2,
-    "family_count": 2,
+    "report_count": 3,
+    "actor_report_count": 3,
+    "family_count": 3,
     "family_reports": [
       {
         "body": "Has caused me and my daughter ongoing trauma for the last six years. I’ve had to watch my daughter, lose the light from her eyes because of these people while I try desperately to save what’s left.",

@@ -18,9 +18,9 @@
     "public_family_count_source": "local_resolver_fallback",
     "actor_report_count": 3,
     "supabase_row_ids": [
-      "df212944-61b3-4be0-8299-e0e264518d2a",
       "98f30050-6a21-429e-9fc0-533d559969c7",
-      "46c0fa30-0e70-4ada-8f1f-03a6cbabf959"
+      "46c0fa30-0e70-4ada-8f1f-03a6cbabf959",
+      "df212944-61b3-4be0-8299-e0e264518d2a"
     ],
     "actor_row_id": null,
     "actor_bucket_key": "sean perdue|KY"
@@ -32,21 +32,21 @@
   },
   "state_stats": {
     "families_approved": 69,
-    "total_submissions": 142,
-    "avg_financial_loss": 121573.77,
-    "avg_months_lost": 31.1,
+    "total_submissions": 144,
+    "avg_financial_loss": 119732.73,
+    "avg_months_lost": 31.7,
     "_source_table": "movement_stats_by_state",
     "_match_value": "KY",
-    "state_family_count": 142,
+    "state_family_count": 144,
     "median_financial_loss": 85000,
     "median_burden_sample_size": 61,
     "median_months_lost": 18,
-    "pro_se_pct": 40.8,
+    "pro_se_pct": 40.3,
     "pro_se_count": 58,
-    "_pdf_state_family_count": 142,
+    "_pdf_state_family_count": 144,
     "_stats_source": "scripts/pdf/state_stats_for_share.py"
   },
-  "movement_total": 6894,
+  "movement_total": 6938,
   "supabase": {
     "report_count": 3,
     "actor_report_count": 3,
