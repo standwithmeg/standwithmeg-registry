@@ -1313,7 +1313,7 @@ def resolve_clean_state_medians(state: str, state_abbr: str, config: dict) -> tu
 PDF_STATS_HELPER = Path(
     os.environ.get(
         "SWM_PDF_STATS_HELPER",
-        "/Users/meghannmiller/Code/standwithmeg-registry-clean/scripts/pdf/state_stats_for_share.py",
+        str(Path(__file__).resolve().parents[1] / "pdf" / "state_stats_for_share.py"),
     )
 )
 PDF_PUBLIC_ACTOR_HELPER = Path(
@@ -1427,113 +1427,12 @@ def _pdf_public_actor(display_name: str, state_abbr: str) -> tuple[dict | None, 
 
 
 def resolve_state_stats(state: str, state_abbr: str, config: dict) -> tuple[dict, str | None]:
-    """Pull state stats matching the public dashboard + state PDF report.
+    """Use the current canonical PDF calculation, with public exclusions."""
+    stats, error = _pdf_headline_stats(state_abbr or "")
+    if not stats:
+        return {"state_family_count": None, "total_submissions": None}, error or "Current state statistics unavailable"
+    return {**stats, "total_submissions": stats.get("state_family_count")}, error
 
-    Headline medians (Median Family Burden, % Pro Se, Median Months Lost)
-    come from the same `scripts/pdf/state_stats_for_share.py` helper that
-    the published state PDFs use. The dashboard count
-    (`movement_stats_by_state.total_submissions`) is layered on top so
-    Frame 1's statewide total matches what families see on the dashboard.
-    """
-    block = config["state_stats"]
-    candidates = [v for v in (state, state_abbr) if v]
-    # Prefer movement_stats_by_state — matches what the public dashboard shows.
-    tables = [t for t in (block.get("table"), block.get("fallback_table")) if t]
-
-    aggregate_row: dict | None = None
-    matched_table: str | None = None
-    matched_value: str | None = None
-    for table in tables:
-        if aggregate_row:
-            break
-        for val in candidates:
-            try:
-                rows = select(table, ["*"], filters=[f"{block['state_match_column']}=eq.{val}"], limit=1)
-            except SupabaseError as e:
-                if DEBUG:
-                    print(f"[supabase] {table} state match failed: {e.status}", file=sys.stderr)
-                continue
-            if rows:
-                aggregate_row = rows[0]
-                matched_table = table
-                matched_value = val
-                break
-
-    unresolved: list[str] = []
-    pdf_stats, pdf_err = _pdf_headline_stats(state_abbr or "")
-    if pdf_err:
-        unresolved.append(pdf_err)
-
-    state_family_count = None
-    avg_financial_loss = None
-    avg_months_lost = None
-    if aggregate_row:
-        state_family_count = aggregate_row.get(block["total_submissions_column"])
-        avg_financial_loss = aggregate_row.get(block["avg_financial_loss_column"])
-        avg_months_lost = aggregate_row.get(block["avg_months_lost_column"])
-        try:
-            if avg_financial_loss is not None and float(avg_financial_loss) > MAX_REASONABLE_FINANCIAL_LOSS:
-                avg_financial_loss = None
-        except (TypeError, ValueError):
-            avg_financial_loss = None
-        try:
-            if avg_months_lost is not None and not (0 < float(avg_months_lost) <= MAX_REASONABLE_MONTHS):
-                avg_months_lost = None
-        except (TypeError, ValueError):
-            avg_months_lost = None
-
-    # Prefer the dashboard family count when available — keeps Frame 1 in
-    # lock-step with the headline number families see on the dashboard.
-    # Fall back to the PDF count (post-dedup) and only then to whatever
-    # local Supabase query salvages.
-    final_family_count = (
-        state_family_count
-        if state_family_count is not None
-        else (pdf_stats or {}).get("state_family_count")
-    )
-
-    stats: dict[str, Any] = {
-        "families_approved": (aggregate_row or {}).get(block["approved_count_column"]),
-        "total_submissions": state_family_count,
-        "avg_financial_loss": avg_financial_loss,
-        "avg_months_lost": avg_months_lost,
-        "_source_table": matched_table,
-        "_match_value": matched_value,
-    }
-
-    if pdf_stats:
-        # Headline numbers come straight from the PDF helper. No locally
-        # recomputed medians — the share slide must match the PDF exactly.
-        stats.update({
-            "state_family_count": final_family_count,
-            "median_financial_loss": pdf_stats.get("median_financial_loss"),
-            "median_burden_sample_size": pdf_stats.get("median_burden_sample_size"),
-            "median_months_lost": pdf_stats.get("median_months_lost"),
-            "pro_se_pct": pdf_stats.get("pro_se_pct"),
-            "pro_se_count": pdf_stats.get("pro_se_count"),
-            "_pdf_state_family_count": pdf_stats.get("state_family_count"),
-            "_stats_source": pdf_stats.get("source"),
-        })
-        if not aggregate_row and not pdf_stats.get("state_family_count"):
-            return stats, f"state_stats: no rows for state='{state}' / abbr='{state_abbr}'"
-        if unresolved:
-            stats["_unresolved"] = unresolved
-        return stats, None
-
-    # PDF helper unreachable: fall back to the local Supabase recomputation
-    # so the build doesn't fail outright, but record the drift risk.
-    clean, clean_unresolved = resolve_clean_state_medians(state, state_abbr, config)
-    unresolved.extend(clean_unresolved)
-    stats.update(clean)
-    stats["state_family_count"] = (
-        state_family_count if state_family_count is not None else clean.get("state_family_count")
-    )
-    stats["raw_submission_count"] = clean.get("state_family_count")
-    if unresolved:
-        stats["_unresolved"] = unresolved
-    if not aggregate_row and not clean.get("clean_sample_size"):
-        return stats, f"state_stats: no rows for state='{state}' / abbr='{state_abbr}'"
-    return stats, None
 
 
 def resolve_family_reports(actor: dict, config: dict) -> tuple[list[dict], int | None, str | None]:
@@ -1737,33 +1636,13 @@ def parse_readme_state(state: str) -> dict:
 
 
 def resolve_movement_total(config: dict) -> tuple[int | None, str | None]:
-    """Sum of total_submissions across ALL rows (US + global) in movement_stats_by_state.
-
-    Matches the public dashboard's headline "FAMILIES DOCUMENTED" number
-    (e.g. 3,522 as of this writing). The dashboard's GET /api/survey endpoint
-    in standwithmeg-registry-clean does exactly this:
-        SUM(total_submissions) FROM movement_stats_by_state
-    """
-    block = config["state_stats"]
-    # movement_stats_by_state is the dashboard source — try that first.
-    tables = [t for t in (block.get("table"), block.get("fallback_table")) if t]
-    column = block["total_submissions_column"]
-    for table in tables:
-        try:
-            rows = select(table, [column], limit=5000)  # NO is_us filter — dashboard counts global too
-        except SupabaseError as e:
-            if DEBUG:
-                print(f"[supabase] movement total failed for {table}: {e.status}", file=sys.stderr)
-            continue
-        total = 0
-        for r in rows:
-            try:
-                total += int(r.get(column) or 0)
-            except (TypeError, ValueError):
-                pass
-        if total:
-            return total, None
-    return None, "movement_total: no aggregate rows found"
+    """Count canonical records after existing public-use exclusions."""
+    rows = select_all("movement_deduped_submissions", ["source_table", "source_id"],
+                      order="source_table.asc,source_id.asc")
+    decisions = select_all("admin_review_decisions", ["source_table", "source_id"],
+                           filters=["decision=in.(delete,superseded)"], order="id.asc")
+    excluded = {(r["source_table"], str(r["source_id"])) for r in decisions}
+    return sum((r["source_table"], str(r["source_id"])) not in excluded for r in rows), None
 
 
 # ---------------------------------------------------------------------------

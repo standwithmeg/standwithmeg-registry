@@ -749,7 +749,8 @@ def _paginated_select(
     table: str,
     columns: str,
     eq_filters: dict[str, str] | None = None,
-    order_by: str | None = None,
+    order_by: str | list[str] | None = None,
+    in_filters: dict[str, list[str]] | None = None,
 ) -> list[dict]:
     """Supabase caps each .select() at 1000 rows. Page through explicitly.
 
@@ -764,8 +765,11 @@ def _paginated_select(
         query = sb.table(table).select(columns)
         for col, val in (eq_filters or {}).items():
             query = query.eq(col, val)
+        for col, vals in (in_filters or {}).items():
+            query = query.in_(col, vals)
         if order_by:
-            query = query.order(order_by)
+            for column in ([order_by] if isinstance(order_by, str) else order_by):
+                query = query.order(column)
         resp = query.range(offset, offset + page_size - 1).execute()
         batch = resp.data or []
         if not batch:
@@ -974,22 +978,22 @@ def load_rows_from_supabase() -> list[list]:
         )
     sb: Client = create_client(url, key)
 
-    # Need email + created_at for dedup on top of the PDF display columns
-    survey_cols = _SURVEY_COLS + ",id,email,created_at"
-    legacy_cols = _LEGACY_COLS + ",id,email,created_at"
-
-    survey = _paginated_select(sb, "survey_submissions", survey_cols, order_by="id")
-    legacy = _paginated_select(sb, "legacy_submissions", legacy_cols, order_by="id")
-    hidden_submission_ids = _load_hidden_submission_ids(sb)
-    survey = [row for row in survey if str(row.get("id") or "") not in hidden_submission_ids]
-    count_separately_keys = _load_count_separately_keys(sb)
-
-    deduped = _dedup(survey, legacy, count_separately_keys)
-    rows = [_row_tuple(r) for r in deduped]
-    print(
-        f"  Loaded {len(survey)} survey + {len(legacy)} legacy = "
-        f"{len(survey) + len(legacy)} raw rows, deduped to {len(rows)} unique"
+    # Use the same canonical deduplicated records as the website, including
+    # legacy records and reviewed count-separately decisions. Apply existing
+    # public-use exclusions even when the installed view predates moderation.
+    decisions = _paginated_select(
+        sb, "admin_review_decisions", "source_table,source_id",
+        in_filters={"decision": ["delete", "superseded"]}, order_by="id",
     )
+    excluded = {(r["source_table"], str(r["source_id"])) for r in decisions}
+    records = _paginated_select(
+        sb, "movement_deduped_submissions", "*",
+        order_by=["source_table", "source_id"],
+    )
+    deduped = [dict(r, _src=r.get("source_priority", 1)) for r in records
+               if (r["source_table"], str(r["source_id"])) not in excluded]
+    rows = [_row_tuple(r) for r in deduped]
+    print(f"  Loaded {len(rows)} deduplicated, moderation-filtered survey records")
     return rows
 
 
