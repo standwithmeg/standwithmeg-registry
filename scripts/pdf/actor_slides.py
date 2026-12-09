@@ -106,13 +106,16 @@ def _match_actor(actor: dict, state: str, entries: list[dict]) -> dict | None:
         if dated[-1][0] > 0 and dated[-1][0] == dated[-2][0]:
             # A deploy can timestamp an approved canonical slug and its older
             # alias identically. The current public manifest takes precedence
-            # over archive-only aliases; equal-priority ambiguity still fails.
+            # over archive-only aliases. An exact canonical spelling can also
+            # resolve the tie; remaining ambiguity still fails.
             tied = [paths[slug] for stamp, slug in dated if stamp == dated[-1][0]]
             priorities = [entry.get("_manifest_priority", 999) for entry in tied]
             preferred = [entry for entry, priority in zip(tied, priorities) if priority == min(priorities)]
             if len(preferred) == 1:
                 return preferred[0]
-            exact = [entry for entry in preferred if _actor_name_key(entry.get("display_name") or "") == _actor_name_key(actor["name"])]
+            def exact_name(value: str) -> str:
+                return re.sub(r"[^\w]+", " ", value.casefold()).strip()
+            exact = [entry for entry in preferred if exact_name(entry.get("display_name") or "") == exact_name(actor["name"])]
             if len(exact) == 1:
                 return exact[0]
         if dated[-1][0] <= 0 or dated[-1][0] == dated[-2][0]:

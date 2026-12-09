@@ -270,6 +270,13 @@ class StatePdfReleaseTests(unittest.TestCase):
         with patch("actor_slides._published_timestamp", return_value=100):
             self.assertEqual(_match_actor(actor, "AL", _merge_manifests([old, current]))["slug"], "deanne_calhoun")
 
+    def test_same_date_exact_spelling_keeps_middle_initial(self) -> None:
+        current = {"state_abbr": "AL", "slug": "jason_k_spry", "display_name": "Jason K. Spry"}
+        old = {"state_abbr": "AL", "slug": "jason_spry", "display_name": "Jason Spry"}
+        actor = {"name": "Jason K. Spry", "name_aliases": ["Jason Spry"]}
+        with patch("actor_slides._published_timestamp", return_value=100):
+            self.assertEqual(_match_actor(actor, "AL", _merge_manifests([old, current]))["slug"], "jason_k_spry")
+
     def test_cover_gate_checks_registry_total_and_actual_rebuild_date(self) -> None:
         text = "295 Kansas families on record 538 children impacted Registry snapshot 6,603 total surveys across the registry Report rebuilt November 18, 2026 Data as of November 16, 2026"
         self.assertEqual(_cover_failures(text, "Kansas", 295, 538, "November 16, 2026", 6603, "November 18, 2026"), [])
