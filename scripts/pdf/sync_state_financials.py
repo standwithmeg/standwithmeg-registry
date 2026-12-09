@@ -1,20 +1,6 @@
-"""
-Write public/state-reports/financials.json from the live movement_stats_by_state
-view — the same source the public /api/survey endpoint reads.
-
-The public report dashboard normally shows live totals, but when Supabase is
-briefly unreachable it falls back to the static snapshot in
-lib/static-public-report-fallback.ts. That snapshot has no dollar totals of its
-own, so without this file the "Total Reported Loss" card degrades to the
-placeholder text "In state reports". Refreshing this file alongside the hourly
-PDF/share regeneration keeps a real, capped figure available for the fallback.
-
-The view already applies the $5M-per-submission outlier cap, so the totals here
-match the live dashboard exactly. Fails open: a read error leaves any existing
-financials.json untouched rather than breaking the regen batch.
-
-Usage:
-    python scripts/pdf/sync_state_financials.py
+"""Refresh the financial fallback from canonical deduplicated records after
+public-use exclusions, applying the existing $5M-per-record outlier rule.
+Read failures preserve the previous dated snapshot.
 """
 from __future__ import annotations
 
@@ -30,7 +16,7 @@ BASE_DIR = Path(__file__).resolve().parent
 WEBSITE_DIR = BASE_DIR.parent.parent
 FINANCIALS_PATH = WEBSITE_DIR / "public" / "state-reports" / "financials.json"
 
-VIEW = "movement_stats_by_state"
+VIEW = "movement_deduped_submissions + public-use exclusions"
 PAGE_SIZE = 1000
 
 
@@ -45,24 +31,20 @@ def _client() -> Client:
 
 
 def _load_rows(sb: Client) -> list[dict]:
-    """Page through the view (Supabase caps each select at 1000 rows)."""
-    rows: list[dict] = []
-    offset = 0
-    while True:
-        resp = (
-            sb.table(VIEW)
-            .select("state,total_financial_loss")
-            .range(offset, offset + PAGE_SIZE - 1)
-            .execute()
-        )
-        batch = resp.data or []
-        if not batch:
-            break
-        rows.extend(batch)
-        if len(batch) < PAGE_SIZE:
-            break
-        offset += PAGE_SIZE
-    return rows
+    from lib_supabase_rows import _paginated_select
+    decisions = _paginated_select(sb, "admin_review_decisions", "source_table,source_id",
+        in_filters={"decision": ["delete", "superseded"]}, order_by="id")
+    excluded = {(r["source_table"], str(r["source_id"])) for r in decisions}
+    records = _paginated_select(sb, "movement_deduped_submissions",
+        "source_table,source_id,state,total_financial_loss", order_by=["source_table", "source_id"])
+    totals = {}
+    for row in records:
+        if (row["source_table"], str(row["source_id"])) in excluded:
+            continue
+        loss = float(row.get("total_financial_loss") or 0)
+        if 0 <= loss <= 5_000_000:
+            totals[row["state"]] = totals.get(row["state"], 0) + loss
+    return [{"state": state, "total_financial_loss": loss} for state, loss in totals.items()]
 
 
 def main() -> int:
@@ -94,7 +76,7 @@ def main() -> int:
     out = {
         "_comment": (
             "Capped (<=5M/submission) total reported loss from the "
-            "movement_stats_by_state view. Auto-refreshed by "
+            "moderation-filtered deduplicated records. Auto-refreshed by "
             "scripts/pdf/sync_state_financials.py in the hourly regen workflow. "
             "Consumed by lib/static-public-report-fallback.ts so the public "
             "report's loss card shows a real figure even when live Supabase is "

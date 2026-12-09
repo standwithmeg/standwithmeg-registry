@@ -135,16 +135,17 @@ class SubmissionModerationTests(unittest.TestCase):
         self.assertEqual(actor["count"], 4)
 
     def test_hidden_survey_excluded_before_report_statistics_and_quotes(self):
-        source = [{"id": "hidden", "email": "one@example.invalid", "state_of_occurrence": "KS", "impact_quote": "PRIVATE"},
-                  {"id": "visible", "email": "two@example.invalid", "state_of_occurrence": "KS"}]
+        source = [{"source_table": "survey_submissions", "source_id": "hidden", "impact_quote": "PRIVATE"},
+                  {"source_table": "survey_submissions", "source_id": "visible"},
+                  {"source_table": "legacy_submissions", "source_id": "hidden"}]
         before = copy.deepcopy(source)
+        decisions = [{"source_table": "survey_submissions", "source_id": "hidden"}]
         with patch.object(rows, "create_client"), \
-             patch.object(rows, "_paginated_select", side_effect=lambda sb, table, *args, **kwargs: source if table == "survey_submissions" else []), \
-             patch.object(rows, "_load_hidden_submission_ids", return_value={"hidden"}), \
-             patch.object(rows, "_load_count_separately_keys", return_value=set()), \
+             patch.object(rows, "_paginated_select", side_effect=lambda sb, table, *args, **kwargs: source if table == "movement_deduped_submissions" else decisions), \
              patch.object(rows, "_row_tuple", side_effect=lambda row: row):
             result = rows.load_rows_from_supabase()
-        self.assertEqual([row["id"] for row in result], ["visible"])
+        self.assertEqual([(r["source_table"], r["source_id"]) for r in result],
+            [("survey_submissions", "visible"), ("legacy_submissions", "hidden")])
         self.assertEqual(source, before)
 
     def test_only_exclusion_decisions_hide_and_lookup_failure_stops_generation(self):

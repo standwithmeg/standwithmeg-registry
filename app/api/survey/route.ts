@@ -17,7 +17,7 @@ import {
   queueStateRegenerationIfReportThresholdReached,
 } from "../../../lib/threshold-regeneration";
 import { sendSurveyConfirmationEmail } from "../../../lib/survey-confirmation-email";
-import { withSupabaseReadTimeout } from "../../../lib/supabase-timeout";
+import { loadReportingRecords } from "../../../lib/reporting-records";
 import { createHash } from "crypto";
 import { after } from "next/server";
 import { refreshPublicActorCache } from "./court-actors/route";
@@ -655,7 +655,7 @@ export async function POST(request: Request) {
 }
 
 // GET — public summary (total count + by-state breakdown, no PII)
-// Uses movement_stats_by_state which applies outlier thresholds ($5M cap)
+// Uses deduplicated records, public exclusions, and the $5M loss cap
 // so bogus financial entries don't inflate the public-facing totals.
 let reportStatsCache:
   | { expiresAt: number; promise: Promise<{ total: number; by_state: unknown[] }> }
@@ -665,26 +665,21 @@ const REPORT_STATS_CACHE_TTL_MS = 5 * 60 * 1000;
 async function computeReportStats(): Promise<{ total: number; by_state: unknown[] }> {
   const adminSupabase = createAdminSupabaseClient();
 
-  const byStateResult = await withSupabaseReadTimeout(
-    adminSupabase.from("movement_stats_by_state").select("*"),
-    "movement_stats_by_state",
-  );
-
-  if (byStateResult.error) throw byStateResult.error;
-
-  if (!byStateResult.data || byStateResult.data.length === 0) {
-    return loadStaticSurveySummary();
+  const rows = await loadReportingRecords(adminSupabase);
+  const grouped = new Map<string, { state: string; is_us: boolean; total_submissions: number; total_financial_loss: number; approved_count: number; last_submission_at: string | null }>();
+  for (const row of rows) {
+    const state = row.is_us ? row.state : normalizeOutsideCountryForReporting(row.state);
+    const key = `${row.is_us}:${state}`;
+    const summary = grouped.get(key) ?? { state, is_us: row.is_us, total_submissions: 0, total_financial_loss: 0, approved_count: 0, last_submission_at: null };
+    summary.total_submissions++;
+    if (row.approved) summary.approved_count++;
+    const loss = Number(row.total_financial_loss) || 0;
+    if (loss >= 0 && loss <= 5_000_000) summary.total_financial_loss += loss;
+    if (row.created_at && (!summary.last_submission_at || row.created_at > summary.last_submission_at)) summary.last_submission_at = row.created_at;
+    grouped.set(key, summary);
   }
-
-  const byState = (byStateResult.data ?? []).map(row => {
-    const r = row as { is_us?: boolean; state?: string | null };
-    return r.is_us ? r : { ...r, state: normalizeOutsideCountryForReporting(r.state) };
-  });
-  const byStateRows = byState as Array<{ total_submissions: number | null }>;
-  const total = byStateRows.reduce(
-    (sum, row) => sum + (Number(row.total_submissions) || 0),
-    0
-  );
+  const byState = [...grouped.values()];
+  const total = rows.length;
 
   return { total, by_state: byState };
 }
