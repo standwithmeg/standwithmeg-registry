@@ -57,12 +57,12 @@ class SubmissionModerationTests(unittest.TestCase):
         for decision in ["duplicate", "submitter_hidden"]:
             self.assertEqual(self.load_actors(source, reviews={"row-3": decision})["KS"][0]["submission_count"], 3)
 
-    def test_family_gate_and_submission_total_remain_separate(self):
+    def test_actor_total_counts_each_family_once_across_repeat_submissions_and_roles(self):
         source = self.actors()
         source[3]["survey_submissions"]["email"] = source[0]["survey_submissions"]["email"]
         source.append({**copy.deepcopy(source[0]), "id": "same-submission-other-role", "role": "GAL"})
         actor = self.load_actors(source)["KS"][0]
-        self.assertEqual((actor["count"], actor["submission_count"]), (3, 4))
+        self.assertEqual((actor["count"], actor["submission_count"]), (3, 3))
         source[2]["survey_submissions"]["email"] = source[0]["survey_submissions"]["email"]
         self.assertEqual(self.load_actors(source), {})
 

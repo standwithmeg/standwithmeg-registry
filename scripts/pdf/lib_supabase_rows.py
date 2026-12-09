@@ -646,7 +646,7 @@ def load_public_court_actors_from_supabase(state_filter: str | None = None) -> d
             or _most_common(bucket["court_counts"])
             or ""
         ).strip() or None
-        submission_count = len(bucket["submission_ids"])
+        submission_count = len(bucket["families"])
         by_state[location].append({
             "role": display_role,
             "name": display_name,
