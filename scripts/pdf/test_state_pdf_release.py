@@ -173,7 +173,7 @@ class StatePdfReleaseTests(unittest.TestCase):
         current = {"state_abbr": "KS", "slug": "example_actor", "photo_url": None, "family_count": 4}
         archived = {**current, "photo_url": "/court-actors/ks/example_actor/image_1080.png", "family_count": 3}
         merged = _merge_manifests([current], [archived])
-        self.assertEqual(merged, [{**current, "photo_url": archived["photo_url"]}])
+        self.assertEqual(merged, [{**current, "photo_url": archived["photo_url"], "_manifest_priority": 0}])
         self.assertIsNone(current["photo_url"])
 
     def _attach_with_photo_evidence(self, photo, timestamps=(100, 100)):
@@ -253,6 +253,29 @@ class StatePdfReleaseTests(unittest.TestCase):
         with patch("actor_slides._published_timestamp", return_value=0):
             with self.assertRaises(ValueError):
                 _match_actor({"name": "Sue Crane"}, "MO", [old, new])
+
+    def test_identical_deploy_dates_prefer_current_public_manifest_over_archive_alias(self) -> None:
+        current = {"state_abbr": "MO", "slug": "sue_crane", "display_name": "Sue Crane"}
+        archive = {"state_abbr": "MO", "slug": "sue_m_crane", "display_name": "Sue Crane"}
+        entries = _merge_manifests([current], [archive])
+        with patch("actor_slides._published_timestamp", return_value=100):
+            self.assertEqual(_match_actor({"name": "Sue Crane"}, "MO", entries)["slug"], "sue_crane")
+            with self.assertRaises(ValueError):
+                _match_actor({"name": "Sue Crane"}, "MO", _merge_manifests([current, archive]))
+
+    def test_same_date_approved_alias_uses_exact_current_canonical_spelling(self) -> None:
+        current = {"state_abbr": "AL", "slug": "deanne_calhoun", "display_name": "DeAnne Calhoun"}
+        old = {"state_abbr": "AL", "slug": "deanne_calhoon", "display_name": "DeAnne Calhoon"}
+        actor = {"name": "DeAnne Calhoun", "name_aliases": ["DeAnne Calhoon"]}
+        with patch("actor_slides._published_timestamp", return_value=100):
+            self.assertEqual(_match_actor(actor, "AL", _merge_manifests([old, current]))["slug"], "deanne_calhoun")
+
+    def test_same_date_exact_spelling_keeps_middle_initial(self) -> None:
+        current = {"state_abbr": "AL", "slug": "jason_k_spry", "display_name": "Jason K. Spry"}
+        old = {"state_abbr": "AL", "slug": "jason_spry", "display_name": "Jason Spry"}
+        actor = {"name": "Jason K. Spry", "name_aliases": ["Jason Spry"]}
+        with patch("actor_slides._published_timestamp", return_value=100):
+            self.assertEqual(_match_actor(actor, "AL", _merge_manifests([old, current]))["slug"], "jason_k_spry")
 
     def test_cover_gate_checks_registry_total_and_actual_rebuild_date(self) -> None:
         text = "295 Kansas families on record 538 children impacted Registry snapshot 6,603 total surveys across the registry Report rebuilt November 18, 2026 Data as of November 16, 2026"

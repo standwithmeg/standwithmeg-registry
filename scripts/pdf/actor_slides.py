@@ -50,11 +50,11 @@ def load_slide_manifest() -> list[dict]:
 
 def _merge_manifests(*groups: list[dict]) -> list[dict]:
     entries = {}
-    for group in groups:
+    for priority, group in enumerate(groups):
         for entry in group:
             key = (str(entry.get("state_abbr", "")).upper(), entry.get("slug"))
             if key not in entries:
-                entries[key] = dict(entry)
+                entries[key] = {**entry, "_manifest_priority": priority}
             elif not entries[key].get("photo_url") and entry.get("photo_url"):
                 entries[key]["photo_url"] = entry["photo_url"]
     return list(entries.values())
@@ -103,6 +103,21 @@ def _match_actor(actor: dict, state: str, entries: list[dict]) -> dict | None:
         # (which can decrease after moderation), to select the newest slide.
         dated = sorted((_published_timestamp(entry, state), slug)
                        for slug, entry in paths.items())
+        if dated[-1][0] > 0 and dated[-1][0] == dated[-2][0]:
+            # A deploy can timestamp an approved canonical slug and its older
+            # alias identically. The current public manifest takes precedence
+            # over archive-only aliases. An exact canonical spelling can also
+            # resolve the tie; remaining ambiguity still fails.
+            tied = [paths[slug] for stamp, slug in dated if stamp == dated[-1][0]]
+            priorities = [entry.get("_manifest_priority", 999) for entry in tied]
+            preferred = [entry for entry, priority in zip(tied, priorities) if priority == min(priorities)]
+            if len(preferred) == 1:
+                return preferred[0]
+            def exact_name(value: str) -> str:
+                return re.sub(r"[^\w]+", " ", value.casefold()).strip()
+            exact = [entry for entry in preferred if exact_name(entry.get("display_name") or "") == exact_name(actor["name"])]
+            if len(exact) == 1:
+                return exact[0]
         if dated[-1][0] <= 0 or dated[-1][0] == dated[-2][0]:
             raise ValueError(f"Cannot establish latest public slide for {actor['name']} in {state}")
         return paths[dated[-1][1]]
