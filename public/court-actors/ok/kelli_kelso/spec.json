@@ -26,27 +26,22 @@
     "actor_bucket_key": "keli kelso|OK"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-j_hta6pk/New Final Post and Capcut template/export/kelli_kelso/image_1080.png",
+    "path": "/tmp/swm-share-pages-8trzrfg8/New Final Post and Capcut template/export/kelli_kelso/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
-    "families_approved": 117,
-    "total_submissions": 263,
-    "avg_financial_loss": 116750.0,
-    "avg_months_lost": 28.0,
-    "_source_table": "movement_stats_by_state",
-    "_match_value": "OK",
+    "state_abbr": "OK",
     "state_family_count": 263,
     "median_financial_loss": 100375,
     "median_burden_sample_size": 138,
     "median_months_lost": 16,
     "pro_se_pct": 39.5,
     "pro_se_count": 104,
-    "_pdf_state_family_count": 263,
-    "_stats_source": "scripts/pdf/state_stats_for_share.py"
+    "source": "scripts/pdf/state_stats_for_share.py",
+    "total_submissions": 263
   },
-  "movement_total": 6938,
+  "movement_total": 6948,
   "supabase": {
     "report_count": 3,
     "actor_report_count": 3,
@@ -63,14 +58,14 @@
       {
         "comment_text": "Horrible attorney made deal with the other Attorney behind the table in my divorce. Did not fight for my child does not care about anything about the money. She is the reason we are still stuck in this horrible position six years later. Lied and told me that the judge would not honor the GAL’s recommendation never even got to speak to the judge. My attorney made a deal with his attorney for [redacted] against the GAL‘s recommendations and led me to believe there was no choice",
         "author": "Anonymous parent",
-        "source": "scripts/pdf/lib_supabase_rows.py",
-        "court_or_county": "Cleveland County"
+        "source": "court_actors.notes"
       }
     ]
   },
   "export_dir": "New Final Post and Capcut template/export/kelli_kelso",
   "unresolved": [
-    "public_family_count_api: no actors returned for state='OK'"
+    "public_family_count_api: no actors returned for state='OK'",
+    "pdf_public_actor: no 'Kellie Kelso' in cache for OK"
   ],
   "guardrails": {
     "voice": "families reported / submitted / alleged — never 'this person did X'",

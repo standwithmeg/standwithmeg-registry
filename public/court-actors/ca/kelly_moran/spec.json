@@ -9,15 +9,16 @@
     "role": "Commissioner",
     "court": "Menifee family court riverside county",
     "county": "Menifee family court riverside county",
-    "court_or_county": "Menifee justice center",
+    "court_or_county": "Riverside",
     "state": "CA",
     "state_abbr": "CA",
-    "mention_count": 2,
-    "family_count": 2,
-    "public_family_count": 2,
+    "mention_count": 3,
+    "family_count": 3,
+    "public_family_count": 3,
     "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 2,
+    "actor_report_count": 3,
     "supabase_row_ids": [
+      "8b028515-8c9a-4b34-9ac2-fe4529ec7067",
       "3bc345cc-86ce-4564-8f8b-35dbe7271f4c",
       "91b120a8-1fbf-463f-a6a6-615c8a0e7a69"
     ],
@@ -30,26 +31,21 @@
     "policy": "covers_only"
   },
   "state_stats": {
-    "families_approved": 356,
-    "total_submissions": 547,
-    "avg_financial_loss": 258614.45,
-    "avg_months_lost": 33.3,
-    "_source_table": "movement_stats_by_state",
-    "_match_value": "CA",
-    "state_family_count": 547,
+    "state_abbr": "CA",
+    "state_family_count": 549,
     "median_financial_loss": 221250,
     "median_burden_sample_size": 242,
-    "median_months_lost": 20,
+    "median_months_lost": 19,
     "pro_se_pct": 59.2,
-    "pro_se_count": 324,
-    "_pdf_state_family_count": 547,
-    "_stats_source": "scripts/pdf/state_stats_for_share.py"
+    "pro_se_count": 325,
+    "source": "scripts/pdf/state_stats_for_share.py",
+    "total_submissions": 549
   },
-  "movement_total": 6922,
+  "movement_total": 6948,
   "supabase": {
-    "report_count": 2,
-    "actor_report_count": 2,
-    "family_count": 2,
+    "report_count": 3,
+    "actor_report_count": 3,
+    "family_count": 3,
     "family_reports": [
       {
         "body": "Family Court put the abusers rights before those of the innocent victims, which include the children.",

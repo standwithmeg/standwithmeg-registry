@@ -1,0 +1,74 @@
+{
+  "schema_version": 2,
+  "actor": {
+    "slug": "luke_boyer",
+    "display_name": "Luke Boyer",
+    "title": "",
+    "first_name": "Luke",
+    "last_name": "Boyer",
+    "role": "Judge",
+    "court": "Jasper",
+    "county": "Jasper",
+    "court_or_county": "Jasper",
+    "state": "MO",
+    "state_abbr": "MO",
+    "mention_count": 0,
+    "family_count": 0,
+    "public_family_count": 0,
+    "public_family_count_source": "local_resolver_fallback",
+    "actor_report_count": 0,
+    "supabase_row_ids": [],
+    "actor_row_id": null,
+    "actor_bucket_key": "luke boyer|MO"
+  },
+  "photo": {
+    "path": null,
+    "exists": false,
+    "policy": "covers_only"
+  },
+  "state_stats": {
+    "state_abbr": "MO",
+    "state_family_count": 331,
+    "median_financial_loss": 77650,
+    "median_burden_sample_size": 161,
+    "median_months_lost": 21,
+    "pro_se_pct": 50.2,
+    "pro_se_count": 166,
+    "source": "scripts/pdf/state_stats_for_share.py",
+    "total_submissions": 331
+  },
+  "movement_total": 6948,
+  "supabase": {
+    "report_count": 0,
+    "actor_report_count": 0,
+    "family_count": 0,
+    "family_reports": [],
+    "public_comments": []
+  },
+  "export_dir": "New Final Post and Capcut template/export/luke_boyer",
+  "unresolved": [
+    "public_family_count_api: no actors returned for state='MO'",
+    "family_reports: no submission_ids on actor",
+    "public_comments: no merged comments or raw notes available"
+  ],
+  "guardrails": {
+    "voice": "families reported / submitted / alleged — never 'this person did X'",
+    "footer": "Family-reported submissions.",
+    "strike_through_reserved_for": [
+      "isolated",
+      "dismissed",
+      "ignored"
+    ],
+    "no_minors": true,
+    "no_case_numbers": true
+  },
+  "public_share": {
+    "recommended_route": "/court-actors/mo/luke_boyer/share.html",
+    "draft_only": true
+  },
+  "render": {
+    "selected_quotes": [],
+    "quote_page_count": 1
+  },
+  "cta": "STANDWITHMEG.COM ↗"
+}

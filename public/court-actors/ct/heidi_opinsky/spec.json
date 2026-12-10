@@ -29,27 +29,22 @@
     "actor_bucket_key": null
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-62ukwzef/New Final Post and Capcut template/export/heidi_opinsky/image_1080.png",
+    "path": "/tmp/swm-share-pages-8trzrfg8/New Final Post and Capcut template/export/heidi_opinsky/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
-    "families_approved": 46,
-    "total_submissions": 77,
-    "avg_financial_loss": 356495.19,
-    "avg_months_lost": 34.5,
-    "_source_table": "movement_stats_by_state",
-    "_match_value": "CT",
+    "state_abbr": "CT",
     "state_family_count": 77,
     "median_financial_loss": 220000,
     "median_burden_sample_size": 42,
     "median_months_lost": 24,
     "pro_se_pct": 66.2,
     "pro_se_count": 51,
-    "_pdf_state_family_count": 77,
-    "_stats_source": "scripts/pdf/state_stats_for_share.py"
+    "source": "scripts/pdf/state_stats_for_share.py",
+    "total_submissions": 77
   },
-  "movement_total": 6894,
+  "movement_total": 6948,
   "supabase": {
     "report_count": 6,
     "actor_report_count": 6,

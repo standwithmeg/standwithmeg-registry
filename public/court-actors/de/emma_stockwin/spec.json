@@ -30,22 +30,17 @@
     "policy": "covers_only"
   },
   "state_stats": {
-    "families_approved": 5,
-    "total_submissions": 12,
-    "avg_financial_loss": 69911.0,
-    "avg_months_lost": 20.1,
-    "_source_table": "movement_stats_by_state",
-    "_match_value": "DE",
+    "state_abbr": "DE",
     "state_family_count": 12,
     "median_financial_loss": 175900,
     "median_burden_sample_size": 2,
     "median_months_lost": 14,
     "pro_se_pct": 75.0,
     "pro_se_count": 9,
-    "_pdf_state_family_count": 12,
-    "_stats_source": "scripts/pdf/state_stats_for_share.py"
+    "source": "scripts/pdf/state_stats_for_share.py",
+    "total_submissions": 12
   },
-  "movement_total": 6637,
+  "movement_total": 6948,
   "supabase": {
     "report_count": 2,
     "actor_report_count": 2,

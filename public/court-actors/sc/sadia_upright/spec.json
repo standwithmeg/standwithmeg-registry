@@ -27,27 +27,22 @@
     "actor_bucket_key": "sadia upright|SC"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-j_hta6pk/New Final Post and Capcut template/export/sadia_upright/image_1080.png",
+    "path": "/tmp/swm-share-pages-8trzrfg8/New Final Post and Capcut template/export/sadia_upright/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
-    "families_approved": 80,
-    "total_submissions": 142,
-    "avg_financial_loss": 240848.11,
-    "avg_months_lost": 25.8,
-    "_source_table": "movement_stats_by_state",
-    "_match_value": "SC",
+    "state_abbr": "SC",
     "state_family_count": 142,
     "median_financial_loss": 102000,
     "median_burden_sample_size": 90,
     "median_months_lost": 18,
     "pro_se_pct": 54.9,
     "pro_se_count": 78,
-    "_pdf_state_family_count": 142,
-    "_stats_source": "scripts/pdf/state_stats_for_share.py"
+    "source": "scripts/pdf/state_stats_for_share.py",
+    "total_submissions": 142
   },
-  "movement_total": 6938,
+  "movement_total": 6948,
   "supabase": {
     "report_count": 4,
     "actor_report_count": 4,

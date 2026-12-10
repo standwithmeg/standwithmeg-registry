@@ -1,0 +1,98 @@
+{
+  "schema_version": 2,
+  "actor": {
+    "slug": "judge_dewey",
+    "display_name": "Judge Judge Dewey",
+    "title": "Judge",
+    "first_name": "Judge",
+    "last_name": "Dewey",
+    "role": "Judge",
+    "court": "Sedgwick",
+    "county": "Sedgwick",
+    "court_or_county": "Sedgwick",
+    "state": "KS",
+    "state_abbr": "KS",
+    "mention_count": 2,
+    "family_count": 2,
+    "public_family_count": 2,
+    "public_family_count_source": "local_resolver_fallback",
+    "actor_report_count": 2,
+    "supabase_row_ids": [
+      "7295fec7-2701-4adf-8a2e-6b19e7398944",
+      "4656b5fd-567c-4634-ad3f-9f780c6707cd"
+    ],
+    "actor_row_id": null,
+    "actor_bucket_key": "dewey|KS"
+  },
+  "photo": {
+    "path": null,
+    "exists": false,
+    "policy": "covers_only"
+  },
+  "state_stats": {
+    "state_abbr": "KS",
+    "state_family_count": 300,
+    "median_financial_loss": 97205,
+    "median_burden_sample_size": 156,
+    "median_months_lost": 18,
+    "pro_se_pct": 48.0,
+    "pro_se_count": 144,
+    "source": "scripts/pdf/state_stats_for_share.py",
+    "total_submissions": 300
+  },
+  "movement_total": 6948,
+  "supabase": {
+    "report_count": 2,
+    "actor_report_count": 2,
+    "family_count": 2,
+    "family_reports": [
+      {
+        "body": "Systematically destroyed and traumatized my daughter. Set her up to go into an abusive relationship. My daughter wrote the judge a personal letter, called dcf, and reported her fathers abuse to the police twice. She was totally ignored and forced to remain with her psychopathic abusive father.",
+        "state": "KS",
+        "county": "No",
+        "row_id": "871ead0b-23bc-48e4-9a07-94824d1825e6"
+      }
+    ],
+    "public_comments": [
+      {
+        "comment_text": "Awarded 98% custody to violent father - made this judgement based on layers of hearsay and zero evidence. Teen child wrote letter directly to him, pleading for help to escape and he did nothing.",
+        "author": "Anonymous parent",
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Sedgwick"
+      }
+    ]
+  },
+  "export_dir": "New Final Post and Capcut template/export/judge_dewey",
+  "unresolved": [
+    "public_family_count_api: no actors returned for state='KS'"
+  ],
+  "guardrails": {
+    "voice": "families reported / submitted / alleged — never 'this person did X'",
+    "footer": "Family-reported submissions.",
+    "strike_through_reserved_for": [
+      "isolated",
+      "dismissed",
+      "ignored"
+    ],
+    "no_minors": true,
+    "no_case_numbers": true
+  },
+  "public_share": {
+    "recommended_route": "/court-actors/ks/judge_dewey/share.html",
+    "draft_only": true
+  },
+  "render": {
+    "selected_quotes": [
+      {
+        "body": "Awarded 98% custody to violent father - made this judgement based on layers of hearsay and zero evidence. Teen child wrote letter directly to him, pleading for help to escape and he did nothing.",
+        "kind": "comment"
+      },
+      {
+        "body": "Systematically destroyed and traumatized my daughter. Set her up to go into an abusive relationship. My daughter wrote the judge a personal letter, called dcf, and reported her fathers abuse to the police twice. She was totally ignored and forced to remain with her psychopathic abusive father.",
+        "kind": "family_report"
+      }
+    ],
+    "quote_page_count": 2
+  },
+  "cta": "STANDWITHMEG.COM ↗"
+}

@@ -32,22 +32,17 @@
     "policy": "covers_only"
   },
   "state_stats": {
-    "families_approved": 15,
-    "total_submissions": 21,
-    "avg_financial_loss": 264546.05,
-    "avg_months_lost": 27.4,
-    "_source_table": "movement_stats_by_state",
-    "_match_value": "RI",
+    "state_abbr": "RI",
     "state_family_count": 21,
     "median_financial_loss": 164000,
     "median_burden_sample_size": 9,
     "median_months_lost": 24,
     "pro_se_pct": 47.6,
     "pro_se_count": 10,
-    "_pdf_state_family_count": 21,
-    "_stats_source": "scripts/pdf/state_stats_for_share.py"
+    "source": "scripts/pdf/state_stats_for_share.py",
+    "total_submissions": 21
   },
-  "movement_total": 6637,
+  "movement_total": 6948,
   "supabase": {
     "report_count": 4,
     "actor_report_count": 4,

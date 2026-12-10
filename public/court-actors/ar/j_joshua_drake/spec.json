@@ -13,10 +13,10 @@
     "state": "AR",
     "state_abbr": "AR",
     "mention_count": null,
-    "family_count": 5,
+    "family_count": 7,
     "public_family_count": 0,
     "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 5,
+    "actor_report_count": 7,
     "supabase_row_ids": null,
     "actor_row_id": null,
     "actor_bucket_key": "j joshua drake|AR"
@@ -27,26 +27,21 @@
     "policy": "covers_only"
   },
   "state_stats": {
-    "families_approved": 43,
-    "total_submissions": 103,
-    "avg_financial_loss": 139946.6,
-    "avg_months_lost": 34.5,
-    "_source_table": "movement_stats_by_state",
-    "_match_value": "AR",
-    "state_family_count": 103,
-    "median_financial_loss": 108700,
-    "median_burden_sample_size": 45,
+    "state_abbr": "AR",
+    "state_family_count": 106,
+    "median_financial_loss": 101930,
+    "median_burden_sample_size": 46,
     "median_months_lost": 20,
-    "pro_se_pct": 38.8,
+    "pro_se_pct": 37.7,
     "pro_se_count": 40,
-    "_pdf_state_family_count": 103,
-    "_stats_source": "scripts/pdf/state_stats_for_share.py"
+    "source": "scripts/pdf/state_stats_for_share.py",
+    "total_submissions": 106
   },
-  "movement_total": 6934,
+  "movement_total": 6948,
   "supabase": {
-    "report_count": 5,
-    "actor_report_count": 5,
-    "family_count": 5,
+    "report_count": 7,
+    "actor_report_count": 7,
+    "family_count": 7,
     "family_reports": [],
     "public_comments": []
   },
@@ -54,7 +49,7 @@
   "unresolved": [
     "court_actors: no rows match name~'J. Joshua Drake' state='AR'",
     "public_family_count_api: no actors returned for state='AR'",
-    "family_count: lookup and previous spec returned 0 — using report_count=5 as fallback"
+    "family_count: lookup and previous spec returned 0 — using report_count=7 as fallback"
   ],
   "guardrails": {
     "voice": "families reported / submitted / alleged — never 'this person did X'",

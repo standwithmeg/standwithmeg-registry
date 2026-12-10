@@ -28,27 +28,22 @@
     "actor_bucket_key": "adam belo|NY"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-ciowhcp6/New Final Post and Capcut template/export/adam_bello/image_1080.png",
+    "path": "/tmp/swm-share-pages-8trzrfg8/New Final Post and Capcut template/export/adam_bello/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
-    "families_approved": 131,
-    "total_submissions": 206,
-    "avg_financial_loss": 199052.72,
-    "avg_months_lost": 29.6,
-    "_source_table": "movement_stats_by_state",
-    "_match_value": "NY",
+    "state_abbr": "NY",
     "state_family_count": 206,
     "median_financial_loss": 181525,
     "median_burden_sample_size": 74,
     "median_months_lost": 18,
     "pro_se_pct": 39.3,
     "pro_se_count": 81,
-    "_pdf_state_family_count": 206,
-    "_stats_source": "scripts/pdf/state_stats_for_share.py"
+    "source": "scripts/pdf/state_stats_for_share.py",
+    "total_submissions": 206
   },
-  "movement_total": 6934,
+  "movement_total": 6948,
   "supabase": {
     "report_count": 5,
     "actor_report_count": 5,

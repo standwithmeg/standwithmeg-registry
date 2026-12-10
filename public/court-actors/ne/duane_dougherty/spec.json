@@ -30,22 +30,17 @@
     "policy": "covers_only"
   },
   "state_stats": {
-    "families_approved": 36,
-    "total_submissions": 57,
-    "avg_financial_loss": 191168.57,
-    "avg_months_lost": 33.4,
-    "_source_table": "movement_stats_by_state",
-    "_match_value": "NE",
-    "state_family_count": 57,
+    "state_abbr": "NE",
+    "state_family_count": 58,
     "median_financial_loss": 140810,
     "median_burden_sample_size": 21,
     "median_months_lost": 18,
-    "pro_se_pct": 47.4,
+    "pro_se_pct": 46.6,
     "pro_se_count": 27,
-    "_pdf_state_family_count": 57,
-    "_stats_source": "scripts/pdf/state_stats_for_share.py"
+    "source": "scripts/pdf/state_stats_for_share.py",
+    "total_submissions": 58
   },
-  "movement_total": 6894,
+  "movement_total": 6948,
   "supabase": {
     "report_count": 2,
     "actor_report_count": 2,

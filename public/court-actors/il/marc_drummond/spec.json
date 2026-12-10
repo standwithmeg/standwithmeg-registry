@@ -1,0 +1,76 @@
+{
+  "schema_version": 2,
+  "actor": {
+    "slug": "marc_drummond",
+    "display_name": "Marc Drummond",
+    "title": "",
+    "first_name": "Marc",
+    "last_name": "Drummond",
+    "role": "Custody Evaluator",
+    "court": "Will",
+    "county": "Kane",
+    "court_or_county": "Will",
+    "state": "IL",
+    "state_abbr": "IL",
+    "mention_count": 2,
+    "family_count": 2,
+    "public_family_count": 2,
+    "public_family_count_source": "local_resolver_fallback",
+    "actor_report_count": 2,
+    "supabase_row_ids": [
+      "86035a95-4d95-4f0e-87af-e8f626d9a086",
+      "aaf1ec74-9a26-474b-831b-a9a6397e33bc"
+    ],
+    "actor_row_id": null,
+    "actor_bucket_key": "marc drumond|IL"
+  },
+  "photo": {
+    "path": null,
+    "exists": false,
+    "policy": "covers_only"
+  },
+  "state_stats": {
+    "state_abbr": "IL",
+    "state_family_count": 193,
+    "median_financial_loss": 126875,
+    "median_burden_sample_size": 116,
+    "median_months_lost": 15,
+    "pro_se_pct": 48.2,
+    "pro_se_count": 93,
+    "source": "scripts/pdf/state_stats_for_share.py",
+    "total_submissions": 193
+  },
+  "movement_total": 6948,
+  "supabase": {
+    "report_count": 2,
+    "actor_report_count": 2,
+    "family_count": 2,
+    "family_reports": [],
+    "public_comments": []
+  },
+  "export_dir": "New Final Post and Capcut template/export/marc_drummond",
+  "unresolved": [
+    "public_family_count_api: no actors returned for state='IL'",
+    "public_comments: no merged comments or raw notes available"
+  ],
+  "guardrails": {
+    "voice": "families reported / submitted / alleged — never 'this person did X'",
+    "footer": "Family-reported submissions.",
+    "strike_through_reserved_for": [
+      "isolated",
+      "dismissed",
+      "ignored"
+    ],
+    "no_minors": true,
+    "no_case_numbers": true
+  },
+  "public_share": {
+    "recommended_route": "/court-actors/il/marc_drummond/share.html",
+    "draft_only": true
+  },
+  "render": {
+    "selected_quotes": [],
+    "quote_page_count": 1
+  },
+  "cta": "STANDWITHMEG.COM ↗"
+}

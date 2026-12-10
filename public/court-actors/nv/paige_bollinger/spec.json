@@ -19,11 +19,11 @@
     "actor_report_count": 6,
     "supabase_row_ids": [
       "f3cfaacd-7b7f-4a18-924e-42f1716af515",
-      "1e502a02-980c-4ce4-90cc-ba5b93582766",
       "fede59f1-bf4c-47a7-be86-ed64e92ba8e9",
       "385ed76b-e03c-419d-9e98-704bcd98255f",
       "a3f2fb4b-c3ec-4ae7-bccb-b93daf5db7c6",
-      "2cece675-0a10-4360-a2c1-766cfd01f949"
+      "2cece675-0a10-4360-a2c1-766cfd01f949",
+      "1e502a02-980c-4ce4-90cc-ba5b93582766"
     ],
     "actor_row_id": null,
     "actor_bucket_key": "paige bolinger|NV"
@@ -34,22 +34,17 @@
     "policy": "covers_only"
   },
   "state_stats": {
-    "families_approved": 37,
-    "total_submissions": 56,
-    "avg_financial_loss": 151264.45,
-    "avg_months_lost": 27.7,
-    "_source_table": "movement_stats_by_state",
-    "_match_value": "NV",
+    "state_abbr": "NV",
     "state_family_count": 56,
     "median_financial_loss": 177358,
     "median_burden_sample_size": 18,
     "median_months_lost": 12,
     "pro_se_pct": 57.1,
     "pro_se_count": 32,
-    "_pdf_state_family_count": 56,
-    "_stats_source": "scripts/pdf/state_stats_for_share.py"
+    "source": "scripts/pdf/state_stats_for_share.py",
+    "total_submissions": 56
   },
-  "movement_total": 6637,
+  "movement_total": 6948,
   "supabase": {
     "report_count": 6,
     "actor_report_count": 6,
@@ -93,11 +88,6 @@
         "source": "court_actors.notes"
       },
       {
-        "comment_text": "Ignored evidence",
-        "author": "Anonymous parent",
-        "source": "court_actors.notes"
-      },
-      {
         "comment_text": "Ignored all court filings relied solely on CPs’ word",
         "author": "Anonymous parent",
         "source": "court_actors.notes"
@@ -114,6 +104,11 @@
       },
       {
         "comment_text": "She has upheld perjury from the case worker in my case and ignored extenuating circumstances for my case like the fact that im disabled and and crippled. Still working. And have provided ample medical care for my daughter her entire life.",
+        "author": "Anonymous parent",
+        "source": "court_actors.notes"
+      },
+      {
+        "comment_text": "Ignored evidence",
         "author": "Anonymous parent",
         "source": "court_actors.notes"
       }
@@ -142,10 +137,6 @@
   "render": {
     "selected_quotes": [
       {
-        "body": "Ignored evidence",
-        "kind": "comment"
-      },
-      {
         "body": "Ignored all court filings relied solely on CPs’ word",
         "kind": "comment"
       },
@@ -159,6 +150,10 @@
       },
       {
         "body": "She has upheld perjury from the case worker in my case and ignored extenuating circumstances for my case like the fact that im disabled and and crippled. Still working. And have provided ample medical care for my daughter her entire life.",
+        "kind": "comment"
+      },
+      {
+        "body": "Ignored evidence",
         "kind": "comment"
       },
       {
@@ -178,7 +173,7 @@
         "kind": "family_report"
       }
     ],
-    "quote_page_count": 4
+    "quote_page_count": 3
   },
   "cta": "STANDWITHMEG.COM ↗"
 }

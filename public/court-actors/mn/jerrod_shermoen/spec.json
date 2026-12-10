@@ -31,22 +31,17 @@
     "policy": "covers_only"
   },
   "state_stats": {
-    "families_approved": 57,
-    "total_submissions": 103,
-    "avg_financial_loss": 125693.93,
-    "avg_months_lost": 29.5,
-    "_source_table": "movement_stats_by_state",
-    "_match_value": "MN",
+    "state_abbr": "MN",
     "state_family_count": 103,
     "median_financial_loss": 88250,
     "median_burden_sample_size": 43,
     "median_months_lost": 14,
     "pro_se_pct": 58.3,
     "pro_se_count": 60,
-    "_pdf_state_family_count": 103,
-    "_stats_source": "scripts/pdf/state_stats_for_share.py"
+    "source": "scripts/pdf/state_stats_for_share.py",
+    "total_submissions": 103
   },
-  "movement_total": 6917,
+  "movement_total": 6948,
   "supabase": {
     "report_count": 3,
     "actor_report_count": 3,

@@ -27,22 +27,17 @@
     "policy": "covers_only"
   },
   "state_stats": {
-    "families_approved": 69,
-    "total_submissions": 144,
-    "avg_financial_loss": 119732.73,
-    "avg_months_lost": 31.7,
-    "_source_table": "movement_stats_by_state",
-    "_match_value": "KY",
+    "state_abbr": "KY",
     "state_family_count": 144,
     "median_financial_loss": 85000,
     "median_burden_sample_size": 61,
     "median_months_lost": 18,
     "pro_se_pct": 40.3,
     "pro_se_count": 58,
-    "_pdf_state_family_count": 144,
-    "_stats_source": "scripts/pdf/state_stats_for_share.py"
+    "source": "scripts/pdf/state_stats_for_share.py",
+    "total_submissions": 144
   },
-  "movement_total": 6938,
+  "movement_total": 6948,
   "supabase": {
     "report_count": 0,
     "actor_report_count": 0,

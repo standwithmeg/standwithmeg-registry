@@ -24,34 +24,29 @@
       "6bae9e4e-084b-48e4-94f4-77ef3ef9e378",
       "a4d72528-62f9-4bb5-8d3b-355206361fff",
       "66b72eeb-d0a5-454e-8702-864efd95fed9",
-      "ea3dfe79-be4b-4c24-8973-fdb0c434ce64",
-      "41f66154-0e33-4643-8f5d-4afda23c9b4e"
+      "41f66154-0e33-4643-8f5d-4afda23c9b4e",
+      "ea3dfe79-be4b-4c24-8973-fdb0c434ce64"
     ],
     "actor_row_id": null,
     "actor_bucket_key": null
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-j_hta6pk/New Final Post and Capcut template/export/raymond_de_jesus/image_1080.png",
+    "path": "/tmp/swm-share-pages-8trzrfg8/New Final Post and Capcut template/export/raymond_de_jesus/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
-    "families_approved": 355,
-    "total_submissions": 547,
-    "avg_financial_loss": 258614.45,
-    "avg_months_lost": 33.3,
-    "_source_table": "movement_stats_by_state",
-    "_match_value": "CA",
-    "state_family_count": 547,
+    "state_abbr": "CA",
+    "state_family_count": 549,
     "median_financial_loss": 221250,
     "median_burden_sample_size": 242,
-    "median_months_lost": 20,
+    "median_months_lost": 19,
     "pro_se_pct": 59.2,
-    "pro_se_count": 324,
-    "_pdf_state_family_count": 547,
-    "_stats_source": "scripts/pdf/state_stats_for_share.py"
+    "pro_se_count": 325,
+    "source": "scripts/pdf/state_stats_for_share.py",
+    "total_submissions": 549
   },
-  "movement_total": 6938,
+  "movement_total": 6948,
   "supabase": {
     "report_count": 8,
     "actor_report_count": 8,

@@ -27,27 +27,22 @@
     "actor_bucket_key": "peny moylan|KS"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-5uthj08q/New Final Post and Capcut template/export/penny_moylan/image_1080.png",
+    "path": "/tmp/swm-share-pages-8trzrfg8/New Final Post and Capcut template/export/penny_moylan/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
-    "families_approved": 182,
-    "total_submissions": 300,
-    "avg_financial_loss": 119527.8,
-    "avg_months_lost": 30.8,
-    "_source_table": "movement_stats_by_state",
-    "_match_value": "KS",
+    "state_abbr": "KS",
     "state_family_count": 300,
-    "median_financial_loss": 98000,
-    "median_burden_sample_size": 155,
+    "median_financial_loss": 97205,
+    "median_burden_sample_size": 156,
     "median_months_lost": 18,
-    "pro_se_pct": 47.8,
-    "pro_se_count": 143,
-    "_pdf_state_family_count": 299,
-    "_stats_source": "scripts/pdf/state_stats_for_share.py"
+    "pro_se_pct": 48.0,
+    "pro_se_count": 144,
+    "source": "scripts/pdf/state_stats_for_share.py",
+    "total_submissions": 300
   },
-  "movement_total": 6757,
+  "movement_total": 6948,
   "supabase": {
     "report_count": 4,
     "actor_report_count": 4,

@@ -18,6 +18,7 @@
     "public_family_count_source": "local_resolver_fallback",
     "actor_report_count": 24,
     "supabase_row_ids": [
+      "c114aabf-d2ad-4db6-ad90-ad5cdc96ed1d",
       "a776eab9-2e3d-412d-93f1-3f2e1dbb6858",
       "7a5c932e-fdca-4623-992f-7c3c13ba8edc",
       "98042a5b-9a24-473f-a1d5-9941839e2002",
@@ -40,34 +41,28 @@
       "76d5fc96-393b-421b-b5bb-ffaf8e6078b4",
       "ffde1178-eeb1-4dd1-a53c-0f32eb29ac5f",
       "18aeb5a7-359e-46f8-9680-85696021de36",
-      "f9b6c8a7-607d-4a20-a08e-17d0f069ddc2",
-      "c114aabf-d2ad-4db6-ad90-ad5cdc96ed1d"
+      "f9b6c8a7-607d-4a20-a08e-17d0f069ddc2"
     ],
     "actor_row_id": null,
     "actor_bucket_key": null
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-j064nz0r/New Final Post and Capcut template/export/david_c_bonfiglio/image_1080.png",
+    "path": "/tmp/swm-share-pages-8trzrfg8/New Final Post and Capcut template/export/david_c_bonfiglio/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
-    "families_approved": 118,
-    "total_submissions": 213,
-    "avg_financial_loss": 209930.4,
-    "avg_months_lost": 31.1,
-    "_source_table": "movement_stats_by_state",
-    "_match_value": "IN",
-    "state_family_count": 213,
-    "median_financial_loss": 75000,
-    "median_burden_sample_size": 103,
+    "state_abbr": "IN",
+    "state_family_count": 214,
+    "median_financial_loss": 72400,
+    "median_burden_sample_size": 104,
     "median_months_lost": 19,
-    "pro_se_pct": 50.2,
-    "pro_se_count": 107,
-    "_pdf_state_family_count": 213,
-    "_stats_source": "scripts/pdf/state_stats_for_share.py"
+    "pro_se_pct": 50.5,
+    "pro_se_count": 108,
+    "source": "scripts/pdf/state_stats_for_share.py",
+    "total_submissions": 214
   },
-  "movement_total": 6917,
+  "movement_total": 6948,
   "supabase": {
     "report_count": 24,
     "actor_report_count": 24,

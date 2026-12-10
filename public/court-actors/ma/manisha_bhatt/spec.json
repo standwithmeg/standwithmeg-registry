@@ -27,27 +27,22 @@
     "actor_bucket_key": null
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-bq55n1wc/New Final Post and Capcut template/export/manisha_bhatt/image_1080.png",
+    "path": "/tmp/swm-share-pages-8trzrfg8/New Final Post and Capcut template/export/manisha_bhatt/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
-    "families_approved": 74,
-    "total_submissions": 118,
-    "avg_financial_loss": 216793.45,
-    "avg_months_lost": 24.3,
-    "_source_table": "movement_stats_by_state",
-    "_match_value": "MA",
+    "state_abbr": "MA",
     "state_family_count": 118,
     "median_financial_loss": 138500,
     "median_burden_sample_size": 47,
     "median_months_lost": 18,
     "pro_se_pct": 54.2,
     "pro_se_count": 64,
-    "_pdf_state_family_count": 118,
-    "_stats_source": "scripts/pdf/state_stats_for_share.py"
+    "source": "scripts/pdf/state_stats_for_share.py",
+    "total_submissions": 118
   },
-  "movement_total": 6818,
+  "movement_total": 6948,
   "supabase": {
     "report_count": 4,
     "actor_report_count": 4,
