@@ -33,16 +33,16 @@
   },
   "state_stats": {
     "state_abbr": "MT",
-    "state_family_count": 82,
+    "state_family_count": 83,
     "median_financial_loss": 108890,
     "median_burden_sample_size": 36,
-    "median_months_lost": 19,
-    "pro_se_pct": 59.8,
-    "pro_se_count": 49,
+    "median_months_lost": 18,
+    "pro_se_pct": 60.2,
+    "pro_se_count": 50,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 82
+    "total_submissions": 83
   },
-  "movement_total": 6948,
+  "movement_total": 6961,
   "supabase": {
     "report_count": 4,
     "actor_report_count": 4,

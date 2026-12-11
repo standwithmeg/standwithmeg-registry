@@ -1,0 +1,118 @@
+{
+  "schema_version": 2,
+  "actor": {
+    "slug": "patrick_henry",
+    "display_name": "Patrick Henry",
+    "title": "",
+    "first_name": "Patrick",
+    "last_name": "Henry",
+    "role": "Judge",
+    "court": "Multnomah",
+    "county": "Multnomah",
+    "court_or_county": "Multnomah",
+    "state": "OR",
+    "state_abbr": "OR",
+    "mention_count": 2,
+    "family_count": 2,
+    "public_family_count": 2,
+    "public_family_count_source": "local_resolver_fallback",
+    "actor_report_count": 2,
+    "supabase_row_ids": [
+      "39f47c74-cba1-433b-822d-e9fa01069600",
+      "2b8104cc-b263-44d7-9017-1be6e6faa496"
+    ],
+    "actor_row_id": null,
+    "actor_bucket_key": "patrick henry|OR"
+  },
+  "photo": {
+    "path": null,
+    "exists": false,
+    "policy": "covers_only"
+  },
+  "state_stats": {
+    "state_abbr": "OR",
+    "state_family_count": 88,
+    "median_financial_loss": 180000,
+    "median_burden_sample_size": 31,
+    "median_months_lost": 23,
+    "pro_se_pct": 55.7,
+    "pro_se_count": 49,
+    "source": "scripts/pdf/state_stats_for_share.py",
+    "total_submissions": 88
+  },
+  "movement_total": 6961,
+  "supabase": {
+    "report_count": 2,
+    "actor_report_count": 2,
+    "family_count": 2,
+    "family_reports": [
+      {
+        "body": "The court took my daughter from me based on an emergency order that was neither jurisdictionally valid nor supported by anything more than a hearsay written statement, kept temporary orders in place for three years during the most important formative years of her life, ignored every piece of evidence that favored me, turned a mother fighting for her child into the problem for fighting at all, and has stolen her childhood since this began.",
+        "state": "OR",
+        "county": "Multnomah",
+        "row_id": "1fc72ac9-ea2a-4477-9766-67a2d2af1fbb"
+      },
+      {
+        "body": "When I filed for the court to enforce the existing parenting plan due to documented custodial interference and and to protect my child from abuse, the court rewarded my ex's perjury and retaliation by reversing custody and giving full custody and 100% parenting time to my ex. The court severed my relationship with my child and caused more harm than had already occurred before court. My child is now legally trapped with an abusive parent and has lost access to our whole side of the family.",
+        "state": "OR",
+        "county": "Multnomah",
+        "row_id": "f1fcb3ba-6403-43c4-946e-1b46eb06ed62"
+      }
+    ],
+    "public_comments": [
+      {
+        "comment_text": "Assigned to rule on Mother's Motion for Disqualification of Judge for Cause filed under ORS 14.210 and Oregon Code of Judicial Conduct Rule 3.10. Denied the motion by applying the standard from ORS 14.260 (peremptory challenge with a time bar), a completely different statute that was never invoked by either party and is inapplicable to a for-cause disqualification motion. ORS 14.210 has no time limitation and can be raised at any point. Both the motion and the subsequent Motion for Reconsideration explicitly explained that ORS 14.260 does not apply to a for-cause disqualification under ORS 14.210, yet the court denied both on the same improper basis. The motion documented three independent grounds for lack of subject matter jurisdiction, a 56-0 ruling distribution favoring Father, 35 bench interventions all favoring Father, undisclosed institutional relationships, and diagnosis shopping. Judge Holmes Hehn is retiring June 1, 2026.",
+        "author": "Anonymous parent",
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "multnomah"
+      },
+      {
+        "comment_text": "Denied due process; threatened pro se litigant; overt collusion with attorneys; ex parte communication with opposing counsel; violated multiple state statues and case law; violated ADA",
+        "author": "Anonymous parent",
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": ""
+      }
+    ]
+  },
+  "export_dir": "New Final Post and Capcut template/export/patrick_henry",
+  "unresolved": [
+    "public_family_count_api: no actors returned for state='OR'"
+  ],
+  "guardrails": {
+    "voice": "families reported / submitted / alleged — never 'this person did X'",
+    "footer": "Family-reported submissions.",
+    "strike_through_reserved_for": [
+      "isolated",
+      "dismissed",
+      "ignored"
+    ],
+    "no_minors": true,
+    "no_case_numbers": true
+  },
+  "public_share": {
+    "recommended_route": "/court-actors/or/patrick_henry/share.html",
+    "draft_only": true
+  },
+  "render": {
+    "selected_quotes": [
+      {
+        "body": "Assigned to rule on Mother's Motion for Disqualification of Judge for Cause filed under ORS 14.210 and Oregon Code of Judicial Conduct Rule 3.10. Denied the motion by applying the standard from ORS 14.260 (peremptory challenge with a time bar), a completely different statute that was never invoked by either party and is inapplicable to a for-cause disqualification motion. ORS 14.210 has no time limitation and can be raised at any point. Both the motion and the subsequent Motion for Reconsideration explicitly explained that ORS 14.260 does not apply to a for-cause disqualification under ORS 14.210, yet the court denied both on the same improper basis. The motion documented three independent grounds for lack of subject matter jurisdiction, a 56-0 ruling distribution favoring Father, 35 bench interventions all favoring Father, undisclosed institutional relationships, and diagnosis shopping. Judge Holmes Hehn is retiring June 1, 2026.",
+        "kind": "comment"
+      },
+      {
+        "body": "Denied due process; threatened pro se litigant; overt collusion with attorneys; ex parte communication with opposing counsel; violated multiple state statues and case law; violated ADA",
+        "kind": "comment"
+      },
+      {
+        "body": "The court took my daughter from me based on an emergency order that was neither jurisdictionally valid nor supported by anything more than a hearsay written statement, kept temporary orders in place for three years during the most important formative years of her life, ignored every piece of evidence that favored me, turned a mother fighting for her child into the problem for fighting at all, and has stolen her childhood since this began.",
+        "kind": "family_report"
+      },
+      {
+        "body": "When I filed for the court to enforce the existing parenting plan due to documented custodial interference and and to protect my child from abuse, the court rewarded my ex's perjury and retaliation by reversing custody and giving full custody and 100% parenting time to my ex. The court severed my relationship with my child and caused more harm than had already occurred before court. My child is now legally trapped with an abusive parent and has lost access to our whole side of the family.",
+        "kind": "family_report"
+      }
+    ],
+    "quote_page_count": 5
+  },
+  "cta": "STANDWITHMEG.COM ↗"
+}

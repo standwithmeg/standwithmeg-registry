@@ -31,16 +31,16 @@
   },
   "state_stats": {
     "state_abbr": "WA",
-    "state_family_count": 166,
+    "state_family_count": 167,
     "median_financial_loss": 125000,
     "median_burden_sample_size": 91,
     "median_months_lost": 18,
-    "pro_se_pct": 59.0,
-    "pro_se_count": 98,
+    "pro_se_pct": 59.3,
+    "pro_se_count": 99,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 166
+    "total_submissions": 167
   },
-  "movement_total": 6948,
+  "movement_total": 6961,
   "supabase": {
     "report_count": 2,
     "actor_report_count": 2,

@@ -30,16 +30,16 @@
   },
   "state_stats": {
     "state_abbr": "WV",
-    "state_family_count": 70,
+    "state_family_count": 71,
     "median_financial_loss": 110880,
     "median_burden_sample_size": 18,
     "median_months_lost": 25,
-    "pro_se_pct": 47.1,
+    "pro_se_pct": 46.5,
     "pro_se_count": 33,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 70
+    "total_submissions": 71
   },
-  "movement_total": 6948,
+  "movement_total": 6961,
   "supabase": {
     "report_count": 1,
     "actor_report_count": 1,

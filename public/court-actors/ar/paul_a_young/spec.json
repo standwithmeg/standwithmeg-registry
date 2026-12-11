@@ -29,7 +29,7 @@
   "state_stats": {
     "state_abbr": "AR",
     "state_family_count": 106,
-    "median_financial_loss": 101930,
+    "median_financial_loss": 107600,
     "median_burden_sample_size": 46,
     "median_months_lost": 20,
     "pro_se_pct": 37.7,
@@ -37,7 +37,7 @@
     "source": "scripts/pdf/state_stats_for_share.py",
     "total_submissions": 106
   },
-  "movement_total": 6948,
+  "movement_total": 6960,
   "supabase": {
     "report_count": 0,
     "actor_report_count": 0,
@@ -49,7 +49,8 @@
   "unresolved": [
     "public_family_count_api: no actors returned for state='AR'",
     "family_reports: no submission_ids on actor",
-    "public_comments: no merged comments or raw notes available"
+    "public_comments: no merged comments or raw notes available",
+    "pdf_public_actor: no 'Paul Allen Young' in cache for AR"
   ],
   "guardrails": {
     "voice": "families reported / submitted / alleged — never 'this person did X'",
