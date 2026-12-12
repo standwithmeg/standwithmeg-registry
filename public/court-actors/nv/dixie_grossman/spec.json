@@ -1,0 +1,121 @@
+{
+  "schema_version": 2,
+  "actor": {
+    "slug": "dixie_grossman",
+    "display_name": "Dixie R. Grossman",
+    "title": "",
+    "first_name": "Dixie R.",
+    "last_name": "Grossman",
+    "role": "Judge",
+    "court": "Washoe",
+    "county": "washoe",
+    "court_or_county": "Washoe",
+    "state": "NV",
+    "state_abbr": "NV",
+    "mention_count": 5,
+    "family_count": 3,
+    "public_family_count": 3,
+    "public_family_count_source": "local_resolver_fallback",
+    "actor_report_count": 5,
+    "supabase_row_ids": [
+      "a93a6fbb-9eb3-4c2e-9131-79fb9829f2fb",
+      "52896791-2a69-44a5-8009-a5fa87a56839",
+      "758c0b5f-fd8d-4e8d-a4aa-fead17a6d09e",
+      "69acc616-aa91-483a-960d-0290e2922e81",
+      "d67295fc-a629-41e0-84fb-4530b8b55422"
+    ],
+    "actor_row_id": null,
+    "actor_bucket_key": "dixie grosman|NV"
+  },
+  "photo": {
+    "path": null,
+    "exists": false,
+    "policy": "covers_only"
+  },
+  "state_stats": {
+    "state_abbr": "NV",
+    "state_family_count": 57,
+    "median_financial_loss": 216500,
+    "median_burden_sample_size": 19,
+    "median_months_lost": 12,
+    "pro_se_pct": 57.9,
+    "pro_se_count": 33,
+    "source": "scripts/pdf/state_stats_for_share.py",
+    "total_submissions": 57
+  },
+  "movement_total": 6977,
+  "supabase": {
+    "report_count": 5,
+    "actor_report_count": 5,
+    "family_count": 3,
+    "family_reports": [
+      {
+        "body": "The system has destroyed my son's childhood. It has effectively focused on \"father's rights\" and not what is best for the child. Orders have been written to benefit father while child misses out of his interests and activities and court has forced \"parenting time\" with a drug addict and psychological abuser. Waiting for 18 at this point so my child can be FREE. The entire system needs reform. LISTEN TO THE CHILDREN WHEN THEY TELL YOU WHAT IS HAPPENING. All court professionals should be required to be educated on post separation abuse, coercive control, proxy abuse, litigation abuse, cluster b personality disorders. Abuse of the mother IS abuse of the child.",
+        "state": "NV",
+        "county": "Washoe",
+        "row_id": "5fb1124f-8c80-4dcf-a220-ffb6d5808f44"
+      },
+      {
+        "body": "For over three and a half years, my son has made repeated disclosures of sexual abuse occurring during custodial time with his father. I have documented everything: emergency room visits, pediatric records, CPS reports, police involvement, recordings, school concerns, witness statements, therapist concerns, and years of consistent disclosures from my child. Multiple physicians, teachers, mandated reporters, and independent individuals have documented concerns related to my son’s statements and behavior. Instead of meaningful protection, I have been treated as the problem. My son’s father is extremely wealthy. I am a hairdresser who has now been forced to refinance my home and drain over $100,000 from my equity simply to continue litigating to protect my child. Meanwhile, his father has reportedly spent hundreds of thousands of dollars attacking my credibility, attempting to portray me as unstable, and avoiding direct scrutiny of the abuse allegations themselves. I recently filed an emergency ex parte motion after additional disclosures and medical documentation. The Court denied emergency relief and ordered my son returned to the very environment where he says the abuse is occurring. We now have a hearing scheduled for June 2, 2026. I feel completely unheard. Despite years of documentation, objective records, medical involvement, and repeated disclosures from my child, the system appears more willing to believe that a mother fabricated years of allegations than to fully investigate the possibility that a child is being harmed. The Court’s own order acknowledged concerns regarding the father’s credibility, particularly surrounding conflicting statements about individuals identified by my child. Yet despite those concerns, my son has still been ordered back into the environment he fears. I cannot explain the helplessness of watching your child beg not to return somewhere while being told by the system that there is “not enough” evidence, even after years of reporting. I am terrified that if I comply, my child will continue to suffer abuse. I am terrified that if I do not comply, I will be arrested or lose him entirely. I am asking for help, oversight, and independent review. This case needs objective eyes outside the local system. I believe the combination of wealth, aggressive litigation tactics, and systemic failures has allowed serious allegations to be minimized instead of properly investigated. I do not want publicity for myself. I want my child safe. I want someone to finally listen before more damage is done.",
+        "state": "NV",
+        "county": "Washoe County",
+        "row_id": "12b463e1-d44e-49f4-a571-b2062c31363f"
+      }
+    ],
+    "public_comments": [
+      {
+        "comment_text": "She keeps returning my son to his abuser, refuses any medical evidence- sides with the man allowing the abuse. And today she found me in contempt because I was somewhat heated that she was again returning my son to his abuser with all this evidence to prove sexual molestation. She has taken my custody until our august hearing and now i have to see my kid at the peace center and I spent the day in jail. On May 21, 2026, Judge Dixie Grossman of the Second Judicial District Court, Washoe County, issued an order in this case that contains a material factual error with serious consequences for a six-year-old child. The Order states that the mother had no reason to believe her child needed emergency medical care, and that she took him to urgent care only because of a teacher's report about classroom focus. This is demonstrably false. Court-approved OFW co-parenting records from the night before the ER visit show the mother notified the father she was seeking medical care specifically because the child was reporting genital discomfort attributed to a person named \"Jack.\" The child's own pediatrician issued a formal diagnosis of suspected child sexual abuse ([redacted]: T76.22XD) the same day the mother retained custody. Despite this clinical diagnosis — issued independently, after the child was interviewed alone — Judge Grossman ordered the child returned to the home where the abuse is alleged to be occurring and threatened the mother with felony abduction charges for acting on medical advice. The father's sworn statements have been identified by the Court itself as raising credibilit She ordered today that my son be returned the hands of his abuser but I am not allowing it. I need to be on the news if I get arrested.",
+        "author": "Anonymous parent",
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "washoe"
+      },
+      {
+        "comment_text": "Ignores evidence, continually assists father who is pro se at court, refuses to uphold contempt order and willfully unemployed order for father that is 87k+ in arrears, refuses to impute income to his wife- he stays home and grows and sell marijuana while they have a nanny employed for the three kids he's had after my son while continuing to not pay child support, and wife goes to work and is the breadwinner, admits father is at \"felony level child support arrears\" but commented in the past had the ability for jail time but would not be utilizing that, allows \"hearsay\" from father regarding what my son has supposedly said to him yet does not allow me to testify what my son has said to me about his experiences with his father.",
+        "author": "Anonymous parent",
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Washoe"
+      }
+    ]
+  },
+  "export_dir": "New Final Post and Capcut template/export/dixie_grossman",
+  "unresolved": [
+    "public_family_count_api: no actors returned for state='NV'"
+  ],
+  "guardrails": {
+    "voice": "families reported / submitted / alleged — never 'this person did X'",
+    "footer": "Family-reported submissions.",
+    "strike_through_reserved_for": [
+      "isolated",
+      "dismissed",
+      "ignored"
+    ],
+    "no_minors": true,
+    "no_case_numbers": true
+  },
+  "public_share": {
+    "recommended_route": "/court-actors/nv/dixie_grossman/share.html",
+    "draft_only": true
+  },
+  "render": {
+    "selected_quotes": [
+      {
+        "body": "She keeps returning my son to his abuser, refuses any medical evidence- sides with the man allowing the abuse. And today she found me in contempt because I was somewhat heated that she was again returning my son to his abuser with all this evidence to prove sexual molestation. She has taken my custody until our august hearing and now i have to see my kid at the peace center and I spent the day in jail. On May 21, 2026, Judge Dixie Grossman of the Second Judicial District Court, Washoe County, issued an order in this case that contains a material factual error with serious consequences for a six-year-old child. The Order states that the mother had no reason to believe her child needed emergency medical care, and that she took him to urgent care only because of a teacher's report about classroom focus. This is demonstrably false. Court-approved OFW co-parenting records from the night before the ER visit show the mother notified the father she was seeking medical care specifically because the child was reporting genital discomfort attributed to a person named \"Jack.\" The child's own pediatrician issued a formal diagnosis of suspected child sexual abuse ([redacted]: T76.22XD) the same day the mother retained custody. Despite this clinical diagnosis — issued independently, after the child was interviewed alone — Judge Grossman ordered the child returned to the home where the abuse is alleged to be occurring and threatened the mother with felony abduction charges for acting on medical advice. The father's sworn statements have been identified by the Court itself as raising credibilit She ordered today that my son be returned the hands of his abuser but I am not allowing it. I need to be on the news if I get arrested.",
+        "kind": "comment"
+      },
+      {
+        "body": "Ignores evidence, continually assists father who is pro se at court, refuses to uphold contempt order and willfully unemployed order for father that is 87k+ in arrears, refuses to impute income to his wife- he stays home and grows and sell marijuana while they have a nanny employed for the three kids he's had after my son while continuing to not pay child support, and wife goes to work and is the breadwinner, admits father is at \"felony level child support arrears\" but commented in the past had the ability for jail time but would not be utilizing that, allows \"hearsay\" from father regarding what my son has supposedly said to him yet does not allow me to testify what my son has said to me about his experiences with his father.",
+        "kind": "comment"
+      },
+      {
+        "body": "The system has destroyed my son's childhood. It has effectively focused on \"father's rights\" and not what is best for the child. Orders have been written to benefit father while child misses out of his interests and activities and court has forced \"parenting time\" with a drug addict and psychological abuser. Waiting for 18 at this point so my child can be FREE. The entire system needs reform. LISTEN TO THE CHILDREN WHEN THEY TELL YOU WHAT IS HAPPENING. All court professionals should be required to be educated on post separation abuse, coercive control, proxy abuse, litigation abuse, cluster b personality disorders. Abuse of the mother IS abuse of the child.",
+        "kind": "family_report"
+      },
+      {
+        "body": "For over three and a half years, my son has made repeated disclosures of sexual abuse occurring during custodial time with his father. I have documented everything: emergency room visits, pediatric records, CPS reports, police involvement, recordings, school concerns, witness statements, therapist concerns, and years of consistent disclosures from my child. Multiple physicians, teachers, mandated reporters, and independent individuals have documented concerns related to my son’s statements and behavior. Instead of meaningful protection, I have been treated as the problem. My son’s father is extremely wealthy. I am a hairdresser who has now been forced to refinance my home and drain over $100,000 from my equity simply to continue litigating to protect my child. Meanwhile, his father has reportedly spent hundreds of thousands of dollars attacking my credibility, attempting to portray me as unstable, and avoiding direct scrutiny of the abuse allegations themselves. I recently filed an emergency ex parte motion after additional disclosures and medical documentation. The Court denied emergency relief and ordered my son returned to the very environment where he says the abuse is occurring. We now have a hearing scheduled for June 2, 2026. I feel completely unheard. Despite years of documentation, objective records, medical involvement, and repeated disclosures from my child, the system appears more willing to believe that a mother fabricated years of allegations than to fully investigate the possibility that a child is being harmed. The Court’s own order acknowledged concerns regarding the father’s credibility, particularly surrounding conflicting statements about individuals identified by my child. Yet despite those concerns, my son has still been ordered back into the environment he fears. I cannot explain the helplessness of watching your child beg not to return somewhere while being told by the system that there is “not enough” evidence, even after years of reporting. I am terrified that if I comply, my child will continue to suffer abuse. I am terrified that if I do not comply, I will be arrested or lose him entirely. I am asking for help, oversight, and independent review. This case needs objective eyes outside the local system. I believe the combination of wealth, aggressive litigation tactics, and systemic failures has allowed serious allegations to be minimized instead of properly investigated. I do not want publicity for myself. I want my child safe. I want someone to finally listen before more damage is done.",
+        "kind": "family_report"
+      }
+    ],
+    "quote_page_count": 8
+  },
+  "cta": "STANDWITHMEG.COM ↗"
+}

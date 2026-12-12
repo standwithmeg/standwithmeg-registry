@@ -35,16 +35,16 @@
   },
   "state_stats": {
     "state_abbr": "NV",
-    "state_family_count": 56,
-    "median_financial_loss": 177358,
-    "median_burden_sample_size": 18,
+    "state_family_count": 57,
+    "median_financial_loss": 216500,
+    "median_burden_sample_size": 19,
     "median_months_lost": 12,
-    "pro_se_pct": 57.1,
-    "pro_se_count": 32,
+    "pro_se_pct": 57.9,
+    "pro_se_count": 33,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 56
+    "total_submissions": 57
   },
-  "movement_total": 6948,
+  "movement_total": 6976,
   "supabase": {
     "report_count": 6,
     "actor_report_count": 6,

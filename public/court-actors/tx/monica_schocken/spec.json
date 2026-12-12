@@ -25,22 +25,22 @@
     "actor_bucket_key": "monica schocken|TX"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-8trzrfg8/New Final Post and Capcut template/export/monica_schocken/image_1080.png",
+    "path": "/tmp/swm-share-pages-4b46v7en/New Final Post and Capcut template/export/monica_schocken/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "TX",
-    "state_family_count": 377,
-    "median_financial_loss": 125265,
-    "median_burden_sample_size": 179,
+    "state_family_count": 378,
+    "median_financial_loss": 125132,
+    "median_burden_sample_size": 180,
     "median_months_lost": 18,
-    "pro_se_pct": 46.7,
+    "pro_se_pct": 46.6,
     "pro_se_count": 176,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 377
+    "total_submissions": 378
   },
-  "movement_total": 6948,
+  "movement_total": 6976,
   "supabase": {
     "report_count": 2,
     "actor_report_count": 2,

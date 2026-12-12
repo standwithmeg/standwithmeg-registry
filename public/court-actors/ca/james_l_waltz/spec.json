@@ -1,0 +1,119 @@
+{
+  "schema_version": 2,
+  "actor": {
+    "slug": "james_l_waltz",
+    "display_name": "James L. Waltz",
+    "title": "",
+    "first_name": "James L.",
+    "last_name": "Waltz",
+    "role": "Judge",
+    "court": "Orange",
+    "county": "Orange",
+    "court_or_county": "Orange",
+    "state": "CA",
+    "state_abbr": "CA",
+    "mention_count": 3,
+    "family_count": 3,
+    "public_family_count": 3,
+    "public_family_count_source": "local_resolver_fallback",
+    "actor_report_count": 3,
+    "supabase_row_ids": [
+      "1265e9aa-75ef-4735-96aa-60030d8ebb42",
+      "67262ea3-6dac-4594-866e-d7d67a38859b",
+      "f104c937-b44f-4f06-8f3f-bf2060ce4768"
+    ],
+    "actor_row_id": null,
+    "actor_bucket_key": "james waltz|CA"
+  },
+  "photo": {
+    "path": null,
+    "exists": false,
+    "policy": "covers_only"
+  },
+  "state_stats": {
+    "state_abbr": "CA",
+    "state_family_count": 551,
+    "median_financial_loss": 221250,
+    "median_burden_sample_size": 242,
+    "median_months_lost": 19,
+    "pro_se_pct": 59.3,
+    "pro_se_count": 327,
+    "source": "scripts/pdf/state_stats_for_share.py",
+    "total_submissions": 551
+  },
+  "movement_total": 6977,
+  "supabase": {
+    "report_count": 3,
+    "actor_report_count": 3,
+    "family_count": 3,
+    "family_reports": [
+      {
+        "body": "The courts do not do their job. They are too concerned with getting both parties to agree. If one party agrees and the other refuses it’s called high conflict. They do not recognize parental alienation. They do not recognize that the system is being manipulated. The experts should not have immunity. When one party breaks court order they’re actually should be consequences. When the experts lie show favoritism are many other things they should face consequences.",
+        "state": "CA",
+        "county": "Orange",
+        "row_id": "45f7f7c5-3577-4546-b270-f1feb2dea515"
+      },
+      {
+        "body": "They used the courts to turn a present, involved father into a visitor in his own children’s lives — and every professional appointed to protect those kids either looked the other way or made it worse. My children grew up primarily in my care, and now the parent who functioned more as a visitor has been elevated to full custody based on allegations that were false, misleading, or later contradicted by evidence. The emotional damage this has caused my children and our family is impossible to fully describe.",
+        "state": "CA",
+        "county": "Orange County",
+        "row_id": "e47cf812-3969-42a2-b1d1-eab7ec1e203b"
+      }
+    ],
+    "public_comments": [
+      {
+        "comment_text": "I left the courtroom believing the ruling was driven more by the court’s reaction to me personally than by the actual evidence and parenting history presented. That decision became the starting point for years of instability, litigation, and separation between me and my children",
+        "author": "Anonymous parent",
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Lamoreaux Justice Center - Orange County"
+      },
+      {
+        "comment_text": "They instigated me losing all custody of my child after nine years of every other week custody.",
+        "author": "Anonymous parent",
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Orange"
+      }
+    ]
+  },
+  "export_dir": "New Final Post and Capcut template/export/james_l_waltz",
+  "unresolved": [
+    "public_family_count_api: no actors returned for state='CA'"
+  ],
+  "guardrails": {
+    "voice": "families reported / submitted / alleged — never 'this person did X'",
+    "footer": "Family-reported submissions.",
+    "strike_through_reserved_for": [
+      "isolated",
+      "dismissed",
+      "ignored"
+    ],
+    "no_minors": true,
+    "no_case_numbers": true
+  },
+  "public_share": {
+    "recommended_route": "/court-actors/ca/james_l_waltz/share.html",
+    "draft_only": true
+  },
+  "render": {
+    "selected_quotes": [
+      {
+        "body": "I left the courtroom believing the ruling was driven more by the court’s reaction to me personally than by the actual evidence and parenting history presented. That decision became the starting point for years of instability, litigation, and separation between me and my children",
+        "kind": "comment"
+      },
+      {
+        "body": "They instigated me losing all custody of my child after nine years of every other week custody.",
+        "kind": "comment"
+      },
+      {
+        "body": "The courts do not do their job. They are too concerned with getting both parties to agree. If one party agrees and the other refuses it’s called high conflict. They do not recognize parental alienation. They do not recognize that the system is being manipulated. The experts should not have immunity. When one party breaks court order they’re actually should be consequences. When the experts lie show favoritism are many other things they should face consequences.",
+        "kind": "family_report"
+      },
+      {
+        "body": "They used the courts to turn a present, involved father into a visitor in his own children’s lives — and every professional appointed to protect those kids either looked the other way or made it worse. My children grew up primarily in my care, and now the parent who functioned more as a visitor has been elevated to full custody based on allegations that were false, misleading, or later contradicted by evidence. The emotional damage this has caused my children and our family is impossible to fully describe.",
+        "kind": "family_report"
+      }
+    ],
+    "quote_page_count": 3
+  },
+  "cta": "STANDWITHMEG.COM ↗"
+}

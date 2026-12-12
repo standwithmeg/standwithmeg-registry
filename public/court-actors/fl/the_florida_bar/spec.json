@@ -1,0 +1,74 @@
+{
+  "schema_version": 2,
+  "actor": {
+    "slug": "the_florida_bar",
+    "display_name": "The Florida BAR",
+    "title": "",
+    "first_name": "The Florida",
+    "last_name": "BAR",
+    "role": "Bar Association / Local Chapter",
+    "court": "The JRQ",
+    "county": "Florida",
+    "court_or_county": "The JRQ",
+    "state": "FL",
+    "state_abbr": "FL",
+    "mention_count": 0,
+    "family_count": 0,
+    "public_family_count": 0,
+    "public_family_count_source": "local_resolver_fallback",
+    "actor_report_count": 0,
+    "supabase_row_ids": [],
+    "actor_row_id": null,
+    "actor_bucket_key": "the florida bar|FL"
+  },
+  "photo": {
+    "path": null,
+    "exists": false,
+    "policy": "covers_only"
+  },
+  "state_stats": {
+    "state_abbr": "FL",
+    "state_family_count": 365,
+    "median_financial_loss": 172000,
+    "median_burden_sample_size": 159,
+    "median_months_lost": 17,
+    "pro_se_pct": 57.3,
+    "pro_se_count": 209,
+    "source": "scripts/pdf/state_stats_for_share.py",
+    "total_submissions": 365
+  },
+  "movement_total": 6977,
+  "supabase": {
+    "report_count": 0,
+    "actor_report_count": 0,
+    "family_count": 0,
+    "family_reports": [],
+    "public_comments": []
+  },
+  "export_dir": "New Final Post and Capcut template/export/the_florida_bar",
+  "unresolved": [
+    "public_family_count_api: no actors returned for state='FL'",
+    "family_reports: no submission_ids on actor",
+    "public_comments: no merged comments or raw notes available"
+  ],
+  "guardrails": {
+    "voice": "families reported / submitted / alleged — never 'this person did X'",
+    "footer": "Family-reported submissions.",
+    "strike_through_reserved_for": [
+      "isolated",
+      "dismissed",
+      "ignored"
+    ],
+    "no_minors": true,
+    "no_case_numbers": true
+  },
+  "public_share": {
+    "recommended_route": "/court-actors/fl/the_florida_bar/share.html",
+    "draft_only": true
+  },
+  "render": {
+    "selected_quotes": [],
+    "quote_page_count": 1
+  },
+  "cta": "STANDWITHMEG.COM ↗"
+}

@@ -30,16 +30,16 @@
   },
   "state_stats": {
     "state_abbr": "FL",
-    "state_family_count": 363,
+    "state_family_count": 365,
     "median_financial_loss": 172000,
     "median_burden_sample_size": 159,
     "median_months_lost": 17,
     "pro_se_pct": 57.3,
-    "pro_se_count": 208,
+    "pro_se_count": 209,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 363
+    "total_submissions": 365
   },
-  "movement_total": 6948,
+  "movement_total": 6976,
   "supabase": {
     "report_count": 1,
     "actor_report_count": 1,

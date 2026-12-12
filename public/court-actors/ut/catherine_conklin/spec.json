@@ -30,22 +30,22 @@
     "actor_bucket_key": null
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-8trzrfg8/New Final Post and Capcut template/export/catherine_conklin/image_1080.png",
+    "path": "/tmp/swm-share-pages-4b46v7en/New Final Post and Capcut template/export/catherine_conklin/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "UT",
-    "state_family_count": 75,
-    "median_financial_loss": 157200,
-    "median_burden_sample_size": 45,
+    "state_family_count": 77,
+    "median_financial_loss": 145600,
+    "median_burden_sample_size": 46,
     "median_months_lost": 9,
-    "pro_se_pct": 50.7,
+    "pro_se_pct": 49.4,
     "pro_se_count": 38,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 75
+    "total_submissions": 77
   },
-  "movement_total": 6948,
+  "movement_total": 6977,
   "supabase": {
     "report_count": 7,
     "actor_report_count": 7,

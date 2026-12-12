@@ -2,9 +2,9 @@
   "schema_version": 2,
   "actor": {
     "slug": "judge_dewey",
-    "display_name": "Judge Judge Dewey",
-    "title": "Judge",
-    "first_name": "Judge",
+    "display_name": "Jeff Dewey",
+    "title": "",
+    "first_name": "Jeff",
     "last_name": "Dewey",
     "role": "Judge",
     "court": "Sedgwick",
@@ -31,16 +31,16 @@
   },
   "state_stats": {
     "state_abbr": "KS",
-    "state_family_count": 301,
+    "state_family_count": 302,
     "median_financial_loss": 98400,
     "median_burden_sample_size": 156,
-    "median_months_lost": 18,
-    "pro_se_pct": 48.2,
+    "median_months_lost": 19,
+    "pro_se_pct": 48.0,
     "pro_se_count": 145,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 301
+    "total_submissions": 302
   },
-  "movement_total": 6961,
+  "movement_total": 6976,
   "supabase": {
     "report_count": 2,
     "actor_report_count": 2,
@@ -57,14 +57,14 @@
       {
         "comment_text": "Awarded 98% custody to violent father - made this judgement based on layers of hearsay and zero evidence. Teen child wrote letter directly to him, pleading for help to escape and he did nothing.",
         "author": "Anonymous parent",
-        "source": "court_actors.notes"
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Sedgwick"
       }
     ]
   },
   "export_dir": "New Final Post and Capcut template/export/judge_dewey",
   "unresolved": [
-    "public_family_count_api: no actors returned for state='KS'",
-    "pdf_public_actor: no 'Judge Judge Dewey' in cache for KS"
+    "public_family_count_api: no actors returned for state='KS'"
   ],
   "guardrails": {
     "voice": "families reported / submitted / alleged — never 'this person did X'",

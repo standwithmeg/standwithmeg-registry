@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
   "actor": {
-    "slug": "heidi_ulbricht",
-    "display_name": "Hiedi ulbricht",
+    "slug": "heidi_albreight",
+    "display_name": "Heidi Albreight",
     "title": "",
-    "first_name": "Hiedi",
-    "last_name": "ulbricht",
+    "first_name": "Heidi",
+    "last_name": "Albreight",
     "role": "Judge",
-    "court": "Flathead",
+    "court": "Flathead County",
     "county": "Flathead District Court",
-    "court_or_county": "Flathead",
+    "court_or_county": "Flathead County",
     "state": "MT",
     "state_abbr": "MT",
     "mention_count": 2,
@@ -22,7 +22,7 @@
       "091e144a-bf35-40d1-b169-648be3344f0d"
     ],
     "actor_row_id": null,
-    "actor_bucket_key": "heidi ulbricht|MT"
+    "actor_bucket_key": "heidi albreight|MT"
   },
   "photo": {
     "path": null,
@@ -40,7 +40,7 @@
     "source": "scripts/pdf/state_stats_for_share.py",
     "total_submissions": 83
   },
-  "movement_total": 6961,
+  "movement_total": 6977,
   "supabase": {
     "report_count": 2,
     "actor_report_count": 2,
@@ -74,7 +74,7 @@
       }
     ]
   },
-  "export_dir": "New Final Post and Capcut template/export/heidi_ulbricht",
+  "export_dir": "New Final Post and Capcut template/export/heidi_albreight",
   "unresolved": [
     "public_family_count_api: no actors returned for state='MT'"
   ],
@@ -90,7 +90,7 @@
     "no_case_numbers": true
   },
   "public_share": {
-    "recommended_route": "/court-actors/mt/heidi_ulbricht/share.html",
+    "recommended_route": "/court-actors/mt/heidi_albreight/share.html",
     "draft_only": true
   },
   "render": {

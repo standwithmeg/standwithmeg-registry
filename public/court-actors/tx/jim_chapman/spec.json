@@ -12,15 +12,16 @@
     "court_or_county": "Ellis County Court at Law No. 1",
     "state": "Texas",
     "state_abbr": "TX",
-    "mention_count": 6,
-    "family_count": 3,
-    "public_family_count": 3,
+    "mention_count": 7,
+    "family_count": 4,
+    "public_family_count": 4,
     "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 6,
+    "actor_report_count": 7,
     "supabase_row_ids": [
       "69b5613a-9849-466e-b169-109631b106bd",
       "fd37e32f-0980-49c0-ad9c-618287069668",
       "64fb02f4-3b8f-4784-849f-31cd97603882",
+      "2329b816-0e6c-408f-ab74-4e474f80d79d",
       "56f76deb-673e-4aeb-b2e3-33c803edd8b7",
       "457ccdea-0da9-48fe-9abb-a67680201f1d",
       "dd28bf5b-baf0-45e6-81c6-fb13af9c1db2"
@@ -29,26 +30,26 @@
     "actor_bucket_key": "jim chapman|TX"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-8trzrfg8/New Final Post and Capcut template/export/jim_chapman/image_1080.png",
+    "path": "/tmp/swm-share-pages-4b46v7en/New Final Post and Capcut template/export/jim_chapman/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "TX",
-    "state_family_count": 377,
-    "median_financial_loss": 125265,
-    "median_burden_sample_size": 179,
+    "state_family_count": 378,
+    "median_financial_loss": 125132,
+    "median_burden_sample_size": 180,
     "median_months_lost": 18,
-    "pro_se_pct": 46.7,
+    "pro_se_pct": 46.6,
     "pro_se_count": 176,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 377
+    "total_submissions": 378
   },
-  "movement_total": 6948,
+  "movement_total": 6976,
   "supabase": {
-    "report_count": 6,
-    "actor_report_count": 6,
-    "family_count": 3,
+    "report_count": 7,
+    "actor_report_count": 7,
+    "family_count": 4,
     "family_reports": [
       {
         "body": "The corrupt system is tearing families apart, ignoring evidence, violating ours and our childrens constitution and due process rights",
