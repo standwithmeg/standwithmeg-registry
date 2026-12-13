@@ -31,16 +31,16 @@
   },
   "state_stats": {
     "state_abbr": "LA",
-    "state_family_count": 87,
-    "median_financial_loss": 181548,
-    "median_burden_sample_size": 42,
+    "state_family_count": 88,
+    "median_financial_loss": 185300,
+    "median_burden_sample_size": 43,
     "median_months_lost": 24,
-    "pro_se_pct": 51.7,
-    "pro_se_count": 45,
+    "pro_se_pct": 52.3,
+    "pro_se_count": 46,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 87
+    "total_submissions": 88
   },
-  "movement_total": 6948,
+  "movement_total": 6987,
   "supabase": {
     "report_count": 2,
     "actor_report_count": 2,

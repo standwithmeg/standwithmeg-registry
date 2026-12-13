@@ -9,7 +9,7 @@
     "role": "Judge",
     "court": "Washoe",
     "county": "washoe",
-    "court_or_county": "Washoe",
+    "court_or_county": "Washoe County",
     "state": "NV",
     "state_abbr": "NV",
     "mention_count": 5,
@@ -18,11 +18,11 @@
     "public_family_count_source": "local_resolver_fallback",
     "actor_report_count": 5,
     "supabase_row_ids": [
+      "d67295fc-a629-41e0-84fb-4530b8b55422",
       "a93a6fbb-9eb3-4c2e-9131-79fb9829f2fb",
       "52896791-2a69-44a5-8009-a5fa87a56839",
       "758c0b5f-fd8d-4e8d-a4aa-fead17a6d09e",
-      "69acc616-aa91-483a-960d-0290e2922e81",
-      "d67295fc-a629-41e0-84fb-4530b8b55422"
+      "69acc616-aa91-483a-960d-0290e2922e81"
     ],
     "actor_row_id": null,
     "actor_bucket_key": "dixie grosman|NV"
@@ -43,7 +43,7 @@
     "source": "scripts/pdf/state_stats_for_share.py",
     "total_submissions": 57
   },
-  "movement_total": 6977,
+  "movement_total": 6987,
   "supabase": {
     "report_count": 5,
     "actor_report_count": 5,

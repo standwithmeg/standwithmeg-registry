@@ -9,7 +9,7 @@
     "role": "Judge",
     "court": "Orange",
     "county": "Orange",
-    "court_or_county": "Orange",
+    "court_or_county": "Lamoreoux Justice Center",
     "state": "CA",
     "state_abbr": "CA",
     "mention_count": 3,
@@ -18,8 +18,8 @@
     "public_family_count_source": "local_resolver_fallback",
     "actor_report_count": 3,
     "supabase_row_ids": [
-      "1265e9aa-75ef-4735-96aa-60030d8ebb42",
       "67262ea3-6dac-4594-866e-d7d67a38859b",
+      "1265e9aa-75ef-4735-96aa-60030d8ebb42",
       "f104c937-b44f-4f06-8f3f-bf2060ce4768"
     ],
     "actor_row_id": null,
@@ -41,7 +41,7 @@
     "source": "scripts/pdf/state_stats_for_share.py",
     "total_submissions": 551
   },
-  "movement_total": 6977,
+  "movement_total": 6987,
   "supabase": {
     "report_count": 3,
     "actor_report_count": 3,

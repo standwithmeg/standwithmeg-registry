@@ -2,10 +2,10 @@
   "schema_version": 2,
   "actor": {
     "slug": "the_florida_bar",
-    "display_name": "The Florida BAR",
+    "display_name": "Florida Bar Complaint",
     "title": "",
-    "first_name": "The Florida",
-    "last_name": "BAR",
+    "first_name": "Florida Bar",
+    "last_name": "Complaint",
     "role": "Bar Association / Local Chapter",
     "court": "The JRQ",
     "county": "Florida",
@@ -28,16 +28,16 @@
   },
   "state_stats": {
     "state_abbr": "FL",
-    "state_family_count": 365,
-    "median_financial_loss": 172000,
-    "median_burden_sample_size": 159,
+    "state_family_count": 366,
+    "median_financial_loss": 171000,
+    "median_burden_sample_size": 160,
     "median_months_lost": 17,
-    "pro_se_pct": 57.3,
-    "pro_se_count": 209,
+    "pro_se_pct": 57.4,
+    "pro_se_count": 210,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 365
+    "total_submissions": 366
   },
-  "movement_total": 6977,
+  "movement_total": 6987,
   "supabase": {
     "report_count": 0,
     "actor_report_count": 0,
