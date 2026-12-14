@@ -1,0 +1,119 @@
+{
+  "schema_version": 2,
+  "actor": {
+    "slug": "shereen_charlick",
+    "display_name": "Shereen Charlick",
+    "title": "",
+    "first_name": "Shereen",
+    "last_name": "Charlick",
+    "role": "Judge",
+    "court": "East County",
+    "county": "East County",
+    "court_or_county": "East County",
+    "state": "CA",
+    "state_abbr": "CA",
+    "mention_count": 3,
+    "family_count": 3,
+    "public_family_count": 3,
+    "public_family_count_source": "local_resolver_fallback",
+    "actor_report_count": 3,
+    "supabase_row_ids": [
+      "82103da4-51f5-425a-a6ce-088554f51334",
+      "23dbf9ce-5286-44cd-8021-d3687493f8bd",
+      "a238a58c-75ab-481f-bcf3-b4f692985b79"
+    ],
+    "actor_row_id": null,
+    "actor_bucket_key": "sheren charlick|CA"
+  },
+  "photo": {
+    "path": null,
+    "exists": false,
+    "policy": "covers_only"
+  },
+  "state_stats": {
+    "state_abbr": "CA",
+    "state_family_count": 555,
+    "median_financial_loss": 224250,
+    "median_burden_sample_size": 244,
+    "median_months_lost": 20,
+    "pro_se_pct": 59.5,
+    "pro_se_count": 330,
+    "source": "scripts/pdf/state_stats_for_share.py",
+    "total_submissions": 555
+  },
+  "movement_total": 7004,
+  "supabase": {
+    "report_count": 3,
+    "actor_report_count": 3,
+    "family_count": 3,
+    "family_reports": [
+      {
+        "body": "Ignorance, biased, and under educated judges and mediators have cost me 10 years of milestones that I will never get back with my child.",
+        "state": "CA",
+        "county": "East County",
+        "row_id": "81a9a05c-a842-41ed-b183-0febd48e8f29"
+      },
+      {
+        "body": "The system has not acted fairly, not given due process(paternity ), been biased, refused evidence and constitutional right to being her Mother and her having her Mother in her life and has used false testimonies as evidence despite evidence proving it false. The judge has denied me any chance at getting more visitation time or custody for absolutely no reason after many years (false allegations without EVIDENCE)",
+        "state": "CA",
+        "county": "San Diego",
+        "row_id": "a4d8ec17-a65c-4ccd-9b92-3d1edbd53081"
+      }
+    ],
+    "public_comments": [
+      {
+        "comment_text": "She committed a lot of wrong doings , no due legal process, not seeing my evidence , taking his false testimonies as evidence despite me providing evidence proving it wrong, not letting me or attorneys talk many times , muting my attorney on Zoom when I had attorney, talking down to me and insulting me for no reason , not agreeable to step up plan despite no reason to not have it after 3 years of only 7 hours sat and Sundays every other weekend.",
+        "author": "Anonymous parent",
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "East county San Diego superior court"
+      },
+      {
+        "comment_text": "Denied my request for sole custody multiple times when I have had an ample amount of evidence that my child's father is an alcoholic, Coke addict, and an absent parent.",
+        "author": "Anonymous parent",
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "East County"
+      }
+    ]
+  },
+  "export_dir": "New Final Post and Capcut template/export/shereen_charlick",
+  "unresolved": [
+    "public_family_count_api: no actors returned for state='CA'"
+  ],
+  "guardrails": {
+    "voice": "families reported / submitted / alleged — never 'this person did X'",
+    "footer": "Family-reported submissions.",
+    "strike_through_reserved_for": [
+      "isolated",
+      "dismissed",
+      "ignored"
+    ],
+    "no_minors": true,
+    "no_case_numbers": true
+  },
+  "public_share": {
+    "recommended_route": "/court-actors/ca/shereen_charlick/share.html",
+    "draft_only": true
+  },
+  "render": {
+    "selected_quotes": [
+      {
+        "body": "She committed a lot of wrong doings , no due legal process, not seeing my evidence , taking his false testimonies as evidence despite me providing evidence proving it wrong, not letting me or attorneys talk many times , muting my attorney on Zoom when I had attorney, talking down to me and insulting me for no reason , not agreeable to step up plan despite no reason to not have it after 3 years of only 7 hours sat and Sundays every other weekend.",
+        "kind": "comment"
+      },
+      {
+        "body": "Denied my request for sole custody multiple times when I have had an ample amount of evidence that my child's father is an alcoholic, Coke addict, and an absent parent.",
+        "kind": "comment"
+      },
+      {
+        "body": "Ignorance, biased, and under educated judges and mediators have cost me 10 years of milestones that I will never get back with my child.",
+        "kind": "family_report"
+      },
+      {
+        "body": "The system has not acted fairly, not given due process(paternity ), been biased, refused evidence and constitutional right to being her Mother and her having her Mother in her life and has used false testimonies as evidence despite evidence proving it false. The judge has denied me any chance at getting more visitation time or custody for absolutely no reason after many years (false allegations without EVIDENCE)",
+        "kind": "family_report"
+      }
+    ],
+    "quote_page_count": 3
+  },
+  "cta": "STANDWITHMEG.COM ↗"
+}

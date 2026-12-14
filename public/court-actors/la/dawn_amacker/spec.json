@@ -41,7 +41,7 @@
     "source": "scripts/pdf/state_stats_for_share.py",
     "total_submissions": 88
   },
-  "movement_total": 6987,
+  "movement_total": 7004,
   "supabase": {
     "report_count": 3,
     "actor_report_count": 3,
@@ -58,14 +58,14 @@
       {
         "comment_text": "Denied all submissions of my ex husband’s history of domestic violence and child neglect, my ex was a bailiff at the time.",
         "author": "Anonymous parent",
-        "source": "court_actors.notes"
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "St Tammany Parish"
       }
     ]
   },
   "export_dir": "New Final Post and Capcut template/export/dawn_amacker",
   "unresolved": [
-    "public_family_count_api: no actors returned for state='LA'",
-    "pdf_public_actor: no 'Judge Patrice Oppeheim and Judge Dawn Amacker' in cache for LA"
+    "public_family_count_api: no actors returned for state='LA'"
   ],
   "guardrails": {
     "voice": "families reported / submitted / alleged — never 'this person did X'",

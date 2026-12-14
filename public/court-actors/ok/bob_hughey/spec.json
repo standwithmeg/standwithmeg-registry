@@ -1,0 +1,97 @@
+{
+  "schema_version": 2,
+  "actor": {
+    "slug": "bob_hughey",
+    "display_name": "Bob hughey",
+    "title": "",
+    "first_name": "Bob",
+    "last_name": "hughey",
+    "role": "Judge",
+    "court": "Canadian",
+    "county": "Canadian",
+    "court_or_county": "Canadian",
+    "state": "OK",
+    "state_abbr": "OK",
+    "mention_count": 1,
+    "family_count": 1,
+    "public_family_count": 1,
+    "public_family_count_source": "local_resolver_fallback",
+    "actor_report_count": 1,
+    "supabase_row_ids": [
+      "a975baf9-9d7c-4c88-a578-962ffcecdded"
+    ],
+    "actor_row_id": null,
+    "actor_bucket_key": "bob hughey|OK"
+  },
+  "photo": {
+    "path": null,
+    "exists": false,
+    "policy": "covers_only"
+  },
+  "state_stats": {
+    "state_abbr": "OK",
+    "state_family_count": 267,
+    "median_financial_loss": 101250,
+    "median_burden_sample_size": 143,
+    "median_months_lost": 16,
+    "pro_se_pct": 39.3,
+    "pro_se_count": 105,
+    "source": "scripts/pdf/state_stats_for_share.py",
+    "total_submissions": 267
+  },
+  "movement_total": 7004,
+  "supabase": {
+    "report_count": 1,
+    "actor_report_count": 1,
+    "family_count": 1,
+    "family_reports": [
+      {
+        "body": "Broke us broke our hearts broke our spirits we don't know what to do or how to act without our son please somebody anybody out there help us give us words to keep moving forward to get our son back",
+        "state": "OK",
+        "county": "Canadian County",
+        "row_id": "343bcfc6-fce6-47d5-a861-d62ae1529ecd"
+      }
+    ],
+    "public_comments": [
+      {
+        "comment_text": "Haven't met him yet or seen by him in court",
+        "author": "Anonymous parent",
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Canadian County"
+      }
+    ]
+  },
+  "export_dir": "New Final Post and Capcut template/export/bob_hughey",
+  "unresolved": [
+    "public_family_count_api: no actors returned for state='OK'"
+  ],
+  "guardrails": {
+    "voice": "families reported / submitted / alleged — never 'this person did X'",
+    "footer": "Family-reported submissions.",
+    "strike_through_reserved_for": [
+      "isolated",
+      "dismissed",
+      "ignored"
+    ],
+    "no_minors": true,
+    "no_case_numbers": true
+  },
+  "public_share": {
+    "recommended_route": "/court-actors/ok/bob_hughey/share.html",
+    "draft_only": true
+  },
+  "render": {
+    "selected_quotes": [
+      {
+        "body": "Haven't met him yet or seen by him in court",
+        "kind": "comment"
+      },
+      {
+        "body": "Broke us broke our hearts broke our spirits we don't know what to do or how to act without our son please somebody anybody out there help us give us words to keep moving forward to get our son back",
+        "kind": "family_report"
+      }
+    ],
+    "quote_page_count": 1
+  },
+  "cta": "STANDWITHMEG.COM ↗"
+}
