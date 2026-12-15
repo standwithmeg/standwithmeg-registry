@@ -1,0 +1,93 @@
+{
+  "schema_version": 2,
+  "actor": {
+    "slug": "john_roach_jr",
+    "display_name": "John Roach Jr",
+    "title": "",
+    "first_name": "John",
+    "last_name": "Roach Jr",
+    "role": "Judge",
+    "court": "collin",
+    "county": "296th collin county",
+    "court_or_county": "collin",
+    "state": "TX",
+    "state_abbr": "TX",
+    "mention_count": 1,
+    "family_count": 1,
+    "public_family_count": 1,
+    "public_family_count_source": "local_resolver_fallback",
+    "actor_report_count": 1,
+    "supabase_row_ids": [
+      "ae16cbe2-c28a-4ffe-a7c1-1a50a2e51c3b"
+    ],
+    "actor_row_id": null,
+    "actor_bucket_key": "john roach|TX"
+  },
+  "photo": {
+    "path": null,
+    "exists": false,
+    "policy": "covers_only"
+  },
+  "state_stats": {
+    "state_abbr": "TX",
+    "state_family_count": 381,
+    "median_financial_loss": 125132,
+    "median_burden_sample_size": 180,
+    "median_months_lost": 18,
+    "pro_se_pct": 46.5,
+    "pro_se_count": 177,
+    "source": "scripts/pdf/state_stats_for_share.py",
+    "total_submissions": 381
+  },
+  "movement_total": 7016,
+  "supabase": {
+    "report_count": 1,
+    "actor_report_count": 1,
+    "family_count": 1,
+    "family_reports": [
+      {
+        "body": "Allowed my abused to control my daughter and I thru family court. She is in desperate need of help",
+        "state": "TX",
+        "county": "Collin",
+        "row_id": "4dda8c39-c422-4968-a3c6-d01f3f6cdf23"
+      }
+    ],
+    "public_comments": [
+      {
+        "comment_text": "Kickbacks from paid counsel",
+        "author": "Anonymous parent",
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "296th collin county"
+      }
+    ]
+  },
+  "export_dir": "New Final Post and Capcut template/export/john_roach_jr",
+  "unresolved": [
+    "public_family_count_api: no actors returned for state='TX'"
+  ],
+  "guardrails": {
+    "voice": "families reported / submitted / alleged — never 'this person did X'",
+    "footer": "Family-reported submissions.",
+    "strike_through_reserved_for": [
+      "isolated",
+      "dismissed",
+      "ignored"
+    ],
+    "no_minors": true,
+    "no_case_numbers": true
+  },
+  "public_share": {
+    "recommended_route": "/court-actors/tx/john_roach_jr/share.html",
+    "draft_only": true
+  },
+  "render": {
+    "selected_quotes": [
+      {
+        "body": "Allowed my abused to control my daughter and I thru family court. She is in desperate need of help",
+        "kind": "family_report"
+      }
+    ],
+    "quote_page_count": 1
+  },
+  "cta": "STANDWITHMEG.COM ↗"
+}

@@ -9,7 +9,7 @@
     "role": "Judge",
     "court": "Butte",
     "county": "Butte",
-    "court_or_county": "Butte",
+    "court_or_county": null,
     "state": "CA",
     "state_abbr": "CA",
     "mention_count": 3,
@@ -32,16 +32,16 @@
   },
   "state_stats": {
     "state_abbr": "CA",
-    "state_family_count": 555,
+    "state_family_count": 557,
     "median_financial_loss": 224250,
     "median_burden_sample_size": 244,
     "median_months_lost": 20,
-    "pro_se_pct": 59.5,
-    "pro_se_count": 330,
+    "pro_se_pct": 59.6,
+    "pro_se_count": 332,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 555
+    "total_submissions": 557
   },
-  "movement_total": 7004,
+  "movement_total": 7016,
   "supabase": {
     "report_count": 3,
     "actor_report_count": 3,
@@ -64,20 +64,19 @@
       {
         "comment_text": "Ignored contempt and false testimony from the defendant but shut down my turn to talk after letting her lie and accuse me of damaging allegations.",
         "author": "Anonymous parent",
-        "source": "scripts/pdf/lib_supabase_rows.py",
-        "court_or_county": "Butte"
+        "source": "court_actors.notes"
       },
       {
         "comment_text": "Signed off on a fake warrant to remove my children from my care",
         "author": "Anonymous parent",
-        "source": "scripts/pdf/lib_supabase_rows.py",
-        "court_or_county": "Butte"
+        "source": "court_actors.notes"
       }
     ]
   },
   "export_dir": "New Final Post and Capcut template/export/claire_keithley",
   "unresolved": [
-    "public_family_count_api: no actors returned for state='CA'"
+    "public_family_count_api: no actors returned for state='CA'",
+    "pdf_public_actor: no 'Judge Clare Kiethly' in cache for CA"
   ],
   "guardrails": {
     "voice": "families reported / submitted / alleged — never 'this person did X'",

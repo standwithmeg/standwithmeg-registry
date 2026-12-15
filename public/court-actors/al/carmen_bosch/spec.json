@@ -38,12 +38,12 @@
     "median_financial_loss": 51000,
     "median_burden_sample_size": 87,
     "median_months_lost": 15,
-    "pro_se_pct": 39.0,
-    "pro_se_count": 76,
+    "pro_se_pct": 38.5,
+    "pro_se_count": 75,
     "source": "scripts/pdf/state_stats_for_share.py",
     "total_submissions": 195
   },
-  "movement_total": 6987,
+  "movement_total": 7016,
   "supabase": {
     "report_count": 5,
     "actor_report_count": 5,
@@ -64,22 +64,21 @@
     ],
     "public_comments": [
       {
-        "comment_text": "Gave joint custody to a man who was not the father or had ever been married to my daughter. He was arrested for selling drugs…. He was violent with my daughter in front of child. Police were called. This Judge awarded SIL custody at a bogus default hearing. The ruling was finally set aside but granddaughter remain with SIL until trial which was two years later.",
-        "author": "Anonymous parent",
-        "source": "scripts/pdf/lib_supabase_rows.py",
-        "court_or_county": "Baldwin"
-      },
-      {
         "comment_text": "Did not even review the psychologist’s medical report that cleared me of the false allegations of mental illness. The judge told the attorneys in chambers that she intended to side with DHR before giving full consideration to the evidence. I was denied due process thus allowing the medical kidnapping of my newborn grandson at North Baldwin Infirmary Hospital.",
         "author": "Anonymous parent",
-        "source": "scripts/pdf/lib_supabase_rows.py",
-        "court_or_county": "Baldwin"
+        "source": "court_actors.notes"
+      },
+      {
+        "comment_text": "Gave joint custody to a man who was not the father or had ever been married to my daughter. He was arrested for selling drugs…. He was violent with my daughter in front of child. Police were called. This Judge awarded SIL custody at a bogus default hearing. The ruling was finally set aside but granddaughter remain with SIL until trial which was two years later.",
+        "author": "Anonymous parent",
+        "source": "court_actors.notes"
       }
     ]
   },
   "export_dir": "New Final Post and Capcut template/export/carmen_bosch",
   "unresolved": [
-    "public_family_count_api: no actors returned for state='AL'"
+    "public_family_count_api: no actors returned for state='AL'",
+    "pdf_public_actor: no 'Judge Carmen Bosche' in cache for AL"
   ],
   "guardrails": {
     "voice": "families reported / submitted / alleged — never 'this person did X'",
@@ -99,11 +98,11 @@
   "render": {
     "selected_quotes": [
       {
-        "body": "Gave joint custody to a man who was not the father or had ever been married to my daughter. He was arrested for selling drugs…. He was violent with my daughter in front of child. Police were called. This Judge awarded SIL custody at a bogus default hearing. The ruling was finally set aside but granddaughter remain with SIL until trial which was two years later.",
+        "body": "Did not even review the psychologist’s medical report that cleared me of the false allegations of mental illness. The judge told the attorneys in chambers that she intended to side with DHR before giving full consideration to the evidence. I was denied due process thus allowing the medical kidnapping of my newborn grandson at North Baldwin Infirmary Hospital.",
         "kind": "comment"
       },
       {
-        "body": "Did not even review the psychologist’s medical report that cleared me of the false allegations of mental illness. The judge told the attorneys in chambers that she intended to side with DHR before giving full consideration to the evidence. I was denied due process thus allowing the medical kidnapping of my newborn grandson at North Baldwin Infirmary Hospital.",
+        "body": "Gave joint custody to a man who was not the father or had ever been married to my daughter. He was arrested for selling drugs…. He was violent with my daughter in front of child. Police were called. This Judge awarded SIL custody at a bogus default hearing. The ruling was finally set aside but granddaughter remain with SIL until trial which was two years later.",
         "kind": "comment"
       },
       {

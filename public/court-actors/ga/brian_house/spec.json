@@ -31,16 +31,16 @@
   },
   "state_stats": {
     "state_abbr": "GA",
-    "state_family_count": 196,
-    "median_financial_loss": 146500,
-    "median_burden_sample_size": 100,
+    "state_family_count": 197,
+    "median_financial_loss": 151000,
+    "median_burden_sample_size": 101,
     "median_months_lost": 19,
-    "pro_se_pct": 42.9,
-    "pro_se_count": 84,
+    "pro_se_pct": 43.1,
+    "pro_se_count": 85,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 196
+    "total_submissions": 197
   },
-  "movement_total": 6976,
+  "movement_total": 7016,
   "supabase": {
     "report_count": 2,
     "actor_report_count": 2,

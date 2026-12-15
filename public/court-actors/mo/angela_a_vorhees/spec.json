@@ -6,10 +6,10 @@
     "title": "",
     "first_name": "Angela Austin",
     "last_name": "Voorhees",
-    "role": "Judge",
+    "role": "Commissioner",
     "court": "Juvenile, Jasper",
     "county": "Jasper county mo",
-    "court_or_county": "Juvenile, Jasper",
+    "court_or_county": "Jasper county mo",
     "state": "MO",
     "state_abbr": "MO",
     "mention_count": 1,
@@ -39,7 +39,7 @@
     "source": "scripts/pdf/state_stats_for_share.py",
     "total_submissions": 340
   },
-  "movement_total": 7004,
+  "movement_total": 7016,
   "supabase": {
     "report_count": 1,
     "actor_report_count": 1,
@@ -62,7 +62,8 @@
   },
   "export_dir": "New Final Post and Capcut template/export/angela_a_vorhees",
   "unresolved": [
-    "public_family_count_api: no actors returned for state='MO'"
+    "public_family_count_api: no actors returned for state='MO'",
+    "pdf_public_actor: no 'Angela Austin Voorhees' in cache for MO"
   ],
   "guardrails": {
     "voice": "families reported / submitted / alleged — never 'this person did X'",
