@@ -30,16 +30,16 @@
   },
   "state_stats": {
     "state_abbr": "MO",
-    "state_family_count": 340,
-    "median_financial_loss": 72700,
-    "median_burden_sample_size": 166,
+    "state_family_count": 343,
+    "median_financial_loss": 68375,
+    "median_burden_sample_size": 168,
     "median_months_lost": 21,
-    "pro_se_pct": 49.1,
+    "pro_se_pct": 48.7,
     "pro_se_count": 167,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 340
+    "total_submissions": 343
   },
-  "movement_total": 7016,
+  "movement_total": 7019,
   "supabase": {
     "report_count": 1,
     "actor_report_count": 1,

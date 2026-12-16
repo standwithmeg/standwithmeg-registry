@@ -12,12 +12,14 @@
     "court_or_county": "Jasper",
     "state": "MO",
     "state_abbr": "MO",
-    "mention_count": 0,
-    "family_count": 0,
-    "public_family_count": 0,
+    "mention_count": 1,
+    "family_count": 1,
+    "public_family_count": 1,
     "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 0,
-    "supabase_row_ids": [],
+    "actor_report_count": 1,
+    "supabase_row_ids": [
+      "73faaf10-6283-4378-b048-05252af76a69"
+    ],
     "actor_row_id": null,
     "actor_bucket_key": "luke boyer|MO"
   },
@@ -28,27 +30,26 @@
   },
   "state_stats": {
     "state_abbr": "MO",
-    "state_family_count": 340,
-    "median_financial_loss": 72700,
-    "median_burden_sample_size": 166,
+    "state_family_count": 343,
+    "median_financial_loss": 68375,
+    "median_burden_sample_size": 168,
     "median_months_lost": 21,
-    "pro_se_pct": 49.1,
+    "pro_se_pct": 48.7,
     "pro_se_count": 167,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 340
+    "total_submissions": 343
   },
-  "movement_total": 7004,
+  "movement_total": 7019,
   "supabase": {
-    "report_count": 0,
-    "actor_report_count": 0,
-    "family_count": 0,
+    "report_count": 1,
+    "actor_report_count": 1,
+    "family_count": 1,
     "family_reports": [],
     "public_comments": []
   },
   "export_dir": "New Final Post and Capcut template/export/luke_boyer",
   "unresolved": [
     "public_family_count_api: no actors returned for state='MO'",
-    "family_reports: no submission_ids on actor",
     "public_comments: no merged comments or raw notes available"
   ],
   "guardrails": {
