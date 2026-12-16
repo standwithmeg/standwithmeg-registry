@@ -33,15 +33,15 @@
   "state_stats": {
     "state_abbr": "KS",
     "state_family_count": 303,
-    "median_financial_loss": 98400,
-    "median_burden_sample_size": 156,
-    "median_months_lost": 18,
+    "median_financial_loss": 98800,
+    "median_burden_sample_size": 155,
+    "median_months_lost": 20,
     "pro_se_pct": 48.2,
     "pro_se_count": 146,
     "source": "scripts/pdf/state_stats_for_share.py",
     "total_submissions": 303
   },
-  "movement_total": 7004,
+  "movement_total": 7022,
   "supabase": {
     "report_count": 3,
     "actor_report_count": 3,

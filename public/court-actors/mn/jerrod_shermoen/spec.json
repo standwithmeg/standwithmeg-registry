@@ -32,16 +32,16 @@
   },
   "state_stats": {
     "state_abbr": "MN",
-    "state_family_count": 104,
-    "median_financial_loss": 78000,
-    "median_burden_sample_size": 43,
+    "state_family_count": 105,
+    "median_financial_loss": 78719,
+    "median_burden_sample_size": 44,
     "median_months_lost": 14,
-    "pro_se_pct": 57.7,
+    "pro_se_pct": 57.1,
     "pro_se_count": 60,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 104
+    "total_submissions": 105
   },
-  "movement_total": 6987,
+  "movement_total": 7022,
   "supabase": {
     "report_count": 3,
     "actor_report_count": 3,
