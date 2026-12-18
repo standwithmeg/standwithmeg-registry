@@ -30,16 +30,16 @@
   },
   "state_stats": {
     "state_abbr": "AL",
-    "state_family_count": 195,
+    "state_family_count": 196,
     "median_financial_loss": 51000,
     "median_burden_sample_size": 87,
-    "median_months_lost": 15,
-    "pro_se_pct": 38.5,
+    "median_months_lost": 14,
+    "pro_se_pct": 38.3,
     "pro_se_count": 75,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 195
+    "total_submissions": 196
   },
-  "movement_total": 7016,
+  "movement_total": 7029,
   "supabase": {
     "report_count": 1,
     "actor_report_count": 1,
@@ -62,8 +62,7 @@
   },
   "export_dir": "New Final Post and Capcut template/export/jason_k_spry",
   "unresolved": [
-    "public_family_count_api: no actors returned for state='AL'",
-    "pdf_public_actor: no 'Jason Keith Spry' in cache for AL"
+    "public_family_count_api: no actors returned for state='AL'"
   ],
   "guardrails": {
     "voice": "families reported / submitted / alleged — never 'this person did X'",
