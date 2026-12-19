@@ -40,7 +40,7 @@
     "source": "scripts/pdf/state_stats_for_share.py",
     "total_submissions": 84
   },
-  "movement_total": 6987,
+  "movement_total": 7037,
   "supabase": {
     "report_count": 2,
     "actor_report_count": 2,
@@ -63,20 +63,19 @@
       {
         "comment_text": "I don't believe she even looks at the cases, just does whatever CPS says to do.",
         "author": "Anonymous parent",
-        "source": "scripts/pdf/lib_supabase_rows.py",
-        "court_or_county": "Flathead District Court"
+        "source": "court_actors.notes"
       },
       {
         "comment_text": "She goes along with whatever CPS says.",
         "author": "Anonymous parent",
-        "source": "scripts/pdf/lib_supabase_rows.py",
-        "court_or_county": "Flathead District Court"
+        "source": "court_actors.notes"
       }
     ]
   },
   "export_dir": "New Final Post and Capcut template/export/heidi_albreight",
   "unresolved": [
-    "public_family_count_api: no actors returned for state='MT'"
+    "public_family_count_api: no actors returned for state='MT'",
+    "pdf_public_actor: no 'Heidi Albreight' in cache for MT"
   ],
   "guardrails": {
     "voice": "families reported / submitted / alleged — never 'this person did X'",

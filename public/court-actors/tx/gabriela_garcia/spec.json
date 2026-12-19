@@ -20,23 +20,23 @@
     "supabase_row_ids": [
       "0ec83b05-c952-4f38-88e6-24c5a27e1954",
       "3cf1956d-616e-4fe3-ae96-3439e0a3f30f",
-      "408e53a4-58ba-4df5-af58-bdaa1bba84e9",
       "805177e6-b670-432f-84db-dc9df8082286",
       "239f0ed9-59b5-46b0-b0a4-4037841b9ad8",
-      "e1f7efd2-f17b-4b6a-8af8-b90869c39426"
+      "e1f7efd2-f17b-4b6a-8af8-b90869c39426",
+      "408e53a4-58ba-4df5-af58-bdaa1bba84e9"
     ],
     "actor_row_id": null,
     "actor_bucket_key": null
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-xuswdmb1/New Final Post and Capcut template/export/gabriela_garcia/image_1080.png",
+    "path": "/tmp/swm-share-pages-x28ch1xi/New Final Post and Capcut template/export/gabriela_garcia/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "TX",
     "state_family_count": 382,
-    "median_financial_loss": 125265,
+    "median_financial_loss": 129000,
     "median_burden_sample_size": 181,
     "median_months_lost": 18,
     "pro_se_pct": 46.6,
@@ -44,7 +44,7 @@
     "source": "scripts/pdf/state_stats_for_share.py",
     "total_submissions": 382
   },
-  "movement_total": 7029,
+  "movement_total": 7037,
   "supabase": {
     "report_count": 6,
     "actor_report_count": 6,
