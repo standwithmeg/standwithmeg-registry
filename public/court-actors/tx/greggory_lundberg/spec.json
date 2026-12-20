@@ -12,16 +12,17 @@
     "court_or_county": "378th judicial district court Ellis county",
     "state": "Texas",
     "state_abbr": "TX",
-    "mention_count": 8,
+    "mention_count": 9,
     "family_count": 4,
     "public_family_count": 4,
     "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 8,
+    "actor_report_count": 9,
     "supabase_row_ids": [
       "1788d09c-4233-4f90-9deb-30b0152e1426",
       "c4d63dd1-e5e2-4020-93d4-b3a6a54d507b",
       "deaf74b2-ea86-470d-b3de-46e5d0434a31",
       "57f4151f-1f65-4a32-b250-63291de2c2dd",
+      "b353dd8e-b69d-476f-915d-b7ce1beb849e",
       "623b9237-b5d8-4005-9a64-7de4739e0c25",
       "f57dee43-975a-4943-9ee7-67278adc7a5e",
       "27908267-ec41-45cb-b481-769f578f32fd",
@@ -31,25 +32,25 @@
     "actor_bucket_key": "greggory lundberg|TX"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-x28ch1xi/New Final Post and Capcut template/export/greggory_lundberg/image_1080.png",
+    "path": "/tmp/swm-share-pages-e4kkpjuk/New Final Post and Capcut template/export/greggory_lundberg/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "TX",
-    "state_family_count": 382,
-    "median_financial_loss": 129000,
-    "median_burden_sample_size": 181,
+    "state_family_count": 385,
+    "median_financial_loss": 125265,
+    "median_burden_sample_size": 183,
     "median_months_lost": 18,
-    "pro_se_pct": 46.6,
-    "pro_se_count": 178,
+    "pro_se_pct": 46.8,
+    "pro_se_count": 180,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 382
+    "total_submissions": 385
   },
-  "movement_total": 7037,
+  "movement_total": 7045,
   "supabase": {
-    "report_count": 8,
-    "actor_report_count": 8,
+    "report_count": 9,
+    "actor_report_count": 9,
     "family_count": 4,
     "family_reports": [
       {

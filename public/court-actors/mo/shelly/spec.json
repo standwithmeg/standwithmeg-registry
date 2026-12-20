@@ -1,0 +1,74 @@
+{
+  "schema_version": 2,
+  "actor": {
+    "slug": "shelly",
+    "display_name": "Shelly",
+    "title": "",
+    "first_name": "",
+    "last_name": "Shelly",
+    "role": "Supervised Visitation Supervisor",
+    "court": "Jasper",
+    "county": "Jasper",
+    "court_or_county": "Jasper",
+    "state": "MO",
+    "state_abbr": "MO",
+    "mention_count": 0,
+    "family_count": 0,
+    "public_family_count": 0,
+    "public_family_count_source": "local_resolver_fallback",
+    "actor_report_count": 0,
+    "supabase_row_ids": [],
+    "actor_row_id": null,
+    "actor_bucket_key": "shely|MO"
+  },
+  "photo": {
+    "path": null,
+    "exists": false,
+    "policy": "covers_only"
+  },
+  "state_stats": {
+    "state_abbr": "MO",
+    "state_family_count": 345,
+    "median_financial_loss": 66325,
+    "median_burden_sample_size": 170,
+    "median_months_lost": 21,
+    "pro_se_pct": 48.4,
+    "pro_se_count": 167,
+    "source": "scripts/pdf/state_stats_for_share.py",
+    "total_submissions": 345
+  },
+  "movement_total": 7045,
+  "supabase": {
+    "report_count": 0,
+    "actor_report_count": 0,
+    "family_count": 0,
+    "family_reports": [],
+    "public_comments": []
+  },
+  "export_dir": "New Final Post and Capcut template/export/shelly",
+  "unresolved": [
+    "public_family_count_api: no actors returned for state='MO'",
+    "family_reports: no submission_ids on actor",
+    "public_comments: no merged comments or raw notes available"
+  ],
+  "guardrails": {
+    "voice": "families reported / submitted / alleged — never 'this person did X'",
+    "footer": "Family-reported submissions.",
+    "strike_through_reserved_for": [
+      "isolated",
+      "dismissed",
+      "ignored"
+    ],
+    "no_minors": true,
+    "no_case_numbers": true
+  },
+  "public_share": {
+    "recommended_route": "/court-actors/mo/shelly/share.html",
+    "draft_only": true
+  },
+  "render": {
+    "selected_quotes": [],
+    "quote_page_count": 1
+  },
+  "cta": "STANDWITHMEG.COM ↗"
+}

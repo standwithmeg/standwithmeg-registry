@@ -1,0 +1,118 @@
+{
+  "schema_version": 2,
+  "actor": {
+    "slug": "julie_hammond",
+    "display_name": "Julie A Hammond",
+    "title": "",
+    "first_name": "Julie A",
+    "last_name": "Hammond",
+    "role": "GAL / Child Representative",
+    "court": "Anchorage",
+    "county": "Anchorage",
+    "court_or_county": "Anchorage",
+    "state": "AK",
+    "state_abbr": "AK",
+    "mention_count": 2,
+    "family_count": 2,
+    "public_family_count": 2,
+    "public_family_count_source": "local_resolver_fallback",
+    "actor_report_count": 2,
+    "supabase_row_ids": [
+      "7450743e-3205-4f32-acc6-471a8731aaff",
+      "b5860636-a5f1-41da-a94e-004767b6ec29"
+    ],
+    "actor_row_id": null,
+    "actor_bucket_key": "julie hamond|AK"
+  },
+  "photo": {
+    "path": null,
+    "exists": false,
+    "policy": "covers_only"
+  },
+  "state_stats": {
+    "state_abbr": "AK",
+    "state_family_count": 37,
+    "median_financial_loss": 147875,
+    "median_burden_sample_size": 20,
+    "median_months_lost": 24,
+    "pro_se_pct": 56.8,
+    "pro_se_count": 21,
+    "source": "scripts/pdf/state_stats_for_share.py",
+    "total_submissions": 37
+  },
+  "movement_total": 7045,
+  "supabase": {
+    "report_count": 2,
+    "actor_report_count": 2,
+    "family_count": 2,
+    "family_reports": [
+      {
+        "body": "Took emergency custody of my kids with no explanation. Only agreed to return them in exchange for my filing for divorce. Allegations against spouse were eventually determined unfounded, but my family was ripped apart in the meantime.",
+        "state": "AK",
+        "county": "Anchorage",
+        "row_id": "c6089580-e986-4b3c-ac3d-eb5c4cecf6e9"
+      },
+      {
+        "body": "The system has completely ignored or disregarded the long history of actual domestic violence between my ex, and false allegations that were repeatedly found not substantiated by multiple State agencies prior to the Interim Orders being put into place, and during the interim period. They've allowed and participated in the alienation and erasing of familial relationships between our 3 daughters, myself, and my entire side of the family.",
+        "state": "AK",
+        "county": "Anchorage Municipality",
+        "row_id": "d374de36-62cd-4d57-825d-41a1f22975d6"
+      }
+    ],
+    "public_comments": [
+      {
+        "comment_text": "Blocked communication and family support, lied under oath, falsified report.",
+        "author": "Anonymous parent",
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Anchorage"
+      },
+      {
+        "comment_text": "Completely MIA. Didn’t advocate for my children at all.",
+        "author": "Anonymous parent",
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Anchorage"
+      }
+    ]
+  },
+  "export_dir": "New Final Post and Capcut template/export/julie_hammond",
+  "unresolved": [
+    "public_family_count_api: no actors returned for state='AK'"
+  ],
+  "guardrails": {
+    "voice": "families reported / submitted / alleged — never 'this person did X'",
+    "footer": "Family-reported submissions.",
+    "strike_through_reserved_for": [
+      "isolated",
+      "dismissed",
+      "ignored"
+    ],
+    "no_minors": true,
+    "no_case_numbers": true
+  },
+  "public_share": {
+    "recommended_route": "/court-actors/ak/julie_hammond/share.html",
+    "draft_only": true
+  },
+  "render": {
+    "selected_quotes": [
+      {
+        "body": "Blocked communication and family support, lied under oath, falsified report.",
+        "kind": "comment"
+      },
+      {
+        "body": "Completely MIA. Didn’t advocate for my children at all.",
+        "kind": "comment"
+      },
+      {
+        "body": "Took emergency custody of my kids with no explanation. Only agreed to return them in exchange for my filing for divorce. Allegations against spouse were eventually determined unfounded, but my family was ripped apart in the meantime.",
+        "kind": "family_report"
+      },
+      {
+        "body": "The system has completely ignored or disregarded the long history of actual domestic violence between my ex, and false allegations that were repeatedly found not substantiated by multiple State agencies prior to the Interim Orders being put into place, and during the interim period. They've allowed and participated in the alienation and erasing of familial relationships between our 3 daughters, myself, and my entire side of the family.",
+        "kind": "family_report"
+      }
+    ],
+    "quote_page_count": 2
+  },
+  "cta": "STANDWITHMEG.COM ↗"
+}

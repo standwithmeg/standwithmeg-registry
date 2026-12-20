@@ -19,8 +19,8 @@
     "actor_report_count": 3,
     "supabase_row_ids": [
       "ff1ff918-970c-40d9-ab88-c01791b5ac61",
-      "b82a0aae-f3bf-4eb3-975b-ab1861270699",
-      "d92b14d5-583e-4372-beb8-268ae91c2181"
+      "d92b14d5-583e-4372-beb8-268ae91c2181",
+      "b82a0aae-f3bf-4eb3-975b-ab1861270699"
     ],
     "actor_row_id": null,
     "actor_bucket_key": "gina dashman|CA"
@@ -32,16 +32,16 @@
   },
   "state_stats": {
     "state_abbr": "CA",
-    "state_family_count": 558,
+    "state_family_count": 559,
     "median_financial_loss": 226500,
     "median_burden_sample_size": 245,
     "median_months_lost": 20,
-    "pro_se_pct": 59.7,
+    "pro_se_pct": 59.6,
     "pro_se_count": 333,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 558
+    "total_submissions": 559
   },
-  "movement_total": 7037,
+  "movement_total": 7045,
   "supabase": {
     "report_count": 3,
     "actor_report_count": 3,

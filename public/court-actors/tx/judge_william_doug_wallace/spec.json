@@ -6,18 +6,19 @@
     "title": "Judge",
     "first_name": "William \"Doug\"",
     "last_name": "Wallace",
-    "role": "Commissioner",
+    "role": "Judge",
     "court": "378th judicial district court Ellis county",
     "county": "Ellis County",
-    "court_or_county": "378th Ellis County.",
+    "court_or_county": "Ellis",
     "state": "TX",
     "state_abbr": "TX",
-    "mention_count": 4,
-    "family_count": 3,
-    "public_family_count": 3,
+    "mention_count": 5,
+    "family_count": 4,
+    "public_family_count": 4,
     "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 4,
+    "actor_report_count": 5,
     "supabase_row_ids": [
+      "7631a9fb-8405-4c03-9c97-85e515e68c42",
       "9382c221-6be2-444d-8a85-9b53a2b68cab",
       "98c22e47-b1f8-46f5-b743-f9d3dec87c2a",
       "6c42c3de-c924-4535-8f4e-dc5d6e25c696",
@@ -27,26 +28,26 @@
     "actor_bucket_key": "wiliam doug walace|TX"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-x28ch1xi/New Final Post and Capcut template/export/judge_william_doug_wallace/image_1080.png",
+    "path": "/tmp/swm-share-pages-e4kkpjuk/New Final Post and Capcut template/export/judge_william_doug_wallace/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "TX",
-    "state_family_count": 382,
-    "median_financial_loss": 129000,
-    "median_burden_sample_size": 181,
+    "state_family_count": 385,
+    "median_financial_loss": 125265,
+    "median_burden_sample_size": 183,
     "median_months_lost": 18,
-    "pro_se_pct": 46.6,
-    "pro_se_count": 178,
+    "pro_se_pct": 46.8,
+    "pro_se_count": 180,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 382
+    "total_submissions": 385
   },
-  "movement_total": 7037,
+  "movement_total": 7045,
   "supabase": {
-    "report_count": 4,
-    "actor_report_count": 4,
-    "family_count": 3,
+    "report_count": 5,
+    "actor_report_count": 5,
+    "family_count": 4,
     "family_reports": [
       {
         "body": "I can’t put into words the way I feel or what it’s done. I’m a completely different person who feels like I can’t even be myself because it’ll be used against me, so I try to stay quiet and hold back even joking with family and friends.",
