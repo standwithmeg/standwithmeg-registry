@@ -24,7 +24,7 @@ import {
   US_STATE_MISSING_LABEL,
 } from "../../../../lib/survey-location";
 import { withSupabaseReadTimeout } from "../../../../lib/supabase-timeout";
-import type { SupabaseClient } from "@supabase/supabase-js";
+import { loadReportingRecords, type ReportingRecord } from "../../../../lib/reporting-records";
 
 export const dynamic = "force-dynamic";
 export const runtime = "nodejs";
@@ -259,99 +259,28 @@ async function loadStaticMarketingFallback(): Promise<StaticMarketingFallback> {
   };
 }
 
-async function aggregateProSeAndParenting(
-  supabase: SupabaseClient
-): Promise<{ pro_se_count: number; parenting_time_months: number }> {
-  // We sum across both survey_submissions and legacy_submissions to mirror the
-  // dashboard's combined view. Pagination is required because PostgREST caps
-  // at 1000 rows per request and these tables can exceed that.
-  const tables = ["survey_submissions", "legacy_submissions"] as const;
+function aggregateProSeAndParenting(records: ReportingRecord[]) {
   let proSeCount = 0;
   let parentingMonths = 0;
-
-  for (const table of tables) {
-    const pageSize = 1000;
-    let from = 0;
-    while (true) {
-      const { data, error } = await supabase
-        .from(table)
-        .select("is_pro_se,months_lost_parenting_time")
-        // Stable unique sort key — required for correct range pagination.
-        .order("id", { ascending: true })
-        .range(from, from + pageSize - 1);
-
-      if (error) {
-        // 42P01 = relation does not exist (older deployments).
-        if ((error as { code?: string }).code === "42P01") break;
-        throw error;
-      }
-      if (!data || data.length === 0) break;
-
-      for (const row of data as Array<{
-        is_pro_se: boolean | string | null;
-        months_lost_parenting_time: number | string | null;
-      }>) {
-        const proSe = row.is_pro_se === true || row.is_pro_se === "true" || row.is_pro_se === "yes";
-        if (proSe) proSeCount += 1;
-        const months = Number(row.months_lost_parenting_time ?? 0);
-        if (Number.isFinite(months) && months > 0) {
-          parentingMonths += Math.min(months, MAX_MONTHS_PER_ROW);
-        }
-      }
-
-      if (data.length < pageSize) break;
-      from += pageSize;
-    }
+  for (const row of records) {
+    if (row.is_pro_se === true || row.is_pro_se === "true" || row.is_pro_se === "yes") proSeCount++;
+    const months = Number(row.months_lost_parenting_time ?? 0);
+    if (Number.isFinite(months) && months > 0) parentingMonths += Math.min(months, MAX_MONTHS_PER_ROW);
   }
-
   return { pro_se_count: proSeCount, parenting_time_months: parentingMonths };
 }
 
-async function aggregateTopCounties(
-  supabase: SupabaseClient
-): Promise<TopCountyEntry[]> {
-  // Aggregate (case_county, state_of_occurrence) across both tables. Only US
-  // states are kept — county-level data for non-US locations is too noisy and
-  // jurisdiction-mismatched to surface publicly.
+function aggregateTopCounties(records: ReportingRecord[]): TopCountyEntry[] {
   const counts = new Map<string, CountyAggValue>();
-  const tables = ["survey_submissions", "legacy_submissions"] as const;
-  const pageSize = 1000;
-
-  for (const table of tables) {
-    let from = 0;
-    while (true) {
-      const { data, error } = await supabase
-        .from(table)
-        .select("case_county,state_of_occurrence")
-        // Stable unique sort key — required for correct range pagination.
-        .order("id", { ascending: true })
-        .range(from, from + pageSize - 1);
-
-      if (error) {
-        if ((error as { code?: string }).code === "42P01") break;
-        throw error;
-      }
-      if (!data || data.length === 0) break;
-
-      for (const row of data as Array<{
-        case_county: string | null;
-        state_of_occurrence: string | null;
-      }>) {
-        const county = normalizeCountyLabel(row.case_county);
-        const state = String(row.state_of_occurrence ?? "").trim().toUpperCase();
-        if (!county || !state) continue;
-        if (!US_STATE_NAMES[state]) continue;
-        const key = `${state}|${county}`;
-        const existing = counts.get(key) ?? { state, county, count: 0 };
-        existing.count += 1;
-        counts.set(key, existing);
-      }
-
-      if (data.length < pageSize) break;
-      from += pageSize;
-    }
+  for (const row of records) {
+    const county = normalizeCountyLabel(row.case_county);
+    const state = String(row.state_of_occurrence ?? "").trim().toUpperCase();
+    if (!county || !state || !US_STATE_NAMES[state]) continue;
+    const key = state + "|" + county;
+    const existing = counts.get(key) ?? { state, county, count: 0 };
+    existing.count++;
+    counts.set(key, existing);
   }
-
   const all: CountyAggValue[] = Array.from(counts.values()).sort(
     (a, b) => b.count - a.count || a.county.localeCompare(b.county)
   );
@@ -478,21 +407,22 @@ export async function GET() {
   try {
     const supabase = createAdminSupabaseClient();
 
-    const [byStateResult, agg, stateReports, topCounties] = await withSupabaseReadTimeout(
-      Promise.all([
-        supabase
-          .from("movement_stats_by_state")
-          .select("state,is_us,total_submissions,total_financial_loss"),
-        aggregateProSeAndParenting(supabase),
-        loadStateReports(),
-        aggregateTopCounties(supabase),
-      ]),
-      "public marketing stats",
+    const [records, stateReports] = await withSupabaseReadTimeout(
+      Promise.all([loadReportingRecords(supabase), loadStateReports()]),
+      "public marketing stats", 30000,
     );
-
-    if (byStateResult.error) throw byStateResult.error;
-
-    const rows = (byStateResult.data ?? []) as ByStateRow[];
+    const agg = aggregateProSeAndParenting(records);
+    const topCounties = aggregateTopCounties(records);
+    const grouped = new Map<string, ByStateRow>();
+    for (const record of records) {
+      const state = record.state;
+      const group = grouped.get(state) ?? { state, is_us: record.is_us, total_submissions: 0, total_financial_loss: 0 };
+      group.total_submissions = (group.total_submissions ?? 0) + 1;
+      const loss = Number(record.total_financial_loss) || 0;
+      if (loss >= 0 && loss <= 5000000) group.total_financial_loss = (group.total_financial_loss ?? 0) + loss;
+      grouped.set(state, group);
+    }
+    const rows = [...grouped.values()];
 
     let totalSubmissions = 0;
     let totalLoss = 0;

@@ -573,7 +573,7 @@ function filterActorsByLocation(
   });
 }
 
-async function computePublicActors(
+export async function computePublicActors(
   sb: AdminClient,
   stateFilter: string | null,
   locationFilter: string | null,

@@ -1,3 +1,5 @@
+import { groupReporters, loadReporterIndex } from "./reporter-identity";
+import { loadReportingRecords } from "./reporting-records";
 import "server-only";
 
 import { COURT_ACTOR_PUBLIC_THRESHOLD } from "./court-actors";
@@ -29,11 +31,12 @@ export async function loadCourtActorThresholdSnapshot(
   if (!normalizedLocation) return null;
 
   try {
-    const buckets = await loadCourtActorBuckets(sb);
+    const [buckets, index] = await Promise.all([loadCourtActorBuckets(sb), loadReporterIndex(sb)]);
     const snapshot: CourtActorThresholdSnapshot = new Map();
     for (const bucket of buckets.values()) {
       if (bucketLocation(bucket) === normalizedLocation) {
-        snapshot.set(bucket.bucketKey, bucket.families.size);
+        const reporters = [...bucket.submissionIds].flatMap(id => index.get(id) ?? []);
+        snapshot.set(bucket.bucketKey, new Set(groupReporters(reporters).values()).size);
       }
     }
     return snapshot;
@@ -62,9 +65,10 @@ export async function queueStateRegenerationIfCourtActorThresholdCrossed(args: {
   const after = await loadCourtActorThresholdSnapshot(args.sb, normalizedLocation);
   if (!after) return false;
 
-  for (const [bucketKey, afterCount] of after.entries()) {
+  for (const bucketKey of new Set([...args.before.keys(), ...after.keys()])) {
+    const afterCount = after.get(bucketKey) ?? 0;
     const beforeCount = args.before.get(bucketKey) ?? 0;
-    if (beforeCount < COURT_ACTOR_PUBLIC_THRESHOLD && afterCount >= COURT_ACTOR_PUBLIC_THRESHOLD) {
+    if ((beforeCount >= COURT_ACTOR_PUBLIC_THRESHOLD) !== (afterCount >= COURT_ACTOR_PUBLIC_THRESHOLD)) {
       queueStateRegeneration(normalizedLocation, args.reason);
       return true;
     }
@@ -82,18 +86,16 @@ export async function queueStateRegenerationIfReportThresholdReached(
   const normalizedLocation = normalizeLocation(location);
   if (!normalizedLocation) return false;
 
-  const { data, error } = await sb
-    .from("movement_stats_by_state")
-    .select("total_submissions")
-    .eq("state", normalizedLocation)
-    .maybeSingle();
-
-  if (error) {
-    console.error(`report threshold lookup failed for ${normalizedLocation}:`, error.message);
+  let count: number;
+  try {
+    const records = await loadReportingRecords(sb);
+    count = records.filter(row => normalizeLocation(row.state) === normalizedLocation).length;
+  } catch (error) {
+    console.error("Report threshold lookup failed", error);
     return false;
   }
 
-  if (Number(data?.total_submissions ?? 0) === REPORT_THRESHOLD) {
+  if (count === REPORT_THRESHOLD) {
     queueStateRegeneration(normalizedLocation, reason);
     return true;
   }
