@@ -37,6 +37,7 @@ const nextConfig: NextConfig = {
   // enter page or API file traces, server bundles, or static output.
   // State PDFs are CDN-served downloads. Keep their JSON indexes available to
   // server routes without copying the entire PDF collection into functions.
+  outputFileTracingIncludes: { "/api/**/*": ["./public/court-actors/manifest.json"] },
   outputFileTracingExcludes: {
     "/*": ["./private-docs/**/*", "./public/state-reports/**/*.pdf"],
     "/**/*": ["./private-docs/**/*", "./public/state-reports/**/*.pdf"],

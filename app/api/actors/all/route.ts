@@ -1,12 +1,11 @@
-import { createAdminSupabaseClient } from "../../../../lib/supabase-admin";
 import { COURT_ACTOR_PUBLIC_THRESHOLD } from "../../../../lib/court-actors";
-import { computePublicActors } from "../../survey/court-actors/route";
+import { publicDirectory } from "../../survey/court-actors/route";
 import { PUBLIC_REPORT_CACHE_HEADERS as ACTORS_ALL_CACHE_HEADERS } from "../../../../lib/public-cache";
 
 // This archive route is public. The full registry lives behind member access.
 export async function GET() {
   try {
-    const result = await computePublicActors(createAdminSupabaseClient(), null, null);
+    const result = await publicDirectory(null, null);
     if (!result) throw new Error("Independent counts unavailable");
     const actors = result.actors.filter(a => a.count >= COURT_ACTOR_PUBLIC_THRESHOLD).map(a => ({
       role: a.role,

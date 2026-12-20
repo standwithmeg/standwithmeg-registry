@@ -405,6 +405,13 @@ function buildGlobalCountriesFromRows(
 
 export async function GET() {
   try {
+    if (!process.env.SUPABASE_SERVICE_ROLE_KEY || !process.env.NEXT_PUBLIC_SUPABASE_URL) {
+      const live = await fetch("https://my.standwithmeg.com/api/public/marketing-stats", {
+        redirect: "error", next: { revalidate: 60 },
+      });
+      if (live.ok) return Response.json(await live.json());
+      throw new Error("Public totals unavailable");
+    }
     const supabase = createAdminSupabaseClient();
 
     const [records, stateReports] = await withSupabaseReadTimeout(
