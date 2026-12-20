@@ -1,3 +1,4 @@
+import { groupReporters, loadReporterIndex } from "./reporter-identity";
 import { createClient } from "@supabase/supabase-js";
 import {
   COURT_ACTOR_PUBLIC_THRESHOLD,
@@ -208,7 +209,13 @@ export async function getPublicActorsWithReporters(): Promise<PublicActorBucket[
     from += pageSize;
   }
 
-  const rowReviewMap = await loadRowReviewMap(sb);
+  const [rowReviewMap, reporters, moderation] = await Promise.all([
+    loadRowReviewMap(sb), loadReporterIndex(sb),
+    sb.from("admin_review_decisions").select("source_id").eq("source_table", "survey_submissions")
+      .in("decision", ["superseded", "delete"]),
+  ]);
+  if (moderation.error) throw new Error("Submission moderation check unavailable");
+  const hidden = new Set(moderation.data.map(r => String(r.source_id)));
 
   // Apply Meg's reviewed same_actor merges, exactly like the public site.
   // Without this, an actor whose 3+ families typed different spellings never
@@ -249,9 +256,11 @@ export async function getPublicActorsWithReporters(): Promise<PublicActorBucket[
   };
 
   const buckets = new Map<string, Bucket>();
+  type Arrival = { id: string; created_at: string };
+  const arrivalsByBucket = new Map<string, Arrival[]>();
 
   for (const a of all) {
-    if (!a.role || !a.name) continue;
+    if (!a.role || !a.name || hidden.has(a.submission_id)) continue;
     // Role-only or placeholder "names" ("Guardian ad Litem", "Unknown", "DCF")
     // are testimony, not people. They must never pool unrelated families into
     // one threshold-crossing bucket, become an actor_publications row, or
@@ -305,6 +314,9 @@ export async function getPublicActorsWithReporters(): Promise<PublicActorBucket[
     // photo request. submission-only / synthetic family keys are still
     // counted toward the public threshold (they always were), but we
     // can't email anyone without an address on file.
+    const arrivals = arrivalsByBucket.get(bucketKey) ?? [];
+    arrivals.push({ id: a.submission_id, created_at: a.created_at });
+    arrivalsByBucket.set(bucketKey, arrivals);
     if (!reporterEmail) continue;
 
     const existing = bucket.families.get(fk);
@@ -320,49 +332,11 @@ export async function getPublicActorsWithReporters(): Promise<PublicActorBucket[
     }
   }
 
-  // Per-bucket thresholding uses ALL family keys (with or without email).
-  // We have to recount that here, because we only kept emailable rows above.
-  // While we're at it, capture each bucket's distinct family arrival
-  // timeline so we can compute when the 3rd family pushed it public.
-  const allFamilyCounts = new Map<string, Set<string>>();
-  type FamilyArrival = { family_key: string; created_at: string };
-  const arrivalsByBucket = new Map<string, FamilyArrival[]>();
-  for (const a of all) {
-    if (!a.role || !a.name) continue;
-    // Keep the recount consistent with the bucketing loop above.
-    if (isRoleOnlyActorName(a.name)) continue;
-    const location = rowLocation(a);
-    if (!location) continue;
-    const submission = joinedSubmission(a);
-    if (!isCountableSubmission(submission)) continue;
-    const fk = resolveFamilyKey({
-      row_id: a.id,
-      reporter_email: submission?.email ?? null,
-      submission_id: a.submission_id,
-      location_key: location,
-      review_decision: rowReviewMap.get(a.id) ?? null,
-    });
-    if (fk === null) continue;
-    const effectiveName = aliasResolver?.resolve(a.name, location)?.canonical_name ?? a.name;
-    const bucketKey = actorBucketKeyWithLocation(effectiveName, a.role, location);
-    if (!bucketKey.split("|")[0]) continue;
-    let set = allFamilyCounts.get(bucketKey);
-    if (!set) {
-      set = new Set<string>();
-      allFamilyCounts.set(bucketKey, set);
-    }
-    set.add(fk);
-    let arrivals = arrivalsByBucket.get(bucketKey);
-    if (!arrivals) {
-      arrivals = [];
-      arrivalsByBucket.set(bucketKey, arrivals);
-    }
-    arrivals.push({ family_key: fk, created_at: a.created_at });
-  }
-
   const out: PublicActorBucket[] = [];
   for (const bucket of Array.from(buckets.values())) {
-    const totalFamilies = allFamilyCounts.get(bucket.actor_bucket_key)?.size ?? 0;
+    const contributions = arrivalsByBucket.get(bucket.actor_bucket_key) ?? [];
+    const groups = groupReporters(contributions.flatMap(({ id }) => reporters.get(id) ?? []));
+    const totalFamilies = new Set(groups.values()).size;
     if (totalFamilies < COURT_ACTOR_PUBLIC_THRESHOLD) continue;
 
     // Walk this bucket's contributions in chronological order. The row
@@ -374,14 +348,22 @@ export async function getPublicActorsWithReporters(): Promise<PublicActorBucket[
     const seenFamilies = new Set<string>();
     let crossedAt: string | null = null;
     for (const arrival of arrivals) {
-      if (seenFamilies.has(arrival.family_key)) continue;
-      seenFamilies.add(arrival.family_key);
+      const group = groups.get(arrival.id);
+      if (!group || seenFamilies.has(group)) continue;
+      seenFamilies.add(group);
       if (seenFamilies.size === COURT_ACTOR_PUBLIC_THRESHOLD) {
         crossedAt = arrival.created_at;
         break;
       }
     }
 
+    const contacts = new Map<string, FamilyEntry>();
+    for (const entry of bucket.families.values()) {
+      const group = groups.get(entry.submission_id);
+      if (!group) continue;
+      const prior = contacts.get(group);
+      if (!prior || entry.created_at < prior.created_at) contacts.set(group, entry);
+    }
     const canonical = pickMostFrequent(bucket.casingCounts) ?? bucket.canonical_name;
     out.push({
       actor_bucket_key: `${actorLooseNameKey(canonical)}|${bucket.location_key}`,
@@ -391,7 +373,7 @@ export async function getPublicActorsWithReporters(): Promise<PublicActorBucket[
       state_code: bucket.state_code,
       family_count: totalFamilies,
       crossed_threshold_at: crossedAt,
-      reporters: Array.from(bucket.families.values())
+      reporters: Array.from(contacts.values())
         .map(entry => ({
           reporter_email: entry.reporter_email,
           reporter_first_name: entry.reporter_first_name,

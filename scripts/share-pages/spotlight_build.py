@@ -285,19 +285,11 @@ def _is_near_duplicate_note(a: Any, b: Any) -> bool:
 
 
 def _merge_note_items_per_submission(items: list[dict]) -> list[str]:
-    """Every distinct consented actor note becomes its own slide quote."""
-    out: list[str] = []
-    seen: set[str] = set()
-    for item in items:
-        note = str(item.get("note") or "").strip()
-        if not note:
-            continue
-        key = _normalized_note_text(note)
-        if not key or key in seen:
-            continue
-        seen.add(key)
-        out.append(note)
-    return out
+    """Use the same single-family merge as the public PDF for this fallback."""
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "pdf"))
+    from lib_supabase_rows import _merge_family_comments
+    rows = [dict(item, family_key=item.get("submission_id")) for item in items]
+    return [entry["note"] for entry in _merge_family_comments(rows)]
 
 
 def _actor_name_key(name: Any) -> str:
@@ -1396,15 +1388,9 @@ def _pdf_public_actor(display_name: str, state_abbr: str) -> tuple[dict | None, 
         for actor in actors:
             if _actor_loose_name_key(actor.get("name") or "") == target:
                 return actor, None
-        target_tokens = set(target.split())
-        if target_tokens:
-            surname = max(target_tokens, key=len)
-            candidates = [
-                actor for actor in actors
-                if surname in set(_actor_loose_name_key(actor.get("name") or "").split())
-            ]
-            if len(candidates) == 1:
-                return candidates[0], None
+        for actor in actors:
+            if any(_actor_loose_name_key(alias) == target for alias in actor.get("name_aliases") or []):
+                return actor, None
         return None, f"pdf_public_actor: no {display_name!r} in cache for {state_abbr}"
 
     if not PDF_PUBLIC_ACTOR_HELPER.exists():
@@ -1636,13 +1622,15 @@ def parse_readme_state(state: str) -> dict:
 
 
 def resolve_movement_total(config: dict) -> tuple[int | None, str | None]:
-    """Count canonical records after existing public-use exclusions."""
-    rows = select_all("movement_deduped_submissions", ["source_table", "source_id"],
-                      order="source_table.asc,source_id.asc")
-    decisions = select_all("admin_review_decisions", ["source_table", "source_id"],
-                           filters=["decision=in.(delete,superseded)"], order="id.asc")
-    excluded = {(r["source_table"], str(r["source_id"])) for r in decisions}
-    return sum((r["source_table"], str(r["source_id"])) not in excluded for r in rows), None
+    """Read the total computed by the same moderated, grouped PDF loader."""
+    if PDF_STATS_CACHE_FILE is not None and PDF_STATS_CACHE_FILE.exists():
+        stats = json.loads(PDF_STATS_CACHE_FILE.read_text())
+        total = next((v.get("movement_total") for v in stats.values() if v.get("movement_total")), None)
+        if total:
+            return int(total), None
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "pdf"))
+    from lib_supabase_rows import load_rows_from_supabase
+    return len(load_rows_from_supabase()), None
 
 
 # ---------------------------------------------------------------------------
@@ -2067,42 +2055,16 @@ def main(argv: list[str]) -> int:
                     "source": "scripts/pdf/lib_supabase_rows.py",
                     "court_or_county": item.get("court_or_county"),
                 })
-            if pdf_comments:
-                resolved.public_comments = pdf_comments
-
-        # Sanity gate (hardened): never write 0 over a positive previous
-        # spec value OR a positive report_count. Precedence when the live
-        # lookup returns falsy:
-        #   1. previous spec.family_count (most authoritative — survived
-        #      at least one rebuild that produced consistent data)
-        #   2. resolve_family_reports report_count (impact_quote submissions
-        #      that named this actor — close proxy for distinct families)
-        #   3. 0 (only if every signal also says 0)
-        # We also refuse to drop a positive count by more than 50% in one
-        # rebuild, since that is almost always an alias-resolution glitch
-        # rather than real families being removed.
-        if not family_count:
-            existing = _previous_family_count(args.actor)
-            if existing and existing > 0:
-                resolved.unresolved.append(
-                    f"family_count: lookup returned 0 — kept previous spec value {existing}"
-                )
-                family_count = existing
-            elif resolved.report_count and resolved.report_count > 0:
-                resolved.unresolved.append(
-                    f"family_count: lookup and previous spec returned 0 — "
-                    f"using report_count={resolved.report_count} as fallback"
-                )
-                family_count = resolved.report_count
-        else:
-            existing = _previous_family_count(args.actor)
-            if existing and existing > family_count * 2:
-                resolved.unresolved.append(
-                    f"family_count: lookup returned {family_count} but previous "
-                    f"spec was {existing} — kept previous to avoid alias-drift "
-                    f"regressions; verify manually"
-                )
-                family_count = existing
+            # An empty approved-comments list also supersedes the raw fallback.
+            resolved.public_comments = pdf_comments
+        if not pdf_actor or int(pdf_actor.get("count") or 0) < 3:
+            print("No verified public actor for this build", file=sys.stderr)
+            return 1
+        # An old slide, report volume or stale API must never override a recount.
+        family_count = int(pdf_actor["count"])
+        resolved.public_family_count = family_count
+        resolved.public_family_count_source = "independent_reporters"
+        resolved.report_count = family_count
         resolved.family_count = family_count
 
         stats, err = resolve_state_stats(args.state or "", args.state_abbr or "", config)

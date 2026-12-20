@@ -221,7 +221,7 @@ def _attach_slide(actor: dict, state: str, entries: list[dict], *, state_total: 
     except HTTPError as error:
         # Missing or retired decks still receive a complete current cover.
         # Other network failures must fail visibly instead of using stale media.
-        if error.code not in (404, 410):
+        if error.code not in (404, 409, 410):
             raise
         return rebuild()
     result.update({

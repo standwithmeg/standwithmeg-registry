@@ -1,3 +1,4 @@
+import { groupReporters, loadReporterIndex } from "../../../../lib/reporter-identity";
 import { createAdminSupabaseClient } from "../../../../lib/supabase-admin";
 import { readCourtActorManifestText } from "../../../../lib/court-actor-manifest-disk";
 import { COURT_ACTOR_PUBLIC_THRESHOLD, actorLooseNameKey } from "../../../../lib/court-actors";
@@ -13,7 +14,7 @@ import {
 import { formatCourtActorLocationLabel } from "../../../../lib/court-actor-display";
 
 import { withSupabaseReadTimeout } from "../../../../lib/supabase-timeout";
-import { PUBLIC_REPORT_CACHE_HEADERS, PUBLIC_REPORT_FALLBACK_CACHE_HEADERS } from "../../../../lib/public-cache";
+import { PUBLIC_REPORT_CACHE_HEADERS } from "../../../../lib/public-cache";
 import { expirePublicActorCacheRows } from "../../../../lib/public-actor-cache";
 
 const COURT_ACTORS_API_TIMEOUT_MS = 15_000;
@@ -218,8 +219,7 @@ type AdminClient = ReturnType<typeof createAdminSupabaseClient>;
 export const maxDuration = 60;
 
 const PUBLIC_ACTORS_CACHE_HEADERS = PUBLIC_REPORT_CACHE_HEADERS;
-const STATIC_ACTORS_WARNING =
-  "Live court actor data is temporarily unavailable; showing the latest generated public snapshot.";
+
 
 /**
  * Returns court actors named by enough different families to cross the
@@ -258,7 +258,7 @@ type PublicActorsCacheEntry = {
 };
 const publicActorsCache = new Map<string, PublicActorsCacheEntry>();
 const PUBLIC_ACTORS_CACHE_TTL_MS = 10 * 60 * 1000;
-const PUBLIC_ACTORS_CACHE_VERSION = "v3";
+const PUBLIC_ACTORS_CACHE_VERSION = "v4-independent";
 const PUBLIC_ACTORS_MANIFEST_CACHE_KEY = "__manifest__";
 
 type PublicActor = {
@@ -440,11 +440,12 @@ export async function computePublicActorsDirect(
 ): Promise<PublicActor[]> {
   const readTimeoutMs = opts?.readTimeoutMs ?? 10_000;
   const actorRowsPromise = opts?.bypassRowCache ? loadFormDirectActorRows(sb) : loadCachedFormDirectActorRows(sb);
-  const [all, rowReviewMap, hiddenSubmissionIds, aliasResolver] = await Promise.all([
+  const [all, rowReviewMap, hiddenSubmissionIds, aliasResolver, reporters] = await Promise.all([
     withSupabaseReadTimeout(actorRowsPromise, "public court actor rows", readTimeoutMs),
     withSupabaseReadTimeout(loadRowReviewMap(sb), "court actor row review map", 5000),
     withSupabaseReadTimeout(loadHiddenSubmissionIds(sb), "hidden submission ids", 5000),
     withSupabaseReadTimeout(loadAliasResolver(sb), "court actor alias decisions", 5000),
+    withSupabaseReadTimeout(loadReporterIndex(sb), "independent reporter count", readTimeoutMs),
   ]);
 
   const filteredRows = (stateFilter || locationFilter)
@@ -467,8 +468,12 @@ export async function computePublicActorsDirect(
   const manifest = await loadSpotlightManifest();
 
   return Array.from(buckets.values())
-    .filter(b => b.families.size >= COURT_ACTOR_PUBLIC_THRESHOLD)
     .map(b => {
+      const ids = [...b.submissionIds].flatMap(id => reporters.get(id) ?? []);
+      return { b, count: new Set(groupReporters(ids).values()).size };
+    })
+    .filter(({ count }) => count >= COURT_ACTOR_PUBLIC_THRESHOLD)
+    .map(({ b, count }) => {
       const displayName = b.displayName;
       const locationKey = b.location_key || b.state_code || "";
       const manifestEntry = findManifestEntry(manifest, locationKey, displayName, aliasResolver);
@@ -478,8 +483,8 @@ export async function computePublicActorsDirect(
         court_or_county: formatCourtActorLocationLabel(b.court_or_county),
         state_code: b.state_code,
         location_key: b.location_key,
-        count: b.families.size,
-        submission_count: b.submissionIds.size,
+        count,
+        submission_count: count,
         latest_reported_at: b.latest_reported_at,
         photo_url: manifestEntry?.photo_url ?? null,
         share_url: manifestEntry?.share_url ?? null,
@@ -611,85 +616,32 @@ async function computePublicActors(
     return { actors, stale: true };
   }
 
-  // No cache available. The caller should fall back to the manifest snapshot
-  // and let the cron (or a manual refresh) populate the cache.
+  // A directory of generated files cannot establish an independent count.
   return null;
 }
 
-async function staticPublicActorsResponse(
-  locationFilter: string | null,
-  limit: number,
-  offset: number,
-  countsOnly: boolean,
-  warning = STATIC_ACTORS_WARNING,
-) {
-  const actors = await loadManifestPublicActorsSnapshot(locationFilter);
-  const total = actors.length;
-
-  if (countsOnly) {
-    const counts: Record<string, number> = {};
-    for (const actor of actors) {
-      const location = actor.location_key || actor.state_code;
-      if (!location) continue;
-      counts[location] = (counts[location] ?? 0) + 1;
-    }
-    return Response.json(
-      { counts, total, threshold: COURT_ACTOR_PUBLIC_THRESHOLD, warning, data_mode: "snapshot" },
-      { headers: PUBLIC_REPORT_FALLBACK_CACHE_HEADERS },
-    );
-  }
-
-  const page = actors.slice(offset, offset + limit);
+function unverifiedResponse() {
   return Response.json(
-    {
-      actors: page,
-      total,
-      threshold: COURT_ACTOR_PUBLIC_THRESHOLD,
-      pagination: { limit, offset, has_more: offset + page.length < total },
-      warning,
-      data_mode: "snapshot",
-    },
-    { headers: PUBLIC_REPORT_FALLBACK_CACHE_HEADERS },
+    { actors: [], counts: {}, total: 0, warning: "Family counts temporarily unavailable." },
+    { status: 503, headers: { "Cache-Control": "no-store" } },
   );
 }
 
-function safeManifestAssetUrl(assetUrl: string | null | undefined): string | null {
-  const url = assetUrl?.trim();
-  if (!url || !url.startsWith("/") || url.startsWith("//")) return null;
-  const pathname = url.split(/[?#]/, 1)[0];
-  if (!pathname.startsWith("/court-actors/")) return null;
-  if (pathname.includes("/../") || pathname.endsWith("/..")) return null;
-  return pathname;
-}
-
-async function loadManifestPublicActorsSnapshot(locationFilter: string | null) {
-  const normalizedLocation = locationFilter?.trim().toUpperCase() || null;
+async function verifiedManifest(actors: PublicActor[]) {
+  const folders = new Set<string>();
+  for (const actor of actors) {
+    if (actor.count < COURT_ACTOR_PUBLIC_THRESHOLD) continue;
+    for (const link of [actor.photo_url, actor.share_url]) {
+      const folder = link?.match(/^\/court-actors\/([a-z]{2}\/[^/]+)\//i)?.[1];
+      if (folder) folders.add(folder.toLowerCase());
+    }
+  }
   const manifest = await loadSpotlightManifest();
-  const actors = Array.from(manifest.byStateSlug.values())
-    .filter(entry => {
-      const state = entry.state_abbr?.trim().toUpperCase() || null;
-      return Boolean(state && (!normalizedLocation || state === normalizedLocation));
-    })
-    .map(entry => {
-      const state = entry.state_abbr?.trim().toUpperCase() || null;
-      return {
-        role: "Court Actor",
-        name: entry.display_name || entry.canonical_name || entry.slug.replace(/_/g, " "),
-        court_or_county: null,
-        state_code: state,
-        location_key: state,
-        count: COURT_ACTOR_PUBLIC_THRESHOLD,
-        submission_count: COURT_ACTOR_PUBLIC_THRESHOLD,
-        latest_reported_at: null,
-        photo_url: safeManifestAssetUrl(entry.photo_url),
-        share_url: safeManifestAssetUrl(entry.share_url),
-      };
-    });
-  return actors.sort((a, b) => (a.state_code ?? "").localeCompare(b.state_code ?? "") || a.name.localeCompare(b.name));
+  const entries = [...manifest.byStateSlug].filter(([folder]) => folders.has(folder.toLowerCase()));
+  return Response.json({ actors: entries.map(([, actor]) => actor) }, { headers: PUBLIC_ACTORS_CACHE_HEADERS });
 }
 
 export async function GET(request: Request) {
-  let fallbackLocationFilter: string | null = null;
   let limit = 1000;
   let offset = 0;
   let countsOnly = false;
@@ -697,7 +649,6 @@ export async function GET(request: Request) {
     const { searchParams } = new URL(request.url);
     const stateFilter = searchParams.get("state")?.trim().toUpperCase() || null;
     const locationFilter = searchParams.get("location")?.trim() || null;
-    fallbackLocationFilter = locationFilter || stateFilter;
     limit = Math.min(parseInt(searchParams.get("limit") ?? "", 10) || 1000, 1000);
     offset = Math.max(parseInt(searchParams.get("offset") ?? "", 10) || 0, 0);
     countsOnly = searchParams.get("counts_only") === "1";
@@ -713,17 +664,8 @@ export async function GET(request: Request) {
       COURT_ACTORS_API_TIMEOUT_MS,
     );
 
-    if (!cached) {
-      // Cache is empty (e.g. right after a deploy before the cron has warmed it).
-      // Serve the generated manifest snapshot so the page is never blank.
-      return staticPublicActorsResponse(
-        fallbackLocationFilter,
-        limit,
-        offset,
-        countsOnly,
-        "Court actor cache is still warming; showing the latest generated snapshot.",
-      );
-    }
+    if (!cached) return unverifiedResponse();
+    if (searchParams.get("verified_manifest") === "1") return await verifiedManifest(cached.actors);
 
     const publicActors = cached.actors;
     const stale = cached.stale;
@@ -761,6 +703,6 @@ export async function GET(request: Request) {
     );
   } catch (err) {
     console.error("GET /api/survey/court-actors error:", err);
-    return staticPublicActorsResponse(fallbackLocationFilter, limit, offset, countsOnly);
+    return unverifiedResponse();
   }
 }

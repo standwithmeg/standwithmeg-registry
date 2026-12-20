@@ -17,6 +17,11 @@ from pathlib import Path
 from typing import Any
 from supabase import create_client, Client
 
+if __package__:
+    from .reporter_identity import reporter_groups, unique_reporting_rows
+else:
+    from reporter_identity import reporter_groups, unique_reporting_rows
+
 
 BASE_DIR = Path(__file__).resolve().parent
 WEBSITE_ROOT = BASE_DIR.parent.parent
@@ -492,7 +497,7 @@ def load_public_court_actors_from_supabase(state_filter: str | None = None) -> d
     while True:
         q = (
             sb.table("court_actors")
-            .select("id,role,name,court_or_county,state_code,location_key,notes,submission_id,created_at,survey_submissions(email,state_of_occurrence,outside_us_country,permission_to_share,approved,created_at)")
+            .select("id,role,name,court_or_county,state_code,location_key,notes,submission_id,created_at,survey_submissions(email,first_name,last_name,user_id,state_of_occurrence,outside_us_country,permission_to_share,approved,created_at)")
             .eq("source", "form_direct")
             # A stable unique order keeps offset pages from losing families.
             .order("id")
@@ -562,8 +567,7 @@ def load_public_court_actors_from_supabase(state_filter: str | None = None) -> d
                 "name_counts": Counter(),
                 "name_aliases": set(),
                 "court_counts": Counter(),
-                "families": set(),
-                "submission_ids": set(),
+                "reporters": {},
                 "comments": [],
                 "family_latest": {},
                 "reviewed_identity": reviewed_identity,
@@ -575,9 +579,10 @@ def load_public_court_actors_from_supabase(state_filter: str | None = None) -> d
         court = str(row.get("court_or_county") or "").strip()
         if court:
             bucket["court_counts"][court] += 1
-        if row.get("submission_id"):
-            bucket["families"].add(family_key)
-            bucket["submission_ids"].add(str(row["submission_id"]))
+        if not row.get("submission_id"):
+            continue
+        family_key = str(row["submission_id"])
+        bucket["reporters"][family_key] = _joined_submission(row)
 
         # Track the family's LATEST submission and whether that submission is
         # publicly shareable. A family's most recent consent governs whether
@@ -618,18 +623,25 @@ def load_public_court_actors_from_supabase(state_filter: str | None = None) -> d
 
     by_state: dict[str, list[dict]] = defaultdict(list)
     for bucket in buckets.values():
-        count = len(bucket["families"])
+        groups = reporter_groups(bucket["reporters"])
+        count = len(set(groups.values()))
         if count < PUBLIC_ACTOR_THRESHOLD:
             continue
         location = bucket["location_key"]
         # ONE public comment per family: merge each family's distinct notes
         # (latest first), drop near-duplicate retellings, and honor the
         # family's latest sharing preference. Counts stay family-deduped above.
-        family_latest_shareable = {
-            fk: shareable for fk, (_, shareable) in bucket["family_latest"].items()
-        }
+        latest = {}
+        for sid, group in groups.items():
+            stamp, allowed = bucket["family_latest"][sid]
+            prior = latest.get(group)
+            if prior is None or stamp > prior[0] or (stamp == prior[0] and not allowed):
+                latest[group] = (stamp, allowed)
+        family_latest_shareable = {key: allowed for key, (_, allowed) in latest.items()}
+        notes = [dict(item, family_key=groups[item["family_key"]])
+                 for item in bucket["comments"] if item["family_key"] in groups]
         comments = sorted(
-            _merge_family_comments(bucket["comments"], family_latest_shareable),
+            _merge_family_comments(notes, family_latest_shareable),
             key=lambda c: -len(c["note"]),
         )
         actor_name = _most_common(bucket["name_counts"]) or "Named actor"
@@ -646,7 +658,7 @@ def load_public_court_actors_from_supabase(state_filter: str | None = None) -> d
             or _most_common(bucket["court_counts"])
             or ""
         ).strip() or None
-        submission_count = len(bucket["families"])
+        submission_count = count
         by_state[location].append({
             "role": display_role,
             "name": display_name,
@@ -968,8 +980,20 @@ def _dedup(survey: list[dict], legacy: list[dict], count_separately_keys: set[st
     return out
 
 
+def independent_reporting_rows(sb, records):
+    identities = {}
+    for table in ("survey_submissions", "legacy_submissions"):
+        fields = "id,email,first_name,last_name,case_county"
+        if table == "survey_submissions":
+            fields += ",user_id"
+        for row in _paginated_select(sb, table, fields, order_by="id"):
+            if row.get("id") is not None:
+                identities[(table, str(row["id"]))] = row
+    return unique_reporting_rows(records, identities)
+
+
 def load_rows_from_supabase() -> list[list]:
-    """Fetch every row from both tables, dedup (email,state), return xlsx-style tuples."""
+    """Apply moderation and independent-reporter grouping before building report rows."""
     url = os.environ.get("NEXT_PUBLIC_SUPABASE_URL") or os.environ.get("SUPABASE_URL")
     key = os.environ.get("SUPABASE_SERVICE_ROLE_KEY")
     if not url or not key:
@@ -992,7 +1016,7 @@ def load_rows_from_supabase() -> list[list]:
     )
     deduped = [dict(r, _src=r.get("source_priority", 1)) for r in records
                if (r["source_table"], str(r["source_id"])) not in excluded]
-    rows = [_row_tuple(r) for r in deduped]
+    rows = [_row_tuple(r) for r in independent_reporting_rows(sb, deduped)]
     print(f"  Loaded {len(rows)} deduplicated, moderation-filtered survey records")
     return rows
 

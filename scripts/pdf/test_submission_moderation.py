@@ -35,6 +35,33 @@ class SubmissionModerationTests(unittest.TestCase):
              patch.object(rows, "_load_court_actor_comment_merge_map", return_value=({}, {})):
             return rows.load_public_court_actors_from_supabase(state)
 
+    def test_different_addresses_same_reporter_cannot_open_a_public_card(self):
+        source = self.actors()[:3]
+        for i, row in enumerate(source):
+            row["survey_submissions"].update(first_name="Sam", last_name=["Leé", "LEE", "L-ee"][i])
+        self.assertFalse(self.load_actors(source).get("KS"))
+        source.append(self.actors()[3])
+        self.assertFalse(self.load_actors(source).get("KS"))
+
+    def test_repeated_name_across_addresses_obeys_latest_quote_consent(self):
+        source = self.actors()
+        for row in source[:2]:
+            row["survey_submissions"].update(first_name="Sam", last_name="Example")
+        source[1]["survey_submissions"].update(permission_to_share="data_only", created_at="2026-12-01")
+        actor = self.load_actors(source)["KS"][0]
+        self.assertEqual(actor["count"], 3)
+        self.assertNotIn("Family statement 0", str(actor))
+        self.assertNotIn("Family statement 1", str(actor))
+        self.assertNotIn("Sam", str(actor))
+
+    def test_state_reports_join_legacy_and_current_only_with_county_and_keep_latest(self):
+        source = [{"source_table": table, "source_id": str(i), "state": "KS",
+                   "created_at": str(i)} for i, table in enumerate(
+                       ["legacy_submissions", "survey_submissions", "survey_submissions"])]
+        people = {(r["source_table"], r["source_id"]): dict(first_name="Sam", last_name="Example",
+                  case_county=["West County", "West", "East"][i]) for i, r in enumerate(source)}
+        self.assertEqual(rows.unique_reporting_rows(source, people), source[1:])
+
     def test_quote_approval_does_not_remove_a_valid_submission_from_counts(self):
         source = self.actors()
         source[2]["survey_submissions"]["approved"] = False

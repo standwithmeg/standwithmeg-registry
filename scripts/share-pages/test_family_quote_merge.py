@@ -27,6 +27,7 @@ def _load(name: str, path: Path):
 
 
 HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE.parent / "pdf"))
 lib_rows = _load("lib_supabase_rows", HERE.parent / "pdf" / "lib_supabase_rows.py")
 spotlight_build = _load("spotlight_build", HERE / "spotlight_build.py")
 render_spotlight = _load("render_spotlight", HERE / "render_spotlight.py")
