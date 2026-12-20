@@ -573,7 +573,7 @@ function filterActorsByLocation(
   });
 }
 
-export async function computePublicActors(
+async function computePublicActors(
   sb: AdminClient,
   stateFilter: string | null,
   locationFilter: string | null,
@@ -620,6 +620,38 @@ export async function computePublicActors(
   return null;
 }
 
+// The media archive intentionally has no survey credentials. The main
+// registry projects only verified names, jurisdictions, roles and counts,
+// without reading this archive or returning any reporter fields.
+export async function publicDirectory(state: string | null, location: string | null) {
+  if (process.env.NEXT_PUBLIC_SUPABASE_URL && process.env.SUPABASE_SERVICE_ROLE_KEY) {
+    const sb = createAdminSupabaseClient();
+    maybeRefreshMaterializedView(sb);
+    return computePublicActors(sb, state, location);
+  }
+  const response = await fetch("https://my.standwithmeg.com/api/public/actor-counts", {
+    redirect: "error", next: { revalidate: 60 },
+  });
+  if (!response.ok) return null;
+  const payload = await response.json();
+  if (payload.threshold !== COURT_ACTOR_PUBLIC_THRESHOLD || !Array.isArray(payload.actors)) return null;
+  const manifest = await loadSpotlightManifest();
+  const actors: PublicActor[] = [];
+  for (const item of payload.actors) {
+    if (!Number.isSafeInteger(item.count) || item.count < COURT_ACTOR_PUBLIC_THRESHOLD) continue;
+    const key = item.location_key || item.state_code;
+    if (!key || !item.name) continue;
+    const entry = findManifestEntry(manifest, key, item.name, null);
+    actors.push({
+      name: item.name, role: item.role, court_or_county: null,
+      location_key: key, state_code: item.state_code,
+      count: item.count, submission_count: item.count, latest_reported_at: null,
+      photo_url: entry?.photo_url ?? null, share_url: entry?.share_url ?? null,
+    });
+  }
+  return { actors: filterActorsByLocation(actors, state, location), stale: false };
+}
+
 function unverifiedResponse() {
   return Response.json(
     { actors: [], counts: {}, total: 0, warning: "Family counts temporarily unavailable." },
@@ -653,13 +685,8 @@ export async function GET(request: Request) {
     offset = Math.max(parseInt(searchParams.get("offset") ?? "", 10) || 0, 0);
     countsOnly = searchParams.get("counts_only") === "1";
 
-    const sb = createAdminSupabaseClient();
-
-    // Keep the materialized view reasonably fresh without blocking the request.
-    maybeRefreshMaterializedView(sb);
-
     const cached = await withSupabaseReadTimeout(
-      computePublicActors(sb, stateFilter, locationFilter),
+      publicDirectory(stateFilter, locationFilter),
       "public court actor cache read",
       COURT_ACTORS_API_TIMEOUT_MS,
     );

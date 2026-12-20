@@ -686,6 +686,13 @@ async function computeReportStats(): Promise<{ total: number; by_state: unknown[
 
 export async function GET() {
   try {
+    if (!process.env.SUPABASE_SERVICE_ROLE_KEY || !process.env.NEXT_PUBLIC_SUPABASE_URL) {
+      const live = await fetch("https://my.standwithmeg.com/api/survey", {
+        redirect: "error", next: { revalidate: 60 },
+      });
+      if (live.ok) return Response.json(await live.json());
+      throw new Error("Public totals unavailable");
+    }
     const now = Date.now();
     if (!reportStatsCache || reportStatsCache.expiresAt <= now) {
       const promise = computeReportStats();

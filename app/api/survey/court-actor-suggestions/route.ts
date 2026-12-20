@@ -1,6 +1,5 @@
-import { createAdminSupabaseClient } from "../../../../lib/supabase-admin";
 import { COURT_ACTOR_PUBLIC_THRESHOLD, actorLooseNameKey } from "../../../../lib/court-actors";
-import { computePublicActors } from "../court-actors/route";
+import { publicDirectory } from "../court-actors/route";
 
 export async function GET(request: Request) {
   try {
@@ -18,8 +17,7 @@ export async function GET(request: Request) {
       return Response.json({ suggestions: [] });
     }
 
-    const sb = createAdminSupabaseClient();
-    const result = await computePublicActors(sb, null, state);
+    const result = await publicDirectory(null, state);
     const suggestions = (result?.actors ?? [])
       .filter(actor => actor.count >= COURT_ACTOR_PUBLIC_THRESHOLD)
       .filter(actor => {
