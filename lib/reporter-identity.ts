@@ -64,14 +64,53 @@ export function groupReporters(records: Reporter[], scope: "actor" | "state" = "
 }
 
 /** Server-side projection only. Never put identity fields in public rows or caches. */
-export async function loadReporterIndex(sb: SupabaseClient) {
+export async function loadReporterIndex(
+  sb: SupabaseClient,
+  table: "survey_submissions" | "legacy_submissions" = "survey_submissions",
+  submissionIds?: Set<string>,
+) {
   const index = new Map<string, Reporter>();
+  const columns = "id,email,first_name,last_name,case_county" + (table === "survey_submissions" ? ",user_id" : "");
+  // Single-actor checks should not fetch thousands of unrelated identities.
+  if (submissionIds && submissionIds.size <= 600) {
+    const ids = [...submissionIds];
+    for (let from = 0; from < ids.length; from += 100) {
+      const { data, error } = await sb.from(table).select(columns).in("id", ids.slice(from, from + 100));
+      if (error) throw new Error("Reporter identity check unavailable: " + error.message);
+      for (const r of (data ?? []) as unknown as Reporter[]) index.set(String(r.id), r);
+    }
+    return index;
+  }
   for (let from = 0; ; from += 1000) {
-    const { data, error } = await sb.from("survey_submissions")
-      .select("id,email,first_name,last_name,user_id")
-      .order("id", { ascending: true }).range(from, from + 999);
+    const { data, error } = await sb.from(table).select(columns).order("id", { ascending: true }).range(from, from + 999);
     if (error) throw new Error("Reporter identity check unavailable: " + error.message);
-    for (const r of data ?? []) index.set(String(r.id), r);
+    for (const r of (data ?? []) as unknown as Reporter[]) index.set(String(r.id), r);
     if ((data ?? []).length < 1000) return index;
   }
+}
+
+type Report = { source_table: string; source_id: string; state: string; created_at: string | null };
+export function uniqueReportingRows<T extends Report>(rows: T[], identities: Map<string, Reporter>): T[] {
+  const byState = new Map<string, Reporter[]>();
+  const key = (r: T) => r.source_table + ":" + r.source_id;
+  for (const r of rows) {
+    const id = key(r);
+    const identity = identities.get(id);
+    if (!identity) continue;
+    const state = r.state.trim().toUpperCase();
+    const group = byState.get(state) ?? [];
+    group.push({ ...identity, id });
+    byState.set(state, group);
+  }
+  const representatives = new Map<string, string>();
+  for (const group of byState.values()) {
+    for (const [id, representative] of groupReporters(group, "state")) representatives.set(id, representative);
+  }
+  const latest = new Map<string, T>();
+  for (const r of rows) {
+    const group = representatives.get(key(r)) ?? key(r);
+    const old = latest.get(group);
+    if (!old || (r.created_at ?? "") > (old.created_at ?? "")) latest.set(group, r);
+  }
+  return rows.filter(r => latest.get(representatives.get(key(r)) ?? key(r)) === r);
 }

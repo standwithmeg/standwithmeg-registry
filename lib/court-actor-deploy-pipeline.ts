@@ -1,3 +1,5 @@
+import { groupReporters, loadReporterIndex } from "./reporter-identity";
+import { loadHiddenSubmissionIds } from "./court-actor-buckets";
 import { createAdminSupabaseClient } from "./supabase-admin";
 import { COURT_ACTOR_PUBLIC_THRESHOLD, actorBucketKeyWithLocation, courtActorLocationKey, isRoleOnlyActorName, publicActorRoleEntries, resolveFamilyKey, type CourtActorRowReviewDecision } from "./court-actors";
 import { AliasResolver, type AliasDecisionRow } from "./court-actor-similarity";
@@ -198,10 +200,10 @@ async function loadActorRows(sb: AdminClient): Promise<ActorRow[]> {
 
 export async function findDeployBucket(stateAbbr: string, slug: string): Promise<DeployBucket | null> {
   const sb = createAdminSupabaseClient();
-  const [rows, rowReviewMap, aliasResolver] = await Promise.all([
+  const [rows, rowReviewMap, aliasResolver, index, hidden] = await Promise.all([
     loadActorRows(sb),
     loadRowReviewMap(sb),
-    loadAliasResolver(sb),
+    loadAliasResolver(sb), loadReporterIndex(sb), loadHiddenSubmissionIds(sb),
   ]);
 
   type Bucket = {
@@ -226,13 +228,13 @@ export async function findDeployBucket(stateAbbr: string, slug: string): Promise
       location_key: location,
       review_decision: rowReviewMap.get(row.id) ?? null,
     });
-    if (familyKey === null) continue;
+    if (familyKey === null || hidden.has(row.submission_id)) continue;
     const aliasHit = aliasResolver?.resolve(row.name, location) ?? null;
     const effectiveName = aliasHit?.canonical_name ?? row.name;
     const key = actorBucketKeyWithLocation(effectiveName, row.role, location);
     if (!key.split("|")[0]) continue;
     const bucket = buckets.get(key) ?? { families: new Set<string>(), roles: new Map<string, number>(), names: new Map<string, number>(), courts: new Map<string, number>() };
-    bucket.families.add(familyKey);
+    bucket.families.add(row.submission_id);
     bucket.roles.set(row.role, (bucket.roles.get(row.role) ?? 0) + 1);
     bucket.names.set(effectiveName, (bucket.names.get(effectiveName) ?? 0) + 1);
     if (row.court_or_county) bucket.courts.set(row.court_or_county, (bucket.courts.get(row.court_or_county) ?? 0) + 1);
@@ -250,7 +252,7 @@ export async function findDeployBucket(stateAbbr: string, slug: string): Promise
       court_or_county: mostFrequent(bucket.courts),
       state_abbr: stateAbbr,
       slug,
-      family_count: bucket.families.size,
+      family_count: new Set(groupReporters([...bucket.families].flatMap(id => index.get(id) ?? [])).values()).size,
     };
   }
   return null;

@@ -1,3 +1,5 @@
+import { loadHiddenSubmissionIds } from "../../../../../lib/court-actor-buckets";
+import { groupReporters, loadReporterIndex } from "../../../../../lib/reporter-identity";
 import { createAdminSupabaseClient } from "../../../../../lib/supabase-admin";
 import { COURT_ACTOR_PUBLIC_THRESHOLD, actorBucketKey, resolveFamilyKey, type CourtActorRowReviewDecision } from "../../../../../lib/court-actors";
 import { AliasResolver, type AliasDecisionRow } from "../../../../../lib/court-actor-similarity";
@@ -197,7 +199,7 @@ export async function GET(request: Request) {
     // (e.g. Catherine Conklin rolling up Cathrin/Cathrine) actually returns
     // its rows here. Without this, the gate below sees zero matching families
     // for alias-merged actors and silently returns an empty notes list.
-    const rowReviewMap = await loadRowReviewMap(sb);
+    const [rowReviewMap, hidden] = await Promise.all([loadRowReviewMap(sb), loadHiddenSubmissionIds(sb)]);
     const aliasResolver = await loadAliasResolver(sb);
 
     // Comment merges: when the same reporter submitted multiple rows about
@@ -215,15 +217,14 @@ export async function GET(request: Request) {
     const nonPublicRowIds = new Set<string>();
     for (const row of all) {
       const submission = joinedSubmission(row);
-      if (!isPublicShareableSubmission(submission)) {
+      if (hidden.has(row.submission_id) || !isPublicShareableSubmission(submission)) {
         nonPublicRowIds.add(row.id);
       }
     }
 
     const matchingRows: Row[] = [];
-    const families = new Set<string>();
     for (const row of all) {
-      if (!row.role || !row.name) continue;
+      if (hidden.has(row.submission_id) || !row.role || !row.name) continue;
       const submission = joinedSubmission(row);
       if (!isCountableSubmission(submission)) continue;
       const state = actorState(row);
@@ -235,9 +236,12 @@ export async function GET(request: Request) {
       const fk = familyKey(row, rowReviewMap);
       if (fk === null) continue;
       matchingRows.push(row);
-      families.add(fk);
     }
 
+    const ids = new Set(matchingRows.map(row => row.submission_id));
+    const reporters = await loadReporterIndex(sb, "survey_submissions", ids);
+    const groups = groupReporters([...reporters.values()]);
+    const families = new Set(groups.values());
     if (families.size < COURT_ACTOR_PUBLIC_THRESHOLD) {
       return Response.json({ notes: [], count: 0 });
     }
@@ -269,8 +273,8 @@ export async function GET(request: Request) {
       if (!sourceText) continue;
       const note = cleanPublicNote(sourceText);
       if (!note) continue;
-      const fk = familyKey(row, rowReviewMap);
-      if (fk === null) continue;
+      const fk = groups.get(row.submission_id);
+      if (!fk) continue;
       const month = isoMonth(row.created_at);
       const existing = notesByFamily.get(fk);
       const isMerged = Boolean(merged);

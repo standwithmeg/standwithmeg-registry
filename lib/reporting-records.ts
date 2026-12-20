@@ -1,4 +1,5 @@
 import "server-only";
+import { loadReporterIndex, uniqueReportingRows } from "./reporter-identity";
 import type { createAdminSupabaseClient } from "./supabase-admin";
 export interface ReportingRecord {
   source_table: string;
@@ -44,6 +45,10 @@ export async function loadReportingRecords(sb: ReturnType<typeof createAdminSupa
     }
     if ((data ?? []).length < PAGE_SIZE) break;
   }
-  return rows;
+  const [current, legacy] = await Promise.all([
+    loadReporterIndex(sb), loadReporterIndex(sb, "legacy_submissions"),
+  ]);
+  const identities = new Map([...current].map(([id, r]) => ["survey_submissions:" + id, r] as const));
+  for (const [id, r] of legacy) identities.set("legacy_submissions:" + id, r);
+  return uniqueReportingRows(rows, identities);
 }
-
