@@ -91,6 +91,7 @@ def pdf_template_version() -> str:
     files = [
         BASE_DIR / "generate_state_pdf.py",
         BASE_DIR / "lib_supabase_rows.py",
+        BASE_DIR / "reporter_identity.py",
         BASE_DIR / "actor_slides.py",
         BASE_DIR / "actor_cover_renderer.py",
         WEBSITE_ROOT / "scripts/share-pages/render_spotlight.py",

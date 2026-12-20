@@ -31,16 +31,15 @@ def _client() -> Client:
 
 
 def _load_rows(sb: Client) -> list[dict]:
-    from lib_supabase_rows import _paginated_select
+    from lib_supabase_rows import _paginated_select, independent_reporting_rows
     decisions = _paginated_select(sb, "admin_review_decisions", "source_table,source_id",
         in_filters={"decision": ["delete", "superseded"]}, order_by="id")
     excluded = {(r["source_table"], str(r["source_id"])) for r in decisions}
     records = _paginated_select(sb, "movement_deduped_submissions",
-        "source_table,source_id,state,total_financial_loss", order_by=["source_table", "source_id"])
+        "source_table,source_id,state,total_financial_loss,created_at", order_by=["source_table", "source_id"])
     totals = {}
-    for row in records:
-        if (row["source_table"], str(row["source_id"])) in excluded:
-            continue
+    eligible = [r for r in records if (r["source_table"], str(r["source_id"])) not in excluded]
+    for row in independent_reporting_rows(sb, eligible):
         loss = float(row.get("total_financial_loss") or 0)
         if 0 <= loss <= 5_000_000:
             totals[row["state"]] = totals.get(row["state"], 0) + loss

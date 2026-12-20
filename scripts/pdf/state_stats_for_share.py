@@ -107,7 +107,7 @@ def stats_for_state(state_abbr: str) -> dict:
 def stats_for_all_states() -> dict[str, dict]:
     rows = _load_rows_quietly()
     by_state = build_states(rows)
-    return {abbr: _to_headline(abbr, st_rows) for abbr, st_rows in by_state.items()}
+    return {abbr: dict(_to_headline(abbr, st_rows), movement_total=len(rows)) for abbr, st_rows in by_state.items()}
 
 
 def main(argv: list[str]) -> int:

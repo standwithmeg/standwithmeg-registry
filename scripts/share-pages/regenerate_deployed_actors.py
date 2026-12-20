@@ -55,6 +55,7 @@ TEMPLATE_INPUT_FILES = (
     "scripts/pdf/state_stats_for_share.py",
     "scripts/pdf/generate_state_pdf.py",
     "scripts/pdf/lib_supabase_rows.py",
+    "scripts/pdf/reporter_identity.py",
 )
 
 
@@ -208,15 +209,10 @@ def public_actor_for_entry(public_actors_by_state: dict[str, Any], state_abbr: s
     for actor in actors:
         if actor_name_key(actor.get("name") or actor.get("display_name")) == target:
             return actor
-    target_parts = target.split()
-    if target_parts:
-        surname = target_parts[-1]
-        matches = [
-            actor for actor in actors
-            if surname and surname in actor_name_key(actor.get("name") or actor.get("display_name")).split()
-        ]
-        if len(matches) == 1:
-            return matches[0]
+    # A surname alone can refer to a different actor below threshold.
+    for actor in actors:
+        if any(actor_name_key(alias) == target for alias in actor.get("name_aliases") or []):
+            return actor
     return None
 
 
@@ -694,6 +690,9 @@ def main(argv: list[str]) -> int:
         )
         label = str(entry.get("display_name") or actor.get("display_name") or entry.get("canonical_name") or slug)
         public_actor = public_actor_for_entry(public_actors_by_state, state_abbr, label)
+        if not public_actor or int(public_actor.get("count") or 0) < 3:
+            print("Skipping unverified historical folder, no current independent count")
+            continue
         old_count = submission_count_from_spec(deployed_spec)
         input_hash = actor_input_hash(
             entry,
