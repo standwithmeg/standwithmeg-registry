@@ -15,8 +15,8 @@
     "mention_count": 4,
     "family_count": 3,
     "public_family_count": 3,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 4,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 3,
     "supabase_row_ids": [
       "25bb5ed2-079e-486e-9a26-a1e2c0415a6f",
       "d14bff55-3593-4fcc-8e17-e95fba5976e7",
@@ -27,7 +27,7 @@
     "actor_bucket_key": "rebecca church|MN"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-xkak7igu/New Final Post and Capcut template/export/rebecca_church/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/rebecca_church/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
@@ -40,12 +40,13 @@
     "pro_se_pct": 57.1,
     "pro_se_count": 60,
     "source": "scripts/pdf/state_stats_for_share.py",
+    "movement_total": 6908,
     "total_submissions": 105
   },
-  "movement_total": 7022,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 4,
-    "actor_report_count": 4,
+    "report_count": 3,
+    "actor_report_count": 3,
     "family_count": 3,
     "family_reports": [
       {

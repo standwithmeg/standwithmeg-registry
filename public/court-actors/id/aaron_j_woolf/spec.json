@@ -13,9 +13,9 @@
     "state": "ID",
     "state_abbr": "ID",
     "mention_count": 3,
-    "family_count": 2,
-    "public_family_count": 2,
-    "public_family_count_source": "local_resolver_fallback",
+    "family_count": 3,
+    "public_family_count": 3,
+    "public_family_count_source": "independent_reporters",
     "actor_report_count": 3,
     "supabase_row_ids": [
       "ecf04e66-d376-40a8-aa7a-15dacb7c753b",
@@ -32,20 +32,21 @@
   },
   "state_stats": {
     "state_abbr": "ID",
-    "state_family_count": 62,
-    "median_financial_loss": 160100,
-    "median_burden_sample_size": 39,
+    "state_family_count": 61,
+    "median_financial_loss": 170250,
+    "median_burden_sample_size": 38,
     "median_months_lost": 18,
-    "pro_se_pct": 46.8,
-    "pro_se_count": 29,
+    "pro_se_pct": 45.9,
+    "pro_se_count": 28,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 62
+    "movement_total": 6908,
+    "total_submissions": 61
   },
-  "movement_total": 7036,
+  "movement_total": 6908,
   "supabase": {
     "report_count": 3,
     "actor_report_count": 3,
-    "family_count": 2,
+    "family_count": 3,
     "family_reports": [
       {
         "body": "The Idaho family court system has taken valuable time away from me and my son, and from him and his siblings. It has profoundly changed the course of all of our lives.The system does not care about facts or the law, Judges and attorneys make decisions based on their personal feelings and beliefs.",

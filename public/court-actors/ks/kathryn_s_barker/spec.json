@@ -13,10 +13,10 @@
     "state": "KS",
     "state_abbr": "KS",
     "mention_count": 3,
-    "family_count": 3,
-    "public_family_count": 3,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 3,
+    "family_count": 4,
+    "public_family_count": 4,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 4,
     "supabase_row_ids": [
       "506c37ad-ded8-45e5-8fc2-36ea79239280",
       "d29f6a67-80bd-4114-bc44-d886a813779f",
@@ -32,20 +32,21 @@
   },
   "state_stats": {
     "state_abbr": "KS",
-    "state_family_count": 304,
-    "median_financial_loss": 98800,
-    "median_burden_sample_size": 155,
-    "median_months_lost": 20,
-    "pro_se_pct": 48.0,
-    "pro_se_count": 146,
+    "state_family_count": 293,
+    "median_financial_loss": 97205,
+    "median_burden_sample_size": 146,
+    "median_months_lost": 19,
+    "pro_se_pct": 48.1,
+    "pro_se_count": 141,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 304
+    "movement_total": 6908,
+    "total_submissions": 293
   },
-  "movement_total": 7037,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 3,
-    "actor_report_count": 3,
-    "family_count": 3,
+    "report_count": 4,
+    "actor_report_count": 4,
+    "family_count": 4,
     "family_reports": [
       {
         "body": "The system has retraumatized me repeatedly, increased my disability symptoms from the extra stress and trauma to the point that I can't work, caused my children to be traumatized from the acts and behaviors of the other party. It has left me bankrupt, put me back in an unsafe situation, with my children experiencing threats of harm from the other party. DV doesn't stop when you leave, the abuser weaponizes the legal system.",

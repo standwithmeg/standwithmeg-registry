@@ -13,10 +13,10 @@
     "state": "VA",
     "state_abbr": "VA",
     "mention_count": 8,
-    "family_count": 3,
-    "public_family_count": 3,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 8,
+    "family_count": 6,
+    "public_family_count": 6,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 6,
     "supabase_row_ids": [
       "2a6b3359-54b4-4b41-8a1a-1f20669529ff",
       "8571d980-5ba4-4357-8576-fb5a874979a7",
@@ -37,20 +37,21 @@
   },
   "state_stats": {
     "state_abbr": "VA",
-    "state_family_count": 161,
-    "median_financial_loss": 139000,
-    "median_burden_sample_size": 61,
+    "state_family_count": 157,
+    "median_financial_loss": 145325,
+    "median_burden_sample_size": 60,
     "median_months_lost": 24,
-    "pro_se_pct": 64.0,
-    "pro_se_count": 103,
+    "pro_se_pct": 63.7,
+    "pro_se_count": 100,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 161
+    "movement_total": 6908,
+    "total_submissions": 157
   },
-  "movement_total": 7004,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 8,
-    "actor_report_count": 8,
-    "family_count": 3,
+    "report_count": 6,
+    "actor_report_count": 6,
+    "family_count": 6,
     "family_reports": [
       {
         "body": "In Bedford J&DR, fatherhood is a purchase, not a right. Mother’s statements are taken as fact and father is guilty until proven innocent. It’s clear the Bedford J&DR courts “best interest standard” is not about the child, but about the title IV D funding.",

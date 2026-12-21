@@ -13,10 +13,10 @@
     "state": "Indiana",
     "state_abbr": "IN",
     "mention_count": 24,
-    "family_count": 18,
-    "public_family_count": 18,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 24,
+    "family_count": 21,
+    "public_family_count": 21,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 21,
     "supabase_row_ids": [
       "a776eab9-2e3d-412d-93f1-3f2e1dbb6858",
       "7a5c932e-fdca-4623-992f-7c3c13ba8edc",
@@ -38,35 +38,36 @@
       "c1d230f0-15f1-4de3-ae36-48bb10e6bd12",
       "e3e5fe8e-4da3-42f8-83a5-6c5b2e8fd81a",
       "76d5fc96-393b-421b-b5bb-ffaf8e6078b4",
+      "c114aabf-d2ad-4db6-ad90-ad5cdc96ed1d",
       "ffde1178-eeb1-4dd1-a53c-0f32eb29ac5f",
       "18aeb5a7-359e-46f8-9680-85696021de36",
-      "f9b6c8a7-607d-4a20-a08e-17d0f069ddc2",
-      "c114aabf-d2ad-4db6-ad90-ad5cdc96ed1d"
+      "f9b6c8a7-607d-4a20-a08e-17d0f069ddc2"
     ],
     "actor_row_id": null,
     "actor_bucket_key": null
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-wwmm9hxl/New Final Post and Capcut template/export/david_c_bonfiglio/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/david_c_bonfiglio/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "IN",
-    "state_family_count": 217,
+    "state_family_count": 214,
     "median_financial_loss": 77000,
-    "median_burden_sample_size": 106,
+    "median_burden_sample_size": 104,
     "median_months_lost": 19,
-    "pro_se_pct": 50.7,
-    "pro_se_count": 110,
+    "pro_se_pct": 50.9,
+    "pro_se_count": 109,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 217
+    "movement_total": 6908,
+    "total_submissions": 214
   },
-  "movement_total": 7025,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 24,
-    "actor_report_count": 24,
-    "family_count": 18,
+    "report_count": 21,
+    "actor_report_count": 21,
+    "family_count": 21,
     "family_reports": [
       {
         "body": "I’ve lost precious time with my children because I was forced to pay a stranger to pretend she knows what’s best for my children. The judge clearly doesn’t know the constitution and continues to violate the rights of families everyday. Mary and Bonfiglio ruined their own reputations by the corruption they’ve created.",

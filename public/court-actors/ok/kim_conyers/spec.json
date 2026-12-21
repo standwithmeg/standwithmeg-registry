@@ -15,8 +15,8 @@
     "mention_count": 9,
     "family_count": 6,
     "public_family_count": 6,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 9,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 6,
     "supabase_row_ids": [
       "0220ac55-fc63-49fc-af19-721fe61e8e7a",
       "e0ee88b8-c557-4db0-bec2-c044ba7d845a",
@@ -32,25 +32,26 @@
     "actor_bucket_key": "kim conyers|OK"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-ava69nrz/New Final Post and Capcut template/export/kim_conyers/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/kim_conyers/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "OK",
-    "state_family_count": 268,
-    "median_financial_loss": 101250,
-    "median_burden_sample_size": 143,
+    "state_family_count": 265,
+    "median_financial_loss": 101500,
+    "median_burden_sample_size": 141,
     "median_months_lost": 16,
-    "pro_se_pct": 39.6,
-    "pro_se_count": 106,
+    "pro_se_pct": 39.2,
+    "pro_se_count": 104,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 268
+    "movement_total": 6908,
+    "total_submissions": 265
   },
-  "movement_total": 7016,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 9,
-    "actor_report_count": 9,
+    "report_count": 6,
+    "actor_report_count": 6,
     "family_count": 6,
     "family_reports": [
       {

@@ -15,7 +15,7 @@
     "mention_count": 9,
     "family_count": 9,
     "public_family_count": 9,
-    "public_family_count_source": "local_resolver_fallback",
+    "public_family_count_source": "independent_reporters",
     "actor_report_count": 9,
     "supabase_row_ids": [
       "5e8de302-a37f-4f76-b517-a4a91132762d",
@@ -32,22 +32,23 @@
     "actor_bucket_key": null
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-ava69nrz/New Final Post and Capcut template/export/jennifer_davis/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/jennifer_davis/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "GA",
-    "state_family_count": 197,
+    "state_family_count": 196,
     "median_financial_loss": 151000,
-    "median_burden_sample_size": 101,
+    "median_burden_sample_size": 99,
     "median_months_lost": 19,
-    "pro_se_pct": 43.1,
+    "pro_se_pct": 43.4,
     "pro_se_count": 85,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 197
+    "movement_total": 6908,
+    "total_submissions": 196
   },
-  "movement_total": 7016,
+  "movement_total": 6908,
   "supabase": {
     "report_count": 9,
     "actor_report_count": 9,
@@ -98,13 +99,13 @@
         "court_or_county": "Cherokee County, Georgia"
       },
       {
-        "comment_text": "She was one of my GAL in my daughters case that continue to ignore evidence claiming just let him hang himself , or telling me I had to have proof of my daughters reaction to visiting dad and once a video was shown to her she stated I should be in trouble for recording my daughter, in that State instead of comforting her more and telling her it would be OK to go visit her dad",
+        "comment_text": "She refused to consider my tax returns for my income, and scolded me for not calling the opposing attorney “Mr.” as if I should have known that was required for due process. I was nothing but kind and respectful. I was threatened with criminal contempt if I didn’t settle, once my admissible evidence was treated as non-admissible. Took the attorneys in chambers and threatened our counsel not to attack a GAL in her courtroom, in violation of due process. Abdicated her judgment to the GAL without any finding of fact.",
         "author": "Anonymous parent",
         "source": "scripts/pdf/lib_supabase_rows.py",
         "court_or_county": "Cherokee"
       },
       {
-        "comment_text": "She refused to consider my tax returns for my income, and scolded me for not calling the opposing attorney “Mr.” as if I should have known that was required for due process. I was nothing but kind and respectful. I was threatened with criminal contempt if I didn’t settle, once my admissible evidence was treated as non-admissible.",
+        "comment_text": "She was one of my GAL in my daughters case that continue to ignore evidence claiming just let him hang himself , or telling me I had to have proof of my daughters reaction to visiting dad and once a video was shown to her she stated I should be in trouble for recording my daughter, in that State instead of comforting her more and telling her it would be OK to go visit her dad",
         "author": "Anonymous parent",
         "source": "scripts/pdf/lib_supabase_rows.py",
         "court_or_county": "Cherokee"
@@ -117,12 +118,6 @@
       },
       {
         "comment_text": "Ignored evidence, told me I was lying on the stand, interrupted my testimony to tell me she didn't care, clearly acted towards me in a way in which I knew she disliked me and did not want to hear me out.",
-        "author": "Anonymous parent",
-        "source": "scripts/pdf/lib_supabase_rows.py",
-        "court_or_county": "Cherokee"
-      },
-      {
-        "comment_text": "Took the attorneys in chambers and threatened our counsel not to attack a GAL in her courtroom, in violation of due process. Abdicated her judgment to the GAL without any finding of fact.",
         "author": "Anonymous parent",
         "source": "scripts/pdf/lib_supabase_rows.py",
         "court_or_county": "Cherokee"
@@ -173,11 +168,11 @@
         "kind": "comment"
       },
       {
-        "body": "She was one of my GAL in my daughters case that continue to ignore evidence claiming just let him hang himself , or telling me I had to have proof of my daughters reaction to visiting dad and once a video was shown to her she stated I should be in trouble for recording my daughter, in that State instead of comforting her more and telling her it would be OK to go visit her dad",
+        "body": "She refused to consider my tax returns for my income, and scolded me for not calling the opposing attorney “Mr.” as if I should have known that was required for due process. I was nothing but kind and respectful. I was threatened with criminal contempt if I didn’t settle, once my admissible evidence was treated as non-admissible. Took the attorneys in chambers and threatened our counsel not to attack a GAL in her courtroom, in violation of due process. Abdicated her judgment to the GAL without any finding of fact.",
         "kind": "comment"
       },
       {
-        "body": "She refused to consider my tax returns for my income, and scolded me for not calling the opposing attorney “Mr.” as if I should have known that was required for due process. I was nothing but kind and respectful. I was threatened with criminal contempt if I didn’t settle, once my admissible evidence was treated as non-admissible.",
+        "body": "She was one of my GAL in my daughters case that continue to ignore evidence claiming just let him hang himself , or telling me I had to have proof of my daughters reaction to visiting dad and once a video was shown to her she stated I should be in trouble for recording my daughter, in that State instead of comforting her more and telling her it would be OK to go visit her dad",
         "kind": "comment"
       },
       {
@@ -186,10 +181,6 @@
       },
       {
         "body": "Ignored evidence, told me I was lying on the stand, interrupted my testimony to tell me she didn't care, clearly acted towards me in a way in which I knew she disliked me and did not want to hear me out.",
-        "kind": "comment"
-      },
-      {
-        "body": "Took the attorneys in chambers and threatened our counsel not to attack a GAL in her courtroom, in violation of due process. Abdicated her judgment to the GAL without any finding of fact.",
         "kind": "comment"
       },
       {
@@ -229,7 +220,7 @@
         "kind": "family_report"
       }
     ],
-    "quote_page_count": 13
+    "quote_page_count": 12
   },
   "cta": "STANDWITHMEG.COM ↗"
 }

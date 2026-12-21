@@ -13,10 +13,10 @@
     "state": "FL",
     "state_abbr": "FL",
     "mention_count": 2,
-    "family_count": 2,
-    "public_family_count": 2,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 2,
+    "family_count": 6,
+    "public_family_count": 6,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 6,
     "supabase_row_ids": [
       "2d783297-ece0-404f-8e8d-34fee8fe0a40",
       "cf5a4382-bc3a-4598-a792-1b7713e75350"
@@ -31,20 +31,21 @@
   },
   "state_stats": {
     "state_abbr": "FL",
-    "state_family_count": 371,
-    "median_financial_loss": 174000,
-    "median_burden_sample_size": 162,
+    "state_family_count": 360,
+    "median_financial_loss": 176500,
+    "median_burden_sample_size": 157,
     "median_months_lost": 18,
-    "pro_se_pct": 57.4,
-    "pro_se_count": 213,
+    "pro_se_pct": 56.7,
+    "pro_se_count": 204,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 371
+    "movement_total": 6908,
+    "total_submissions": 360
   },
-  "movement_total": 7045,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 2,
-    "actor_report_count": 2,
-    "family_count": 2,
+    "report_count": 6,
+    "actor_report_count": 6,
+    "family_count": 6,
     "family_reports": [
       {
         "body": "The systèm kidnappéd my children, destroyed my family , took everything I had fighting to get them back",

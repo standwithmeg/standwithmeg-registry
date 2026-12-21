@@ -15,7 +15,7 @@
     "mention_count": 5,
     "family_count": 5,
     "public_family_count": 5,
-    "public_family_count_source": "local_resolver_fallback",
+    "public_family_count_source": "independent_reporters",
     "actor_report_count": 5,
     "supabase_row_ids": [
       "8b5e7226-cffb-47a7-83cb-30280ee2dd35",
@@ -28,22 +28,23 @@
     "actor_bucket_key": "brian baron|CA"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-e4kkpjuk/New Final Post and Capcut template/export/brian_baron/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/brian_baron/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "CA",
-    "state_family_count": 559,
-    "median_financial_loss": 226500,
-    "median_burden_sample_size": 245,
+    "state_family_count": 551,
+    "median_financial_loss": 222000,
+    "median_burden_sample_size": 241,
     "median_months_lost": 20,
-    "pro_se_pct": 59.6,
-    "pro_se_count": 333,
+    "pro_se_pct": 59.7,
+    "pro_se_count": 329,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 559
+    "movement_total": 6908,
+    "total_submissions": 551
   },
-  "movement_total": 7045,
+  "movement_total": 6908,
   "supabase": {
     "report_count": 5,
     "actor_report_count": 5,

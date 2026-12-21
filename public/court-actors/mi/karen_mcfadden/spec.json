@@ -13,10 +13,10 @@
     "state": "Michigan",
     "state_abbr": "MI",
     "mention_count": 9,
-    "family_count": 9,
-    "public_family_count": 9,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 9,
+    "family_count": 10,
+    "public_family_count": 10,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 10,
     "supabase_row_ids": [
       "fdaf5b2f-6d0c-4fb3-9f19-147ec6df94d6",
       "9af4c3b7-e996-4d8b-95c9-048e19ac25a1",
@@ -32,26 +32,27 @@
     "actor_bucket_key": "karen mcfaden|MI"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-lw3x968d/New Final Post and Capcut template/export/karen_mcfadden/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/karen_mcfadden/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "MI",
-    "state_family_count": 203,
-    "median_financial_loss": 104500,
-    "median_burden_sample_size": 87,
+    "state_family_count": 198,
+    "median_financial_loss": 106500,
+    "median_burden_sample_size": 83,
     "median_months_lost": 18,
-    "pro_se_pct": 43.3,
-    "pro_se_count": 88,
+    "pro_se_pct": 42.9,
+    "pro_se_count": 85,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 203
+    "movement_total": 6908,
+    "total_submissions": 198
   },
-  "movement_total": 6987,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 9,
-    "actor_report_count": 9,
-    "family_count": 9,
+    "report_count": 10,
+    "actor_report_count": 10,
+    "family_count": 10,
     "family_reports": [
       {
         "body": "The destruction of my family has changed every part of my life. Living through years of separation from my daughter has created a level of grief and trauma that is hard to put into words. Every holiday, birthday, school event, and milestone that passes is another reminder of everything we’ve lost. The repeated trips back to court have only added to that trauma. Each hearing brings hope that maybe this time things will change, only to leave feeling like we’re no closer to healing or being reunited. Instead of finding solutions, we’ve spent years reliving the same pain over and over. It’s emotionally exhausting, financially draining, and has left our entire family living in a constant state of uncertainty. This hasn’t only affected me. It has affected my husband, my children, my extended family, and most importantly, my daughter. Relationships that should have been built naturally have instead been replaced with distance, missed memories, and unanswered questions. We’ve missed birthdays, holidays, sporting events, family dinners, and countless everyday moments that can never be recreated. Despite everything, I have never stopped loving my daughter or hoping for the day our family can begin to heal. No family should have to endure years of separation while repeatedly returning to court without moving any closer to a resolution. The emotional toll of living in that cycle has been devastating for all of us.",

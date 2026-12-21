@@ -13,10 +13,10 @@
     "state": "Oklahoma",
     "state_abbr": "OK",
     "mention_count": 8,
-    "family_count": 8,
-    "public_family_count": 8,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 8,
+    "family_count": 9,
+    "public_family_count": 9,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 9,
     "supabase_row_ids": [
       "b0651ca9-b9c4-4ea4-9c59-d94593ed65e6",
       "382ad297-dcd0-41bf-ae59-666a98e8a95b",
@@ -39,26 +39,27 @@
     ]
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-ava69nrz/New Final Post and Capcut template/export/emily_mueller/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/emily_mueller/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "OK",
-    "state_family_count": 268,
-    "median_financial_loss": 101250,
-    "median_burden_sample_size": 143,
+    "state_family_count": 265,
+    "median_financial_loss": 101500,
+    "median_burden_sample_size": 141,
     "median_months_lost": 16,
-    "pro_se_pct": 39.6,
-    "pro_se_count": 106,
+    "pro_se_pct": 39.2,
+    "pro_se_count": 104,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 268
+    "movement_total": 6908,
+    "total_submissions": 265
   },
-  "movement_total": 7016,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 8,
-    "actor_report_count": 8,
-    "family_count": 8,
+    "report_count": 9,
+    "actor_report_count": 9,
+    "family_count": 9,
     "family_reports": [
       {
         "body": "All Judges must be held accountable for their actions, verdicts and behaviors. The fact that they ignore evidence and place children in unhealthy environments is disgraceful. That is State created danger doctrine all day long.",

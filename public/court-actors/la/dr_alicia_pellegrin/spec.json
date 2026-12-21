@@ -13,10 +13,10 @@
     "state": "LA",
     "state_abbr": "LA",
     "mention_count": 2,
-    "family_count": 2,
-    "public_family_count": 2,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 2,
+    "family_count": 3,
+    "public_family_count": 3,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 3,
     "supabase_row_ids": [
       "e0d63817-fe5f-4dcf-a89a-13c2755afb5a",
       "04a04147-a814-4af5-b55b-6ec89a2eee0d"
@@ -38,13 +38,14 @@
     "pro_se_pct": 52.2,
     "pro_se_count": 47,
     "source": "scripts/pdf/state_stats_for_share.py",
+    "movement_total": 6908,
     "total_submissions": 90
   },
-  "movement_total": 7022,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 2,
-    "actor_report_count": 2,
-    "family_count": 2,
+    "report_count": 3,
+    "actor_report_count": 3,
+    "family_count": 3,
     "family_reports": [
       {
         "body": "In 2022, while married, my husband abused our children and tried strangling me. I called 911 two times. I showed the custody evaluator and the judge evidence and the children disclosed the abuse they suffered. My daughter also disclosed sexual abuse by the father to the custody evaluator. The father hired Alicia Pellegrin to write a report. Alicia Pellegrin never met with the children or with me and she diagnosed parental alienation. She recommended the father get sole custody. The judge awarded the father sole custody.",

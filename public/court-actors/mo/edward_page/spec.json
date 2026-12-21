@@ -13,10 +13,10 @@
     "state": "Missouri",
     "state_abbr": "MO",
     "mention_count": 12,
-    "family_count": 4,
-    "public_family_count": 4,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 12,
+    "family_count": 7,
+    "public_family_count": 7,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 7,
     "supabase_row_ids": [
       "3ca5899d-f0ed-4ac2-9e08-cc2b58bccd94",
       "48d73d85-b9ed-4026-8068-a431d2169f76",
@@ -35,26 +35,27 @@
     "actor_bucket_key": "edward page|MO"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-e4kkpjuk/New Final Post and Capcut template/export/edward_page/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/edward_page/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "MO",
-    "state_family_count": 345,
-    "median_financial_loss": 66325,
-    "median_burden_sample_size": 170,
+    "state_family_count": 339,
+    "median_financial_loss": 70400,
+    "median_burden_sample_size": 167,
     "median_months_lost": 21,
-    "pro_se_pct": 48.4,
-    "pro_se_count": 167,
+    "pro_se_pct": 49.0,
+    "pro_se_count": 166,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 345
+    "movement_total": 6908,
+    "total_submissions": 339
   },
-  "movement_total": 7045,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 12,
-    "actor_report_count": 12,
-    "family_count": 4,
+    "report_count": 7,
+    "actor_report_count": 7,
+    "family_count": 7,
     "family_reports": [
       {
         "body": "The system is trying to destroy my family for profit. Evil tyrants need to be stopped.",

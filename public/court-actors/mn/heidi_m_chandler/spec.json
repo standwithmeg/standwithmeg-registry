@@ -13,10 +13,10 @@
     "state": "MN",
     "state_abbr": "MN",
     "mention_count": 2,
-    "family_count": 2,
-    "public_family_count": 2,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 2,
+    "family_count": 7,
+    "public_family_count": 7,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 7,
     "supabase_row_ids": [
       "e9745bf7-f465-4a7f-9cd4-8509ffd18883",
       "6f9180ec-06b4-426f-93a7-e34e790842b9"
@@ -38,13 +38,14 @@
     "pro_se_pct": 57.1,
     "pro_se_count": 60,
     "source": "scripts/pdf/state_stats_for_share.py",
+    "movement_total": 6908,
     "total_submissions": 105
   },
-  "movement_total": 7022,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 2,
-    "actor_report_count": 2,
-    "family_count": 2,
+    "report_count": 7,
+    "actor_report_count": 7,
+    "family_count": 7,
     "family_reports": [
       {
         "body": "This fraudulent system is a cash for kids profiteering system. Sick!",

@@ -13,10 +13,10 @@
     "state": "MO",
     "state_abbr": "MO",
     "mention_count": 3,
-    "family_count": 3,
-    "public_family_count": 3,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 3,
+    "family_count": 8,
+    "public_family_count": 8,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 8,
     "supabase_row_ids": [
       "9cc84c75-21ac-4b26-b00e-eac60c34d44e",
       "c8926c59-5780-4ac1-8f94-3031ed5ddd96",
@@ -32,20 +32,21 @@
   },
   "state_stats": {
     "state_abbr": "MO",
-    "state_family_count": 345,
-    "median_financial_loss": 66325,
-    "median_burden_sample_size": 170,
+    "state_family_count": 339,
+    "median_financial_loss": 70400,
+    "median_burden_sample_size": 167,
     "median_months_lost": 21,
-    "pro_se_pct": 48.4,
-    "pro_se_count": 167,
+    "pro_se_pct": 49.0,
+    "pro_se_count": 166,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 345
+    "movement_total": 6908,
+    "total_submissions": 339
   },
-  "movement_total": 7045,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 3,
-    "actor_report_count": 3,
-    "family_count": 3,
+    "report_count": 8,
+    "actor_report_count": 8,
+    "family_count": 8,
     "family_reports": [
       {
         "body": "The system has failed my son both mentally and emotionally as his father denied him counseling, denied him access to better schools and allowed his child to be bullied and abused by the very students and staff he was forced to surround himself with. He developed severe health issues because of it.",
@@ -54,13 +55,7 @@
         "row_id": "324acea1-247d-4283-b165-409dcc567410"
       }
     ],
-    "public_comments": [
-      {
-        "comment_text": "She drew out the case excessively. Her husband is a judge and she was actively recruiting my GAL to her office.",
-        "author": "Anonymous parent",
-        "source": "court_actors.notes"
-      }
-    ]
+    "public_comments": []
   },
   "export_dir": "New Final Post and Capcut template/export/shannon_gordon",
   "unresolved": [
@@ -83,10 +78,6 @@
   },
   "render": {
     "selected_quotes": [
-      {
-        "body": "She drew out the case excessively. Her husband is a judge and she was actively recruiting my GAL to her office.",
-        "kind": "comment"
-      },
       {
         "body": "The system has failed my son both mentally and emotionally as his father denied him counseling, denied him access to better schools and allowed his child to be bullied and abused by the very students and staff he was forced to surround himself with. He developed severe health issues because of it.",
         "kind": "family_report"

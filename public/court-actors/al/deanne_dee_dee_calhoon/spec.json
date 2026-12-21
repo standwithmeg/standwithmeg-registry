@@ -13,10 +13,10 @@
     "state": "Alabama",
     "state_abbr": "AL",
     "mention_count": 5,
-    "family_count": 4,
-    "public_family_count": 4,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 5,
+    "family_count": 6,
+    "public_family_count": 6,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 6,
     "supabase_row_ids": [
       "947f7d13-6184-4bb7-b636-55540c778e04",
       "d40ed405-9396-4a14-ba38-b162f9d7daf5",
@@ -28,26 +28,27 @@
     "actor_bucket_key": null
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-xuswdmb1/New Final Post and Capcut template/export/deanne_dee_dee_calhoon/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/deanne_dee_dee_calhoon/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "AL",
-    "state_family_count": 196,
-    "median_financial_loss": 51000,
-    "median_burden_sample_size": 87,
+    "state_family_count": 194,
+    "median_financial_loss": 50500,
+    "median_burden_sample_size": 86,
     "median_months_lost": 14,
-    "pro_se_pct": 38.3,
-    "pro_se_count": 75,
+    "pro_se_pct": 37.6,
+    "pro_se_count": 73,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 196
+    "movement_total": 6908,
+    "total_submissions": 194
   },
-  "movement_total": 7029,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 5,
-    "actor_report_count": 5,
-    "family_count": 4,
+    "report_count": 6,
+    "actor_report_count": 6,
+    "family_count": 6,
     "family_reports": [
       {
         "body": "Caused detrimental emotional and financial hardship, stolen years of our lives and forcing us to Fight for our constitutional rights and Justice.",
@@ -70,31 +71,28 @@
     ],
     "public_comments": [
       {
+        "comment_text": "She ignored crucial evidence and denied the request for a professional mental health opinion to weigh in on a case of comeplete family alienation by parents where psychological abuse was an obvious concerns as two children were removed from a whole family network when their mother alienated from her family that helped house and riase her and the children their entire lives for no good cause other than weaponizing the children due to a minor conflict between the mother and grandmother. The whole family testified to the obvious emotioanl instibility of the mother of the two children and the judge further ignored that and testimony that cohesion was witnessed by the childrens grandfather. Counseling was denied twice, by this judge as a plea for help from the family. Visitation was denied based on a photo posted on facebook by grandmother for childs birthday against mothers wishes as a sign that grandmother was no cooperating, when the childrens school regularly posted pictures on facebook. This judge completely ignored what was best for the children in this case, and they now live isolated from all family and have no interaction with other children except at school. She ignored obvious crucial evidence and testimony and denied a plea for family counseling",
+        "author": "Anonymous parent",
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Elmore"
+      },
+      {
         "comment_text": "Proceeds where jurisdiction does not allow. Failure to follow rules of court, ignores state statues, failure to acknowledge jurisdiction. Motion filed, Judge Calhoun allowed Father 7 days to respond, his response did not acknowledge statue or jurisdiction limits, Judge Calhoun then ignored all and left motions hanging. Subjected children to re visit trauma in therapy in spite of previously completing therapy, therapist recommended no contact, GAL recommended no contact. Father has been convicted of sex crimes with children the named victims and contact supervised or not would violate state statue. Judge does not Have jurisdiction to rule or consider ruling in violation of state law, doing so would be a violation of due process and equal protection under the law .",
         "author": "Anonymous parent",
-        "source": "court_actors.notes"
-      },
-      {
-        "comment_text": "She ignored obvious crucial evidence and testimony and denied a plea for family counseling",
-        "author": "Anonymous parent",
-        "source": "court_actors.notes"
-      },
-      {
-        "comment_text": "She ignored crucial evidence and denied the request for a professional mental health opinion to weigh in on a case of comeplete family alienation by parents where psychological abuse was an obvious concerns as two children were removed from a whole family network when their mother alienated from her family that helped house and riase her and the children their entire lives for no good cause other than weaponizing the children due to a minor conflict between the mother and grandmother. The whole family testified to the obvious emotioanl instibility of the mother of the two children and the judge further ignored that and testimony that cohesion was witnessed by the childrens grandfather. Counseling was denied twice, by this judge as a plea for help from the family. Visitation was denied based on a photo posted on facebook by grandmother for childs birthday against mothers wishes as a sign that grandmother was no cooperating, when the childrens school regularly posted pictures on facebook. This judge completely ignored what was best for the children in this case, and they now live isolated from all family and have no interaction with other children except at school.",
-        "author": "Anonymous parent",
-        "source": "court_actors.notes"
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Chilton"
       },
       {
         "comment_text": "Cold and creul to the mother. Imediately made an assumption and would never admit that maybe she was wrong.Mother provided proof of abuse by the grandfather, she ignored.",
         "author": "Anonymous parent",
-        "source": "court_actors.notes"
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Elmore County"
       }
     ]
   },
   "export_dir": "New Final Post and Capcut template/export/deanne_dee_dee_calhoon",
   "unresolved": [
-    "public_family_count_api: no actors returned for state='AL'",
-    "pdf_public_actor: no 'DeAnne \"Dee Dee\" Calhoon' in cache for AL"
+    "public_family_count_api: no actors returned for state='AL'"
   ],
   "guardrails": {
     "voice": "families reported / submitted / alleged — never 'this person did X'",
@@ -114,15 +112,11 @@
   "render": {
     "selected_quotes": [
       {
+        "body": "She ignored crucial evidence and denied the request for a professional mental health opinion to weigh in on a case of comeplete family alienation by parents where psychological abuse was an obvious concerns as two children were removed from a whole family network when their mother alienated from her family that helped house and riase her and the children their entire lives for no good cause other than weaponizing the children due to a minor conflict between the mother and grandmother. The whole family testified to the obvious emotioanl instibility of the mother of the two children and the judge further ignored that and testimony that cohesion was witnessed by the childrens grandfather. Counseling was denied twice, by this judge as a plea for help from the family. Visitation was denied based on a photo posted on facebook by grandmother for childs birthday against mothers wishes as a sign that grandmother was no cooperating, when the childrens school regularly posted pictures on facebook. This judge completely ignored what was best for the children in this case, and they now live isolated from all family and have no interaction with other children except at school. She ignored obvious crucial evidence and testimony and denied a plea for family counseling",
+        "kind": "comment"
+      },
+      {
         "body": "Proceeds where jurisdiction does not allow. Failure to follow rules of court, ignores state statues, failure to acknowledge jurisdiction. Motion filed, Judge Calhoun allowed Father 7 days to respond, his response did not acknowledge statue or jurisdiction limits, Judge Calhoun then ignored all and left motions hanging. Subjected children to re visit trauma in therapy in spite of previously completing therapy, therapist recommended no contact, GAL recommended no contact. Father has been convicted of sex crimes with children the named victims and contact supervised or not would violate state statue. Judge does not Have jurisdiction to rule or consider ruling in violation of state law, doing so would be a violation of due process and equal protection under the law .",
-        "kind": "comment"
-      },
-      {
-        "body": "She ignored obvious crucial evidence and testimony and denied a plea for family counseling",
-        "kind": "comment"
-      },
-      {
-        "body": "She ignored crucial evidence and denied the request for a professional mental health opinion to weigh in on a case of comeplete family alienation by parents where psychological abuse was an obvious concerns as two children were removed from a whole family network when their mother alienated from her family that helped house and riase her and the children their entire lives for no good cause other than weaponizing the children due to a minor conflict between the mother and grandmother. The whole family testified to the obvious emotioanl instibility of the mother of the two children and the judge further ignored that and testimony that cohesion was witnessed by the childrens grandfather. Counseling was denied twice, by this judge as a plea for help from the family. Visitation was denied based on a photo posted on facebook by grandmother for childs birthday against mothers wishes as a sign that grandmother was no cooperating, when the childrens school regularly posted pictures on facebook. This judge completely ignored what was best for the children in this case, and they now live isolated from all family and have no interaction with other children except at school.",
         "kind": "comment"
       },
       {
@@ -142,7 +136,7 @@
         "kind": "family_report"
       }
     ],
-    "quote_page_count": 7
+    "quote_page_count": 6
   },
   "cta": "STANDWITHMEG.COM ↗"
 }

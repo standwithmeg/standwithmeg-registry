@@ -13,10 +13,10 @@
     "state": "MT",
     "state_abbr": "MT",
     "mention_count": 2,
-    "family_count": 2,
-    "public_family_count": 2,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 2,
+    "family_count": 6,
+    "public_family_count": 6,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 6,
     "supabase_row_ids": [
       "68aa241e-8607-419e-b527-e5e350494f57",
       "091e144a-bf35-40d1-b169-648be3344f0d"
@@ -38,13 +38,14 @@
     "pro_se_pct": 60.7,
     "pro_se_count": 51,
     "source": "scripts/pdf/state_stats_for_share.py",
+    "movement_total": 6908,
     "total_submissions": 84
   },
-  "movement_total": 7037,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 2,
-    "actor_report_count": 2,
-    "family_count": 2,
+    "report_count": 6,
+    "actor_report_count": 6,
+    "family_count": 6,
     "family_reports": [
       {
         "body": "Our nephews and niece have been removed from our care, and placed back into an extremely abusive home. Lots of new allegations of abuse.",
@@ -63,19 +64,20 @@
       {
         "comment_text": "I don't believe she even looks at the cases, just does whatever CPS says to do.",
         "author": "Anonymous parent",
-        "source": "court_actors.notes"
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Flathead District Court"
       },
       {
         "comment_text": "She goes along with whatever CPS says.",
         "author": "Anonymous parent",
-        "source": "court_actors.notes"
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Flathead District Court"
       }
     ]
   },
   "export_dir": "New Final Post and Capcut template/export/heidi_albreight",
   "unresolved": [
-    "public_family_count_api: no actors returned for state='MT'",
-    "pdf_public_actor: no 'Heidi Albreight' in cache for MT"
+    "public_family_count_api: no actors returned for state='MT'"
   ],
   "guardrails": {
     "voice": "families reported / submitted / alleged — never 'this person did X'",

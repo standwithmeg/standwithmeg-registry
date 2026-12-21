@@ -13,10 +13,10 @@
     "state": "TX",
     "state_abbr": "TX",
     "mention_count": 2,
-    "family_count": 1,
-    "public_family_count": 1,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 2,
+    "family_count": 3,
+    "public_family_count": 3,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 3,
     "supabase_row_ids": [
       "620758a8-c736-43ed-ba2c-9c28a34fbd3f",
       "e9a55f27-6988-4a5f-a666-2cfd17252149"
@@ -31,20 +31,21 @@
   },
   "state_stats": {
     "state_abbr": "TX",
-    "state_family_count": 385,
-    "median_financial_loss": 125265,
-    "median_burden_sample_size": 183,
+    "state_family_count": 376,
+    "median_financial_loss": 129000,
+    "median_burden_sample_size": 179,
     "median_months_lost": 18,
-    "pro_se_pct": 46.8,
-    "pro_se_count": 180,
+    "pro_se_pct": 46.0,
+    "pro_se_count": 173,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 385
+    "movement_total": 6908,
+    "total_submissions": 376
   },
-  "movement_total": 7045,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 2,
-    "actor_report_count": 2,
-    "family_count": 1,
+    "report_count": 3,
+    "actor_report_count": 3,
+    "family_count": 3,
     "family_reports": [
       {
         "body": "Has destroyed my daughter and I. Left me bankrupt and to top it off need to pay Child support to the father so he can pay his debt and have no work.",
@@ -53,18 +54,7 @@
         "row_id": "bcdee06a-4757-4a5e-8aeb-5bc595860881"
       }
     ],
-    "public_comments": [
-      {
-        "comment_text": "No due process/ false statements/ have cited with father/heard she is given money to retain my daughter.",
-        "author": "Anonymous parent",
-        "source": "court_actors.notes"
-      },
-      {
-        "comment_text": "Ignored evidence and cited with father. Lied, defamed, and false statements. Manipulated my daughter.",
-        "author": "Anonymous parent",
-        "source": "court_actors.notes"
-      }
-    ]
+    "public_comments": []
   },
   "export_dir": "New Final Post and Capcut template/export/star_jones",
   "unresolved": [
@@ -87,14 +77,6 @@
   },
   "render": {
     "selected_quotes": [
-      {
-        "body": "No due process/ false statements/ have cited with father/heard she is given money to retain my daughter.",
-        "kind": "comment"
-      },
-      {
-        "body": "Ignored evidence and cited with father. Lied, defamed, and false statements. Manipulated my daughter.",
-        "kind": "comment"
-      },
       {
         "body": "Has destroyed my daughter and I. Left me bankrupt and to top it off need to pay Child support to the father so he can pay his debt and have no work.",
         "kind": "family_report"

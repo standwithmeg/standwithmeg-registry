@@ -13,9 +13,9 @@
     "state": "AL",
     "state_abbr": "AL",
     "mention_count": 3,
-    "family_count": 2,
-    "public_family_count": 2,
-    "public_family_count_source": "local_resolver_fallback",
+    "family_count": 3,
+    "public_family_count": 3,
+    "public_family_count_source": "independent_reporters",
     "actor_report_count": 3,
     "supabase_row_ids": [
       "39de1e8d-e273-4575-bf59-e7b981ccad42",
@@ -32,20 +32,21 @@
   },
   "state_stats": {
     "state_abbr": "AL",
-    "state_family_count": 196,
-    "median_financial_loss": 51000,
-    "median_burden_sample_size": 87,
+    "state_family_count": 194,
+    "median_financial_loss": 50500,
+    "median_burden_sample_size": 86,
     "median_months_lost": 14,
-    "pro_se_pct": 38.3,
-    "pro_se_count": 75,
+    "pro_se_pct": 37.6,
+    "pro_se_count": 73,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 196
+    "movement_total": 6908,
+    "total_submissions": 194
   },
-  "movement_total": 7029,
+  "movement_total": 6908,
   "supabase": {
     "report_count": 3,
     "actor_report_count": 3,
-    "family_count": 2,
+    "family_count": 3,
     "family_reports": [
       {
         "body": "It has caused financial hardship and emotional distress.",
@@ -62,26 +63,22 @@
     ],
     "public_comments": [
       {
-        "comment_text": "Has been made aware the grandparent with temporary custody is an alcoholic and is addicted to pornography yet does not advocate for removing the children to a safer environment.",
+        "comment_text": "This is Dustin Garrison. Please update this person’s last name to Garrison and merge. Has been made aware the grandparent with temporary custody is an alcoholic and is addicted to pornography yet does not advocate for removing the children to a safer environment.",
         "author": "Anonymous parent",
-        "source": "court_actors.notes"
-      },
-      {
-        "comment_text": "This is Dustin Garrison. Please update this person’s last name to Garrison and merge.",
-        "author": "Anonymous parent",
-        "source": "court_actors.notes"
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Baldwin"
       },
       {
         "comment_text": "They granted custody to my child father and his record is so bad. He lives w a lady name Michelle she lost her job working with children. Because she started sleeping w him as teenager",
         "author": "Anonymous parent",
-        "source": "court_actors.notes"
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Baldwin"
       }
     ]
   },
   "export_dir": "New Final Post and Capcut template/export/dustin_garris",
   "unresolved": [
-    "public_family_count_api: no actors returned for state='AL'",
-    "pdf_public_actor: no 'Dustin Garrison' in cache for AL"
+    "public_family_count_api: no actors returned for state='AL'"
   ],
   "guardrails": {
     "voice": "families reported / submitted / alleged — never 'this person did X'",
@@ -101,7 +98,7 @@
   "render": {
     "selected_quotes": [
       {
-        "body": "This is Dustin Garrison. Please update this person’s last name to Garrison and merge.",
+        "body": "This is Dustin Garrison. Please update this person’s last name to Garrison and merge. Has been made aware the grandparent with temporary custody is an alcoholic and is addicted to pornography yet does not advocate for removing the children to a safer environment.",
         "kind": "comment"
       },
       {
@@ -117,7 +114,7 @@
         "kind": "family_report"
       }
     ],
-    "quote_page_count": 1
+    "quote_page_count": 2
   },
   "cta": "STANDWITHMEG.COM ↗"
 }

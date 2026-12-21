@@ -15,8 +15,8 @@
     "mention_count": 7,
     "family_count": 6,
     "public_family_count": 6,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 7,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 6,
     "supabase_row_ids": [
       "0370e907-c3b5-4270-8e2c-d26d4e6f2181",
       "2c04b723-5dd0-4204-9cb8-14fb1e89b2e1",
@@ -30,25 +30,26 @@
     "actor_bucket_key": "shy-kendra lawson|NC"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-x28ch1xi/New Final Post and Capcut template/export/shy_kendra_lawson/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/shy_kendra_lawson/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "NC",
-    "state_family_count": 241,
+    "state_family_count": 237,
     "median_financial_loss": 140750,
-    "median_burden_sample_size": 78,
+    "median_burden_sample_size": 76,
     "median_months_lost": 18,
-    "pro_se_pct": 48.5,
-    "pro_se_count": 117,
+    "pro_se_pct": 47.7,
+    "pro_se_count": 113,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 241
+    "movement_total": 6908,
+    "total_submissions": 237
   },
-  "movement_total": 7037,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 7,
-    "actor_report_count": 7,
+    "report_count": 6,
+    "actor_report_count": 6,
     "family_count": 6,
     "family_reports": [
       {

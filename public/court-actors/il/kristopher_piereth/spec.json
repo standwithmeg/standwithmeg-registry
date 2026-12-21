@@ -13,10 +13,10 @@
     "state": "IL",
     "state_abbr": "IL",
     "mention_count": 1,
-    "family_count": 1,
-    "public_family_count": 1,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 1,
+    "family_count": 3,
+    "public_family_count": 3,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 3,
     "supabase_row_ids": [
       "01d4e7e1-d698-4565-8468-64bbb17c95e0"
     ],
@@ -30,20 +30,21 @@
   },
   "state_stats": {
     "state_abbr": "IL",
-    "state_family_count": 197,
-    "median_financial_loss": 126875,
-    "median_burden_sample_size": 116,
-    "median_months_lost": 14,
-    "pro_se_pct": 47.7,
-    "pro_se_count": 94,
+    "state_family_count": 191,
+    "median_financial_loss": 126750,
+    "median_burden_sample_size": 113,
+    "median_months_lost": 15,
+    "pro_se_pct": 48.2,
+    "pro_se_count": 92,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 197
+    "movement_total": 6908,
+    "total_submissions": 191
   },
-  "movement_total": 7016,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 1,
-    "actor_report_count": 1,
-    "family_count": 1,
+    "report_count": 3,
+    "actor_report_count": 3,
+    "family_count": 3,
     "family_reports": [
       {
         "body": "My daughters grades dropped at school significantky and her self confidence wiped out and has missed so much school from the stress.",
@@ -52,13 +53,7 @@
         "row_id": "7d6b3211-bd26-41f6-a8da-09bbac1b301d"
       }
     ],
-    "public_comments": [
-      {
-        "comment_text": "Perjurized all motions",
-        "author": "Anonymous parent",
-        "source": "court_actors.notes"
-      }
-    ]
+    "public_comments": []
   },
   "export_dir": "New Final Post and Capcut template/export/kristopher_piereth",
   "unresolved": [
@@ -81,10 +76,6 @@
   },
   "render": {
     "selected_quotes": [
-      {
-        "body": "Perjurized all motions",
-        "kind": "comment"
-      },
       {
         "body": "My daughters grades dropped at school significantky and her self confidence wiped out and has missed so much school from the stress.",
         "kind": "family_report"

@@ -15,8 +15,8 @@
     "mention_count": 4,
     "family_count": 3,
     "public_family_count": 3,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 4,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 3,
     "supabase_row_ids": [
       "b6328e71-9545-4d94-b4f1-40c39dfa69e8",
       "f7019c55-c920-4524-a2f4-d8c239e6d46e",
@@ -27,25 +27,26 @@
     "actor_bucket_key": null
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-ava69nrz/New Final Post and Capcut template/export/louis_alvin_luke_duel_jr/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/louis_alvin_luke_duel_jr/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "OK",
-    "state_family_count": 268,
-    "median_financial_loss": 101250,
-    "median_burden_sample_size": 143,
+    "state_family_count": 265,
+    "median_financial_loss": 101500,
+    "median_burden_sample_size": 141,
     "median_months_lost": 16,
-    "pro_se_pct": 39.6,
-    "pro_se_count": 106,
+    "pro_se_pct": 39.2,
+    "pro_se_count": 104,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 268
+    "movement_total": 6908,
+    "total_submissions": 265
   },
-  "movement_total": 7016,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 4,
-    "actor_report_count": 4,
+    "report_count": 3,
+    "actor_report_count": 3,
     "family_count": 3,
     "family_reports": [
       {

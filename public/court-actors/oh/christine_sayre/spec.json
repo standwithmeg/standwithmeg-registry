@@ -13,10 +13,10 @@
     "state": "Ohio",
     "state_abbr": "OH",
     "mention_count": 3,
-    "family_count": 2,
-    "public_family_count": 2,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 3,
+    "family_count": 7,
+    "public_family_count": 7,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 7,
     "supabase_row_ids": [
       "ee40ef06-9447-4847-a97a-61ac56cd9647",
       "46a135ee-2512-48ca-8754-095121ca2261",
@@ -26,26 +26,27 @@
     "actor_bucket_key": null
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-8trzrfg8/New Final Post and Capcut template/export/christine_sayre/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/christine_sayre/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "OH",
-    "state_family_count": 332,
-    "median_financial_loss": 69500,
-    "median_burden_sample_size": 163,
+    "state_family_count": 316,
+    "median_financial_loss": 63000,
+    "median_burden_sample_size": 158,
     "median_months_lost": 18,
-    "pro_se_pct": 50.9,
-    "pro_se_count": 169,
+    "pro_se_pct": 49.1,
+    "pro_se_count": 155,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 332
+    "movement_total": 6908,
+    "total_submissions": 316
   },
-  "movement_total": 6948,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 3,
-    "actor_report_count": 3,
-    "family_count": 2,
+    "report_count": 7,
+    "actor_report_count": 7,
+    "family_count": 7,
     "family_reports": [
       {
         "body": "Family Court is the battlefield of psychological warfare. They are causing lifetime traumas with no accountability or oversight!",

@@ -15,7 +15,7 @@
     "mention_count": 5,
     "family_count": 5,
     "public_family_count": 5,
-    "public_family_count_source": "local_resolver_fallback",
+    "public_family_count_source": "independent_reporters",
     "actor_report_count": 5,
     "supabase_row_ids": [
       "d5ceb605-ce26-4cba-90eb-fb5ef89c6f78",
@@ -34,16 +34,17 @@
   },
   "state_stats": {
     "state_abbr": "CA",
-    "state_family_count": 559,
-    "median_financial_loss": 226500,
-    "median_burden_sample_size": 245,
+    "state_family_count": 551,
+    "median_financial_loss": 222000,
+    "median_burden_sample_size": 241,
     "median_months_lost": 20,
-    "pro_se_pct": 59.6,
-    "pro_se_count": 333,
+    "pro_se_pct": 59.7,
+    "pro_se_count": 329,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 559
+    "movement_total": 6908,
+    "total_submissions": 551
   },
-  "movement_total": 7045,
+  "movement_total": 6908,
   "supabase": {
     "report_count": 5,
     "actor_report_count": 5,
@@ -82,36 +83,40 @@
     ],
     "public_comments": [
       {
-        "comment_text": "She refuses testamony",
+        "comment_text": "This judge is bias and works with the lawyer s in that court house, my brother asked my lawyer do you guys all get together at the bar after work to see who you can screw over? She said I'm to busy for that. So it does happen. Sauceda never took any of my evidences or any of my information. She had her mind set up and went with it. I",
         "author": "Anonymous parent",
-        "source": "court_actors.notes"
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Los Angeles"
       },
       {
         "comment_text": "Judge failed to consider evidence, failed to grant evidentiary hearing. Judge is biased towards opposing council, who is her friend. Denied ex parte without a hearing. Judge ignored evidence and documentation provided by third party professionals including pediatrician, multiple child therapists, and daycare providers.",
         "author": "Anonymous parent",
-        "source": "court_actors.notes"
-      },
-      {
-        "comment_text": "This judge is bias and works with the lawyer s in that court house, my brother asked my lawyer do you guys all get together at the bar after work to see who you can screw over? She said I'm to busy for that. So it does happen. Sauceda never took any of my evidences or any of my information. She had her mind set up and went with it. I",
-        "author": "Anonymous parent",
-        "source": "court_actors.notes"
-      },
-      {
-        "comment_text": "Unfair and bias",
-        "author": "Anonymous parent",
-        "source": "court_actors.notes"
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Whittier Courthouse, Los Angeles County"
       },
       {
         "comment_text": "Ignored evidence, biased.",
         "author": "Anonymous parent",
-        "source": "court_actors.notes"
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Saucedo"
+      },
+      {
+        "comment_text": "She refuses testamony",
+        "author": "Anonymous parent",
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Whittier"
+      },
+      {
+        "comment_text": "Unfair and bias",
+        "author": "Anonymous parent",
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Whittier ca"
       }
     ]
   },
   "export_dir": "New Final Post and Capcut template/export/a_veronica_sauceda",
   "unresolved": [
-    "public_family_count_api: no actors returned for state='CA'",
-    "pdf_public_actor: no 'A. Beronica Sauceda' in cache for CA"
+    "public_family_count_api: no actors returned for state='CA'"
   ],
   "guardrails": {
     "voice": "families reported / submitted / alleged — never 'this person did X'",
@@ -131,7 +136,7 @@
   "render": {
     "selected_quotes": [
       {
-        "body": "She refuses testamony",
+        "body": "This judge is bias and works with the lawyer s in that court house, my brother asked my lawyer do you guys all get together at the bar after work to see who you can screw over? She said I'm to busy for that. So it does happen. Sauceda never took any of my evidences or any of my information. She had her mind set up and went with it. I",
         "kind": "comment"
       },
       {
@@ -139,11 +144,11 @@
         "kind": "comment"
       },
       {
-        "body": "This judge is bias and works with the lawyer s in that court house, my brother asked my lawyer do you guys all get together at the bar after work to see who you can screw over? She said I'm to busy for that. So it does happen. Sauceda never took any of my evidences or any of my information. She had her mind set up and went with it. I",
+        "body": "Ignored evidence, biased.",
         "kind": "comment"
       },
       {
-        "body": "Ignored evidence, biased.",
+        "body": "She refuses testamony",
         "kind": "comment"
       },
       {

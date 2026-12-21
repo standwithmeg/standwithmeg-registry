@@ -13,9 +13,9 @@
     "state": "TN",
     "state_abbr": "TN",
     "mention_count": 3,
-    "family_count": 2,
-    "public_family_count": 2,
-    "public_family_count_source": "local_resolver_fallback",
+    "family_count": 3,
+    "public_family_count": 3,
+    "public_family_count_source": "independent_reporters",
     "actor_report_count": 3,
     "supabase_row_ids": [
       "ab4864f4-049e-4fee-a673-1d0761984ada",
@@ -32,20 +32,21 @@
   },
   "state_stats": {
     "state_abbr": "TN",
-    "state_family_count": 166,
+    "state_family_count": 163,
     "median_financial_loss": 86750,
     "median_burden_sample_size": 67,
     "median_months_lost": 16,
-    "pro_se_pct": 40.4,
-    "pro_se_count": 67,
+    "pro_se_pct": 40.5,
+    "pro_se_count": 66,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 166
+    "movement_total": 6908,
+    "total_submissions": 163
   },
-  "movement_total": 7045,
+  "movement_total": 6908,
   "supabase": {
     "report_count": 3,
     "actor_report_count": 3,
-    "family_count": 2,
+    "family_count": 3,
     "family_reports": [
       {
         "body": "Its destroyed my life, my families life my mothers life.. my sons life",

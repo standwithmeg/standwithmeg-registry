@@ -13,10 +13,10 @@
     "state": "IN",
     "state_abbr": "IN",
     "mention_count": 6,
-    "family_count": 6,
-    "public_family_count": 6,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 6,
+    "family_count": 7,
+    "public_family_count": 7,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 7,
     "supabase_row_ids": [
       "c1c9934c-7c50-46fa-8680-fe2b2fdb259f",
       "f71101d1-ba73-41d8-89d4-bd26c973d7e7",
@@ -35,20 +35,21 @@
   },
   "state_stats": {
     "state_abbr": "IN",
-    "state_family_count": 217,
+    "state_family_count": 214,
     "median_financial_loss": 77000,
-    "median_burden_sample_size": 106,
+    "median_burden_sample_size": 104,
     "median_months_lost": 19,
-    "pro_se_pct": 50.7,
-    "pro_se_count": 110,
+    "pro_se_pct": 50.9,
+    "pro_se_count": 109,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 217
+    "movement_total": 6908,
+    "total_submissions": 214
   },
-  "movement_total": 7025,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 6,
-    "actor_report_count": 6,
-    "family_count": 6,
+    "report_count": 7,
+    "actor_report_count": 7,
+    "family_count": 7,
     "family_reports": [
       {
         "body": "\"His NPI number is [redacted]. His licenses are: IL License # [redacted] IN License # 20043169A IN License # 39002708A He is under investigation for conspiracy to attempt and commit murders, falsify evaluations, obstruction of justice, tampering with victims, witnesses, and evidence, human and child trafficking, intimidation, harassment, coercion, extortion, engaging in monetary transactions in property derived from specified unlawful activity, violence in aid of racketeering, RICO predicates, substantive RICO and conspiracy, exploitation, state-law murder predicates, healthcare fraud, retaliation, aiding and abetting, federal program fraud, false statements, wire/mail fraud, accessory to the crimes, obstruction of criminal investigations, brokering services using force fraud and coercion, fiduciary breaches His co-conspirators include Jennifer Jostes, George Galanos, Plantz, et al. Any court ordered services will not be run through insurance as the laundering of monetary instruments and engaging in monetary transactions in property derived from specified unlawful activity, in the thousands, between 2,000 and 10,000, in one instance, would not be transferred into his accounts. The reviews are monitored and flagged, through Internet Service Providers, which throttle and monitor the heartbeat of the communities and any usage. The contracts written by the legal network which support the ISPs, communities and surveillance services facilitate in preventing, distorting and resisting the timely reporting of the public record and reviews of public corruption and racketeering for profit. \"",

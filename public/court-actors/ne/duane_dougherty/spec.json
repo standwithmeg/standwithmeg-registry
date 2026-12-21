@@ -13,10 +13,10 @@
     "state": "NE",
     "state_abbr": "NE",
     "mention_count": 2,
-    "family_count": 2,
-    "public_family_count": 2,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 2,
+    "family_count": 3,
+    "public_family_count": 3,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 3,
     "supabase_row_ids": [
       "865fd736-1c7c-4b67-b81d-dff5c22fd44a",
       "9cd272af-2b82-4fce-8003-18ae450cb134"
@@ -38,13 +38,14 @@
     "pro_se_pct": 46.6,
     "pro_se_count": 27,
     "source": "scripts/pdf/state_stats_for_share.py",
+    "movement_total": 6908,
     "total_submissions": 58
   },
-  "movement_total": 6948,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 2,
-    "actor_report_count": 2,
-    "family_count": 2,
+    "report_count": 3,
+    "actor_report_count": 3,
+    "family_count": 3,
     "family_reports": [
       {
         "body": "The greatest tragedy is that the abuse didn’t end at home—it continued through the system, leaving us trapped in a cycle of harm that the very institutions meant to protect us only deepened. Five years of litigation has left our family with lasting psychological trauma. We have lived in survival mode for so long that fear, uncertainty, and chronic stress became our normal. The financial devastation, emotional scars, and years we lost can never be restored. What began as a custody case changed every part of our lives, and its impact will remain with our family long after the case is over.",

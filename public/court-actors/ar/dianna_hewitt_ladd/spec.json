@@ -13,10 +13,10 @@
     "state": "AR",
     "state_abbr": "AR",
     "mention_count": 3,
-    "family_count": 3,
-    "public_family_count": 3,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 3,
+    "family_count": 4,
+    "public_family_count": 4,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 4,
     "supabase_row_ids": [
       "94f8e238-7a98-4329-ae52-7e61ffb4dffe",
       "aa9b42a2-61d3-46a3-bef4-4cac5c11ace2",
@@ -26,26 +26,27 @@
     "actor_bucket_key": "diana hewit ladd|AR"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-ava69nrz/New Final Post and Capcut template/export/dianna_hewitt_ladd/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/dianna_hewitt_ladd/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "AR",
-    "state_family_count": 107,
-    "median_financial_loss": 107600,
-    "median_burden_sample_size": 46,
+    "state_family_count": 101,
+    "median_financial_loss": 88154,
+    "median_burden_sample_size": 42,
     "median_months_lost": 19,
-    "pro_se_pct": 38.3,
-    "pro_se_count": 41,
+    "pro_se_pct": 35.6,
+    "pro_se_count": 36,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 107
+    "movement_total": 6908,
+    "total_submissions": 101
   },
-  "movement_total": 7016,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 3,
-    "actor_report_count": 3,
-    "family_count": 3,
+    "report_count": 4,
+    "actor_report_count": 4,
+    "family_count": 4,
     "family_reports": [
       {
         "body": "The system cost us two years of my sister’s life and our family can never get that time back. We went to court seeking justice, but the judge refused to hear our case, leaving us feeling powerless and unheard.",

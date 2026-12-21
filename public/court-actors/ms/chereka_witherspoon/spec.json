@@ -13,10 +13,10 @@
     "state": "MS",
     "state_abbr": "MS",
     "mention_count": 1,
-    "family_count": 1,
-    "public_family_count": 0,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 1,
+    "family_count": 3,
+    "public_family_count": 3,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 3,
     "supabase_row_ids": [
       "a51d4802-d012-4eb2-b3c7-2a0a43a4cca9"
     ],
@@ -30,20 +30,21 @@
   },
   "state_stats": {
     "state_abbr": "MS",
-    "state_family_count": 101,
-    "median_financial_loss": 36060,
-    "median_burden_sample_size": 44,
+    "state_family_count": 100,
+    "median_financial_loss": 35120,
+    "median_burden_sample_size": 43,
     "median_months_lost": 16,
-    "pro_se_pct": 38.6,
-    "pro_se_count": 39,
+    "pro_se_pct": 38.0,
+    "pro_se_count": 38,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 101
+    "movement_total": 6908,
+    "total_submissions": 100
   },
-  "movement_total": 6987,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 1,
-    "actor_report_count": 1,
-    "family_count": 1,
+    "report_count": 3,
+    "actor_report_count": 3,
+    "family_count": 3,
     "family_reports": [
       {
         "body": "Child Protection Services are suppose to protect children and if able under circumstances of reportance help in every way to keep families together. Their legal duty is to investigate, listen to children and family and do what they can to keep a family together, reunify, or place children where they are safe and can live a happy, healthy safe life to ensure a beautiful future. Instead this system takes their authority to in fact do the exact opposite. A mother of 4 that was very unprotected as a daughter resulting in being an overprotective mother, I will not let this system take that away from me for an anonymous report, laziness and their authority. I will fight until my kids are home and this systematic agency is broken, like they have done so many families !",
@@ -63,8 +64,7 @@
   },
   "export_dir": "New Final Post and Capcut template/export/chereka_witherspoon",
   "unresolved": [
-    "public_family_count_api: no actors returned for state='MS'",
-    "family_count: lookup and previous spec returned 0 — using report_count=1 as fallback"
+    "public_family_count_api: no actors returned for state='MS'"
   ],
   "guardrails": {
     "voice": "families reported / submitted / alleged — never 'this person did X'",

@@ -13,10 +13,10 @@
     "state": "NE",
     "state_abbr": "NE",
     "mention_count": 3,
-    "family_count": 3,
-    "public_family_count": 3,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 3,
+    "family_count": 5,
+    "public_family_count": 5,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 5,
     "supabase_row_ids": [
       "9a16cf7c-b714-43ab-9413-bb718d72f54c",
       "87d85431-1612-4050-a03e-c80f6deac0f9",
@@ -39,13 +39,14 @@
     "pro_se_pct": 46.6,
     "pro_se_count": 27,
     "source": "scripts/pdf/state_stats_for_share.py",
+    "movement_total": 6908,
     "total_submissions": 58
   },
-  "movement_total": 6948,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 3,
-    "actor_report_count": 3,
-    "family_count": 3,
+    "report_count": 5,
+    "actor_report_count": 5,
+    "family_count": 5,
     "family_reports": [
       {
         "body": "Scotts Bluff County is disgustingly corrupt and you can tell that the attorneys talk to each other without their paid customers. No morals.",

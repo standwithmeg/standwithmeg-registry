@@ -13,10 +13,10 @@
     "state": "Illinois",
     "state_abbr": "IL",
     "mention_count": 6,
-    "family_count": 5,
-    "public_family_count": 5,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 6,
+    "family_count": 9,
+    "public_family_count": 9,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 9,
     "supabase_row_ids": [
       "4d0da49b-00db-4c18-8e70-61056ebc70cd",
       "0e0c96d3-0362-48af-94d4-aaea16869e2b",
@@ -29,26 +29,27 @@
     "actor_bucket_key": null
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-ava69nrz/New Final Post and Capcut template/export/kelly_stephen/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/kelly_stephen/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "IL",
-    "state_family_count": 197,
-    "median_financial_loss": 126875,
-    "median_burden_sample_size": 116,
-    "median_months_lost": 14,
-    "pro_se_pct": 47.7,
-    "pro_se_count": 94,
+    "state_family_count": 191,
+    "median_financial_loss": 126750,
+    "median_burden_sample_size": 113,
+    "median_months_lost": 15,
+    "pro_se_pct": 48.2,
+    "pro_se_count": 92,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 197
+    "movement_total": 6908,
+    "total_submissions": 191
   },
-  "movement_total": 7016,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 6,
-    "actor_report_count": 6,
-    "family_count": 5,
+    "report_count": 9,
+    "actor_report_count": 9,
+    "family_count": 9,
     "family_reports": [
       {
         "body": "The level of stress and anxiety caused by this case has led to extreme uncertainty and has taken a lot of time away from my work and family. I have lost so much trust in attorney's and the system.",

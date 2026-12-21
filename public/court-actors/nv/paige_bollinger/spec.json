@@ -13,17 +13,17 @@
     "state": "NV",
     "state_abbr": "NV",
     "mention_count": 6,
-    "family_count": 3,
-    "public_family_count": 3,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 6,
+    "family_count": 4,
+    "public_family_count": 4,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 4,
     "supabase_row_ids": [
       "f3cfaacd-7b7f-4a18-924e-42f1716af515",
+      "1e502a02-980c-4ce4-90cc-ba5b93582766",
       "fede59f1-bf4c-47a7-be86-ed64e92ba8e9",
       "385ed76b-e03c-419d-9e98-704bcd98255f",
       "a3f2fb4b-c3ec-4ae7-bccb-b93daf5db7c6",
-      "2cece675-0a10-4360-a2c1-766cfd01f949",
-      "1e502a02-980c-4ce4-90cc-ba5b93582766"
+      "2cece675-0a10-4360-a2c1-766cfd01f949"
     ],
     "actor_row_id": null,
     "actor_bucket_key": "paige bolinger|NV"
@@ -42,13 +42,14 @@
     "pro_se_pct": 57.9,
     "pro_se_count": 33,
     "source": "scripts/pdf/state_stats_for_share.py",
+    "movement_total": 6908,
     "total_submissions": 57
   },
-  "movement_total": 6976,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 6,
-    "actor_report_count": 6,
-    "family_count": 3,
+    "report_count": 4,
+    "actor_report_count": 4,
+    "family_count": 4,
     "family_reports": [
       {
         "body": "They have created my words nightmare and enabled domestic violence at my kids expense",
@@ -79,45 +80,26 @@
       {
         "comment_text": "She has allowed my daughters predator reunification with her. (He molested her at age 2 and raped his older daughter a year later. Now has to register as a aex offender) she has ignored evidence that shows the cps allegations made against me were either flat out lies or extremely exaggerated. She also allowed the removal of my child from my custody across state lines and has not made any progress in loving my daughter closer to me for visits. Im now in Texas and am awaiting that here instead of in california. There has been massive communications between the hospital (reno behavioral health) that reported me because I didnt have health insurance for my daughter in nevada and the washoe County courts. This is retaliation because I reported this hospital to authorities for their discrimination of my daughter and I She has upheld perjury from the case worker in my case and ignored extenuating circumstances for my case like the fact that im disabled and and crippled. Still working. And have provided ample medical care for my daughter her entire life.",
         "author": "Anonymous parent",
-        "source": "court_actor_comment_merges",
-        "row_id": "f3cfaacd-7b7f-4a18-924e-42f1716af515"
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Washoe"
       },
       {
-        "comment_text": "She has allowed my daughters predator reunification with her. (He molested her at age 2 and raped his older daughter a year later. Now has to register as a aex offender) she has ignored evidence that shows the cps allegations made against me were either flat out lies or extremely exaggerated. She also allowed the removal of my child from my custody across state lines and has not made any progress in loving my daughter closer to me for visits. Im now in Texas and am awaiting that here instead of in california. There has been massive communications between the hospital (reno behavioral health) that reported me because I didnt have health insurance for my daughter in nevada and the washoe County courts. This is retaliation because I reported this hospital to authorities for their discrimination of my daughter and I",
+        "comment_text": "Made custody and case decisions despite unresolved disputes regarding evidence and due process concerns.\" Ignored evidence",
         "author": "Anonymous parent",
-        "source": "court_actors.notes"
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Washoe"
       },
       {
         "comment_text": "Ignored all court filings relied solely on CPs’ word",
         "author": "Anonymous parent",
-        "source": "court_actors.notes"
-      },
-      {
-        "comment_text": "Solely relied on CPs testimony. Ignore all filings",
-        "author": "Anonymous parent",
-        "source": "court_actors.notes"
-      },
-      {
-        "comment_text": "Made custody and case decisions despite unresolved disputes regarding evidence and due process concerns.\"",
-        "author": "Anonymous parent",
-        "source": "court_actors.notes"
-      },
-      {
-        "comment_text": "She has upheld perjury from the case worker in my case and ignored extenuating circumstances for my case like the fact that im disabled and and crippled. Still working. And have provided ample medical care for my daughter her entire life.",
-        "author": "Anonymous parent",
-        "source": "court_actors.notes"
-      },
-      {
-        "comment_text": "Ignored evidence",
-        "author": "Anonymous parent",
-        "source": "court_actors.notes"
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Washoe"
       }
     ]
   },
   "export_dir": "New Final Post and Capcut template/export/paige_bollinger",
   "unresolved": [
-    "public_family_count_api: no actors returned for state='NV'",
-    "pdf_public_actor: no 'Paige Bollinger' in cache for NV"
+    "public_family_count_api: no actors returned for state='NV'"
   ],
   "guardrails": {
     "voice": "families reported / submitted / alleged — never 'this person did X'",
@@ -137,23 +119,11 @@
   "render": {
     "selected_quotes": [
       {
+        "body": "Made custody and case decisions despite unresolved disputes regarding evidence and due process concerns.\" Ignored evidence",
+        "kind": "comment"
+      },
+      {
         "body": "Ignored all court filings relied solely on CPs’ word",
-        "kind": "comment"
-      },
-      {
-        "body": "Solely relied on CPs testimony. Ignore all filings",
-        "kind": "comment"
-      },
-      {
-        "body": "Made custody and case decisions despite unresolved disputes regarding evidence and due process concerns.\"",
-        "kind": "comment"
-      },
-      {
-        "body": "She has upheld perjury from the case worker in my case and ignored extenuating circumstances for my case like the fact that im disabled and and crippled. Still working. And have provided ample medical care for my daughter her entire life.",
-        "kind": "comment"
-      },
-      {
-        "body": "Ignored evidence",
         "kind": "comment"
       },
       {

@@ -13,10 +13,10 @@
     "state": "North Carolina",
     "state_abbr": "NC",
     "mention_count": 5,
-    "family_count": 3,
-    "public_family_count": 3,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 5,
+    "family_count": 4,
+    "public_family_count": 4,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 4,
     "supabase_row_ids": [
       "32241f53-8779-414c-93f6-c5b62e487208",
       "31581dd3-6e04-4687-8448-e67b3c3f2f43",
@@ -28,26 +28,27 @@
     "actor_bucket_key": null
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-x28ch1xi/New Final Post and Capcut template/export/elizabeth_heath/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/elizabeth_heath/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "NC",
-    "state_family_count": 241,
+    "state_family_count": 237,
     "median_financial_loss": 140750,
-    "median_burden_sample_size": 78,
+    "median_burden_sample_size": 76,
     "median_months_lost": 18,
-    "pro_se_pct": 48.5,
-    "pro_se_count": 117,
+    "pro_se_pct": 47.7,
+    "pro_se_count": 113,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 241
+    "movement_total": 6908,
+    "total_submissions": 237
   },
-  "movement_total": 7037,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 5,
-    "actor_report_count": 5,
-    "family_count": 3,
+    "report_count": 4,
+    "actor_report_count": 4,
+    "family_count": 4,
     "family_reports": [
       {
         "body": "It destroyed me emotionally and psychologically. It destroyed the innocence of three little girls. It took them away from their families, their friends, their schools and their two brothers. Their grandfather had a stroke while all this was going on and his last wish was to get those girls home. He died, knowing that his granddaughters were in Foster Care being molested by a 40+ year-old man. It has destroyed my daughter emotionally and made her drug use hundred times worse. It has affected every single person in our family.",

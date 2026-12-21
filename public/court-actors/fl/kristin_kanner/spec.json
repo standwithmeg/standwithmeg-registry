@@ -13,10 +13,10 @@
     "state": "Florida",
     "state_abbr": "FL",
     "mention_count": 9,
-    "family_count": 7,
-    "public_family_count": 7,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 9,
+    "family_count": 8,
+    "public_family_count": 8,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 8,
     "supabase_row_ids": [
       "5ea9a083-5e4c-4238-b41c-9faf6817af07",
       "645918f5-1286-4d8b-906c-d54eb5faaafa",
@@ -32,26 +32,27 @@
     "actor_bucket_key": "kristin kanner|FL"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-e4kkpjuk/New Final Post and Capcut template/export/kristin_kanner/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/kristin_kanner/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "FL",
-    "state_family_count": 371,
-    "median_financial_loss": 174000,
-    "median_burden_sample_size": 162,
+    "state_family_count": 360,
+    "median_financial_loss": 176500,
+    "median_burden_sample_size": 157,
     "median_months_lost": 18,
-    "pro_se_pct": 57.4,
-    "pro_se_count": 213,
+    "pro_se_pct": 56.7,
+    "pro_se_count": 204,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 371
+    "movement_total": 6908,
+    "total_submissions": 360
   },
-  "movement_total": 7045,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 9,
-    "actor_report_count": 9,
-    "family_count": 7,
+    "report_count": 8,
+    "actor_report_count": 8,
+    "family_count": 8,
     "family_reports": [
       {
         "body": "This litigation has had a profound impact on every aspect of my life. Financially, I have incurred substantial attorney’s fees, the ongoing costs of Soberlink monitoring, evaluations, testing, and litigation, all while working as a teacher on a limited income. I have relied on child support to help meet my monthly expenses, and the prospect of now paying child support while also having my parenting time reduced creates a significant financial hardship. More importantly, the greatest loss has not been financial—it has been the loss of time with my son. During what are likely the last two years before he reaches adulthood, my parenting time has been reduced from equal timesharing to one-third of his time. Time with a child cannot be replaced or recovered. Every missed holiday, family dinner, conversation, and ordinary day together is something I will never get back. Throughout this case, I have completed every evaluation requested of me, participated in therapy, submitted to extensive Soberlink monitoring, and ultimately passed the Court-ordered ETG hair test. Although the Court was satisfied enough with those results to terminate Soberlink, I nevertheless lost significant parenting time. That has been emotionally devastating.",

@@ -13,10 +13,10 @@
     "state": "ID",
     "state_abbr": "ID",
     "mention_count": 10,
-    "family_count": 2,
-    "public_family_count": 2,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 10,
+    "family_count": 3,
+    "public_family_count": 3,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 3,
     "supabase_row_ids": [
       "880dfdb3-ab15-4bcb-bbf2-fabffe6cd897",
       "7881fc27-46ee-4bd5-a88d-d2717a40c6e6",
@@ -39,20 +39,21 @@
   },
   "state_stats": {
     "state_abbr": "ID",
-    "state_family_count": 62,
-    "median_financial_loss": 160100,
-    "median_burden_sample_size": 39,
+    "state_family_count": 61,
+    "median_financial_loss": 170250,
+    "median_burden_sample_size": 38,
     "median_months_lost": 18,
-    "pro_se_pct": 46.8,
-    "pro_se_count": 29,
+    "pro_se_pct": 45.9,
+    "pro_se_count": 28,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 62
+    "movement_total": 6908,
+    "total_submissions": 61
   },
-  "movement_total": 7036,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 10,
-    "actor_report_count": 10,
-    "family_count": 2,
+    "report_count": 3,
+    "actor_report_count": 3,
+    "family_count": 3,
     "family_reports": [
       {
         "body": "The family court system has removed a full time father and allows the mother to alienate and abuse both the children and father unlawfully. I once trusted in the judicial system until I got involved and now I truly understand the abuse of authority with no accountability. Treason",

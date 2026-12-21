@@ -13,10 +13,10 @@
     "state": "MS",
     "state_abbr": "MS",
     "mention_count": 5,
-    "family_count": 3,
-    "public_family_count": 3,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 5,
+    "family_count": 15,
+    "public_family_count": 15,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 15,
     "supabase_row_ids": [
       "706732da-cda8-45ba-9f56-66cf3e6c161d",
       "4b8bfa4b-863a-4edc-8f07-35db942addfc",
@@ -34,20 +34,21 @@
   },
   "state_stats": {
     "state_abbr": "MS",
-    "state_family_count": 101,
-    "median_financial_loss": 36060,
-    "median_burden_sample_size": 44,
+    "state_family_count": 100,
+    "median_financial_loss": 35120,
+    "median_burden_sample_size": 43,
     "median_months_lost": 16,
-    "pro_se_pct": 38.6,
-    "pro_se_count": 39,
+    "pro_se_pct": 38.0,
+    "pro_se_count": 38,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 101
+    "movement_total": 6908,
+    "total_submissions": 100
   },
-  "movement_total": 6987,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 5,
-    "actor_report_count": 5,
-    "family_count": 3,
+    "report_count": 15,
+    "actor_report_count": 15,
+    "family_count": 15,
     "family_reports": [
       {
         "body": "Stolen my children’s childhoods. Ripped our family apart. Placed a child permanently with his abusive father. Aided and facilitated abuse and the abuser. Opened my eyes to the real system — it is NOT “broken”.. it’s a well oiled, smooth running.. money making, family breaking machine.",

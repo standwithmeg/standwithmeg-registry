@@ -15,8 +15,8 @@
     "mention_count": 6,
     "family_count": 4,
     "public_family_count": 4,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 6,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 4,
     "supabase_row_ids": [
       "bb723c67-ea2c-4a0b-a9fd-32892167a281",
       "578f6a9d-971e-4ee5-a2b8-caa8ddd137bc",
@@ -35,19 +35,20 @@
   },
   "state_stats": {
     "state_abbr": "NC",
-    "state_family_count": 241,
+    "state_family_count": 237,
     "median_financial_loss": 140750,
-    "median_burden_sample_size": 78,
+    "median_burden_sample_size": 76,
     "median_months_lost": 18,
-    "pro_se_pct": 48.5,
-    "pro_se_count": 117,
+    "pro_se_pct": 47.7,
+    "pro_se_count": 113,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 241
+    "movement_total": 6908,
+    "total_submissions": 237
   },
-  "movement_total": 7037,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 6,
-    "actor_report_count": 6,
+    "report_count": 4,
+    "actor_report_count": 4,
     "family_count": 4,
     "family_reports": [
       {

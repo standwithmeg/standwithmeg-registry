@@ -15,7 +15,7 @@
     "mention_count": 4,
     "family_count": 4,
     "public_family_count": 4,
-    "public_family_count_source": "local_resolver_fallback",
+    "public_family_count_source": "independent_reporters",
     "actor_report_count": 4,
     "supabase_row_ids": [
       "018956c5-35d7-424d-936a-81345399079f",
@@ -27,22 +27,23 @@
     "actor_bucket_key": "john whitbeck|VA"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-nark9ogp/New Final Post and Capcut template/export/john_whitbeck/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/john_whitbeck/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "VA",
-    "state_family_count": 161,
-    "median_financial_loss": 139000,
-    "median_burden_sample_size": 61,
+    "state_family_count": 157,
+    "median_financial_loss": 145325,
+    "median_burden_sample_size": 60,
     "median_months_lost": 24,
-    "pro_se_pct": 64.0,
-    "pro_se_count": 103,
+    "pro_se_pct": 63.7,
+    "pro_se_count": 100,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 161
+    "movement_total": 6908,
+    "total_submissions": 157
   },
-  "movement_total": 7004,
+  "movement_total": 6908,
   "supabase": {
     "report_count": 4,
     "actor_report_count": 4,

@@ -13,10 +13,10 @@
     "state": "OH",
     "state_abbr": "OH",
     "mention_count": 2,
-    "family_count": 2,
-    "public_family_count": 2,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 2,
+    "family_count": 4,
+    "public_family_count": 4,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 4,
     "supabase_row_ids": [
       "eba23b9a-6319-4738-b64f-c676db788349",
       "012a686f-4bba-497f-9f92-b11d2f889bd0"
@@ -31,20 +31,21 @@
   },
   "state_stats": {
     "state_abbr": "OH",
-    "state_family_count": 332,
-    "median_financial_loss": 69500,
-    "median_burden_sample_size": 163,
+    "state_family_count": 316,
+    "median_financial_loss": 63000,
+    "median_burden_sample_size": 158,
     "median_months_lost": 18,
-    "pro_se_pct": 50.9,
-    "pro_se_count": 169,
+    "pro_se_pct": 49.1,
+    "pro_se_count": 155,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 332
+    "movement_total": 6908,
+    "total_submissions": 316
   },
-  "movement_total": 6948,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 2,
-    "actor_report_count": 2,
-    "family_count": 2,
+    "report_count": 4,
+    "actor_report_count": 4,
+    "family_count": 4,
     "family_reports": [
       {
         "body": "Family Court is the battlefield of psychological warfare. They are causing lifetime traumas with no accountability or oversight!",

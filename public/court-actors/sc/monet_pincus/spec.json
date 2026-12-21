@@ -13,10 +13,10 @@
     "state": "South Carolina",
     "state_abbr": "SC",
     "mention_count": 3,
-    "family_count": 3,
-    "public_family_count": 3,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 3,
+    "family_count": 4,
+    "public_family_count": 4,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 4,
     "supabase_row_ids": [
       "4b85ef30-34c1-4261-bf72-cd37afa4f7b6",
       "cff0bdb5-7fe5-4f62-86eb-4eb3c4b289cb",
@@ -26,26 +26,27 @@
     "actor_bucket_key": "monet pincus|SC"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-nark9ogp/New Final Post and Capcut template/export/monet_pincus/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/monet_pincus/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "SC",
-    "state_family_count": 143,
-    "median_financial_loss": 102000,
-    "median_burden_sample_size": 90,
-    "median_months_lost": 18,
-    "pro_se_pct": 54.5,
-    "pro_se_count": 78,
+    "state_family_count": 140,
+    "median_financial_loss": 99000,
+    "median_burden_sample_size": 87,
+    "median_months_lost": 19,
+    "pro_se_pct": 54.3,
+    "pro_se_count": 76,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 143
+    "movement_total": 6908,
+    "total_submissions": 140
   },
-  "movement_total": 7004,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 3,
-    "actor_report_count": 3,
-    "family_count": 3,
+    "report_count": 4,
+    "actor_report_count": 4,
+    "family_count": 4,
     "family_reports": [
       {
         "body": "Went in as a DV victim and mother who raised her 2 kids only to be subjected to half a million dollars to even see my kids. Removed to father who don’t even take of them.",

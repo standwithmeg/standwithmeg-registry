@@ -13,10 +13,10 @@
     "state": "North Carolina",
     "state_abbr": "NC",
     "mention_count": 6,
-    "family_count": 5,
-    "public_family_count": 5,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 6,
+    "family_count": 7,
+    "public_family_count": 7,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 7,
     "supabase_row_ids": [
       "2ee6a5ff-da78-444e-901e-86dde7e1942b",
       "0588437c-7aeb-43a4-a8ef-20b3045d3c29",
@@ -29,26 +29,27 @@
     "actor_bucket_key": null
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-x28ch1xi/New Final Post and Capcut template/export/ward_scott/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/ward_scott/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "NC",
-    "state_family_count": 241,
+    "state_family_count": 237,
     "median_financial_loss": 140750,
-    "median_burden_sample_size": 78,
+    "median_burden_sample_size": 76,
     "median_months_lost": 18,
-    "pro_se_pct": 48.5,
-    "pro_se_count": 117,
+    "pro_se_pct": 47.7,
+    "pro_se_count": 113,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 241
+    "movement_total": 6908,
+    "total_submissions": 237
   },
-  "movement_total": 7037,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 6,
-    "actor_report_count": 6,
-    "family_count": 5,
+    "report_count": 7,
+    "actor_report_count": 7,
+    "family_count": 7,
     "family_reports": [
       {
         "body": "This dark, greedy, ego-driven system has crushed my children's innocence, obviated their ability to trust any adult, removed them from safety, and delivered them into the home of their predator. Instead of protecting my children from a manipulative, coercive, abusive parent, this system has invested its resources into gaslighting my young children and severing them from the only adult who has been brave enough to advocate for them in the face of years of threats and harm.",
@@ -79,34 +80,32 @@
       {
         "comment_text": "Ward exhibited clear bias from the inception of the case; sustained every objection to all my evidence of harm and trauma caused to my children by their father, then told me, \"Looks like you have no evidence of any of this. I find you unbelievable,\" threatened to imprison me if I did not reveal the name of my attorney who advised me to flee this jurisdiction to keep my boys safe, then decided I was lying when I refused to give him the name; violates many of the Rules of Judicial Procedure but threatened to sanction me when I pointed this out; pretended not to understand what a conflict of interest was, and decided that the wisest action to take to determine the existence of a conflict was for *the conflicted person* to make this determination; withheld that he had a conflict of interest due to his former employment with NC's DSS, even after I mentioned numerous times that DSS behaved unethically and perhaps illegally, and that I've been told that DSS is trying to harm me; has a fantastical ego that is a major danger to anyone entering family court in Buncombe County, particularly if you are a woman and your children have suffered abuse caused by a man.",
         "author": "Anonymous parent",
-        "source": "court_actors.notes"
-      },
-      {
-        "comment_text": "Ignored Evidence",
-        "author": "Anonymous parent",
-        "source": "court_actors.notes"
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Buncombe"
       },
       {
         "comment_text": "Terminated my parental rights and they called me to court that morning without notice and I was in class at the local technical College not sure why I wasn't informed on this hearing that I knew NOTHING ABOUT",
         "author": "Anonymous parent",
-        "source": "court_actors.notes"
-      },
-      {
-        "comment_text": "Terminated my parental rights",
-        "author": "Anonymous parent",
-        "source": "court_actors.notes"
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Buncombe"
       },
       {
         "comment_text": "He laughed when he saw an evidence photo of a hole punched in a door by my ex, then looked at my ex and said “you know they make keys, don’t you?”",
         "author": "Anonymous parent",
-        "source": "court_actors.notes"
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": ""
+      },
+      {
+        "comment_text": "Ignored Evidence",
+        "author": "Anonymous parent",
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Buncombe"
       }
     ]
   },
   "export_dir": "New Final Post and Capcut template/export/ward_scott",
   "unresolved": [
-    "public_family_count_api: no actors returned for state='NC'",
-    "pdf_public_actor: no 'Ward Douglas Scott' in cache for NC"
+    "public_family_count_api: no actors returned for state='NC'"
   ],
   "guardrails": {
     "voice": "families reported / submitted / alleged — never 'this person did X'",
@@ -130,19 +129,15 @@
         "kind": "comment"
       },
       {
-        "body": "Ignored Evidence",
-        "kind": "comment"
-      },
-      {
         "body": "Terminated my parental rights and they called me to court that morning without notice and I was in class at the local technical College not sure why I wasn't informed on this hearing that I knew NOTHING ABOUT",
         "kind": "comment"
       },
       {
-        "body": "Terminated my parental rights",
+        "body": "He laughed when he saw an evidence photo of a hole punched in a door by my ex, then looked at my ex and said “you know they make keys, don’t you?”",
         "kind": "comment"
       },
       {
-        "body": "He laughed when he saw an evidence photo of a hole punched in a door by my ex, then looked at my ex and said “you know they make keys, don’t you?”",
+        "body": "Ignored Evidence",
         "kind": "comment"
       },
       {

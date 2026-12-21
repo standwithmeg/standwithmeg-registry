@@ -13,9 +13,9 @@
     "state": "Ohio",
     "state_abbr": "OH",
     "mention_count": 7,
-    "family_count": 6,
-    "public_family_count": 6,
-    "public_family_count_source": "local_resolver_fallback",
+    "family_count": 7,
+    "public_family_count": 7,
+    "public_family_count_source": "independent_reporters",
     "actor_report_count": 7,
     "supabase_row_ids": [
       "2f9858c1-56aa-4d4d-b17e-f87cc2a004c3",
@@ -30,26 +30,27 @@
     "actor_bucket_key": "jenifer storer|OH"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-8trzrfg8/New Final Post and Capcut template/export/jennifer_storer/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/jennifer_storer/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "OH",
-    "state_family_count": 332,
-    "median_financial_loss": 69500,
-    "median_burden_sample_size": 163,
+    "state_family_count": 316,
+    "median_financial_loss": 63000,
+    "median_burden_sample_size": 158,
     "median_months_lost": 18,
-    "pro_se_pct": 50.9,
-    "pro_se_count": 169,
+    "pro_se_pct": 49.1,
+    "pro_se_count": 155,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 332
+    "movement_total": 6908,
+    "total_submissions": 316
   },
-  "movement_total": 6948,
+  "movement_total": 6908,
   "supabase": {
     "report_count": 7,
     "actor_report_count": 7,
-    "family_count": 6,
+    "family_count": 7,
     "family_reports": [
       {
         "body": "I am the alienated parent, this has caused me to have PTSD and the total loss of custody, my parenting time and my parental rights now my daughter is an adult. The damage is already done but I have been through unimaginable stress and loss grieving my daughter that is still alive because of the lies and decisions of someone else. I missed out on so much of my daughter's life, memories and her graduation from high school that I can never replace or get back because of this system that chose to turn their back on me as a loving mother.",
@@ -102,12 +103,6 @@
         "court_or_county": "Highland county Ohio"
       },
       {
-        "comment_text": "The first caseworker Get the hospital to discharge me because I won’t speak to her without a Lawyer present she lies in comes back rooms and just then she gets double six but I got the hospital record saying a totally completely different story where she called and had the rule six when she got there before speaking to us",
-        "author": "Anonymous parent",
-        "source": "scripts/pdf/lib_supabase_rows.py",
-        "court_or_county": "Highland county"
-      },
-      {
         "comment_text": "Obtained a rule 6 based on false information and filed a false complaint. Was in a relationship and living with the assistant prosecutor that was on the case.",
         "author": "Anonymous parent",
         "source": "scripts/pdf/lib_supabase_rows.py",
@@ -157,10 +152,6 @@
         "kind": "comment"
       },
       {
-        "body": "The first caseworker Get the hospital to discharge me because I won’t speak to her without a Lawyer present she lies in comes back rooms and just then she gets double six but I got the hospital record saying a totally completely different story where she called and had the rule six when she got there before speaking to us",
-        "kind": "comment"
-      },
-      {
         "body": "Obtained a rule 6 based on false information and filed a false complaint. Was in a relationship and living with the assistant prosecutor that was on the case.",
         "kind": "comment"
       },
@@ -193,7 +184,7 @@
         "kind": "family_report"
       }
     ],
-    "quote_page_count": 9
+    "quote_page_count": 8
   },
   "cta": "STANDWITHMEG.COM ↗"
 }

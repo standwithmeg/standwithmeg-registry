@@ -15,7 +15,7 @@
     "mention_count": 5,
     "family_count": 5,
     "public_family_count": 5,
-    "public_family_count_source": "local_resolver_fallback",
+    "public_family_count_source": "independent_reporters",
     "actor_report_count": 5,
     "supabase_row_ids": [
       "aa6cd0e4-4c5d-45f1-8a3e-4d2be3939d38",
@@ -34,16 +34,17 @@
   },
   "state_stats": {
     "state_abbr": "KS",
-    "state_family_count": 304,
-    "median_financial_loss": 98800,
-    "median_burden_sample_size": 155,
-    "median_months_lost": 20,
-    "pro_se_pct": 48.0,
-    "pro_se_count": 146,
+    "state_family_count": 293,
+    "median_financial_loss": 97205,
+    "median_burden_sample_size": 146,
+    "median_months_lost": 19,
+    "pro_se_pct": 48.1,
+    "pro_se_count": 141,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 304
+    "movement_total": 6908,
+    "total_submissions": 293
   },
-  "movement_total": 7037,
+  "movement_total": 6908,
   "supabase": {
     "report_count": 5,
     "actor_report_count": 5,
@@ -64,21 +65,22 @@
     ],
     "public_comments": [
       {
-        "comment_text": "Actually told the court abuser was \"healed\" after only 3 visits. She's now locked in with a unethical court actor group that runs off Medicaid fraud",
-        "author": "Anonymous parent",
-        "source": "court_actors.notes"
-      },
-      {
         "comment_text": "She believed mothers boohoo stories and did not believe the childrens accusations against mother, even though CINC court took children from mother. She advocated for their mother not the children.",
         "author": "Anonymous parent",
-        "source": "court_actors.notes"
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Johnson"
+      },
+      {
+        "comment_text": "Actually told the court abuser was \"healed\" after only 3 visits. She's now locked in with a unethical court actor group that runs off Medicaid fraud",
+        "author": "Anonymous parent",
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Johnson county"
       }
     ]
   },
   "export_dir": "New Final Post and Capcut template/export/niesha_miser",
   "unresolved": [
-    "public_family_count_api: no actors returned for state='KS'",
-    "pdf_public_actor: no 'Neisha Mizer' in cache for KS"
+    "public_family_count_api: no actors returned for state='KS'"
   ],
   "guardrails": {
     "voice": "families reported / submitted / alleged — never 'this person did X'",
@@ -98,11 +100,11 @@
   "render": {
     "selected_quotes": [
       {
-        "body": "Actually told the court abuser was \"healed\" after only 3 visits. She's now locked in with a unethical court actor group that runs off Medicaid fraud",
+        "body": "She believed mothers boohoo stories and did not believe the childrens accusations against mother, even though CINC court took children from mother. She advocated for their mother not the children.",
         "kind": "comment"
       },
       {
-        "body": "She believed mothers boohoo stories and did not believe the childrens accusations against mother, even though CINC court took children from mother. She advocated for their mother not the children.",
+        "body": "Actually told the court abuser was \"healed\" after only 3 visits. She's now locked in with a unethical court actor group that runs off Medicaid fraud",
         "kind": "comment"
       },
       {

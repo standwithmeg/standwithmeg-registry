@@ -15,8 +15,8 @@
     "mention_count": 4,
     "family_count": 3,
     "public_family_count": 3,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 4,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 3,
     "supabase_row_ids": [
       "3530d98e-bba4-4670-9222-aee137be4994",
       "cedaaf31-adab-424b-b256-d0d2dacd15ed",
@@ -40,12 +40,13 @@
     "pro_se_pct": 57.1,
     "pro_se_count": 60,
     "source": "scripts/pdf/state_stats_for_share.py",
+    "movement_total": 6908,
     "total_submissions": 105
   },
-  "movement_total": 7022,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 4,
-    "actor_report_count": 4,
+    "report_count": 3,
+    "actor_report_count": 3,
     "family_count": 3,
     "family_reports": [
       {

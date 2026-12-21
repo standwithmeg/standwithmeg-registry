@@ -12,14 +12,13 @@
     "court_or_county": "Jackson/Shawnee",
     "state": "Kansas",
     "state_abbr": "KS",
-    "mention_count": 5,
+    "mention_count": 4,
     "family_count": 4,
     "public_family_count": 4,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 5,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 4,
     "supabase_row_ids": [
       "ebeab8d9-5215-49a8-a32b-7ebaecdbc270",
-      "16d6ca21-6b8c-44be-bb51-0986f5fdd75a",
       "f9dbb0fd-b118-490f-a679-a1a3af50763d",
       "21509c38-3f8e-43e8-a723-8bae6de9c7ab",
       "53165e86-7c18-42e2-873f-d88905075046"
@@ -28,33 +27,28 @@
     "actor_bucket_key": "alison hibler|KS"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-x28ch1xi/New Final Post and Capcut template/export/alison_hibler/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/alison_hibler/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "KS",
-    "state_family_count": 304,
-    "median_financial_loss": 98800,
-    "median_burden_sample_size": 155,
-    "median_months_lost": 20,
-    "pro_se_pct": 48.0,
-    "pro_se_count": 146,
+    "state_family_count": 293,
+    "median_financial_loss": 97205,
+    "median_burden_sample_size": 146,
+    "median_months_lost": 19,
+    "pro_se_pct": 48.1,
+    "pro_se_count": 141,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 304
+    "movement_total": 6908,
+    "total_submissions": 293
   },
-  "movement_total": 7036,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 5,
-    "actor_report_count": 5,
+    "report_count": 4,
+    "actor_report_count": 4,
     "family_count": 4,
     "family_reports": [
-      {
-        "body": "My custody time was decreased due to lack of investigative efforts by CPS and GAL, resulting in progressive and ongoing psychological and physical harm being inflicted upon my children.",
-        "state": "KS",
-        "county": "Douglas County",
-        "row_id": "442c436a-a305-4de4-b161-b5aaaf7b3f24"
-      },
       {
         "body": "The system has retraumatized me repeatedly, increased my disability symptoms from the extra stress and trauma to the point that I can't work, caused my children to be traumatized from the acts and behaviors of the other party. It has left me bankrupt, put me back in an unsafe situation, with my children experiencing threats of harm from the other party. DV doesn't stop when you leave, the abuser weaponizes the legal system.",
         "state": "KS",
@@ -68,12 +62,6 @@
         "author": "Anonymous parent",
         "source": "scripts/pdf/lib_supabase_rows.py",
         "court_or_county": ""
-      },
-      {
-        "comment_text": "Lacks initiative to end delay tactics. Lacks effective explanatory communication. Truly believe she means well in my case, however is overly busy resulting in borderline neglect of active cases until necessary to respond just prior to approaching court dates.",
-        "author": "Anonymous parent",
-        "source": "scripts/pdf/lib_supabase_rows.py",
-        "court_or_county": "Douglas"
       }
     ]
   },
@@ -103,19 +91,11 @@
         "kind": "comment"
       },
       {
-        "body": "Lacks initiative to end delay tactics. Lacks effective explanatory communication. Truly believe she means well in my case, however is overly busy resulting in borderline neglect of active cases until necessary to respond just prior to approaching court dates.",
-        "kind": "comment"
-      },
-      {
-        "body": "My custody time was decreased due to lack of investigative efforts by CPS and GAL, resulting in progressive and ongoing psychological and physical harm being inflicted upon my children.",
-        "kind": "family_report"
-      },
-      {
         "body": "The system has retraumatized me repeatedly, increased my disability symptoms from the extra stress and trauma to the point that I can't work, caused my children to be traumatized from the acts and behaviors of the other party. It has left me bankrupt, put me back in an unsafe situation, with my children experiencing threats of harm from the other party. DV doesn't stop when you leave, the abuser weaponizes the legal system.",
         "kind": "family_report"
       }
     ],
-    "quote_page_count": 3
+    "quote_page_count": 2
   },
   "cta": "STANDWITHMEG.COM ↗"
 }

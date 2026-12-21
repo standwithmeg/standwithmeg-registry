@@ -13,10 +13,10 @@
     "state": "Alabama",
     "state_abbr": "AL",
     "mention_count": 6,
-    "family_count": 4,
-    "public_family_count": 4,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 6,
+    "family_count": 5,
+    "public_family_count": 5,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 5,
     "supabase_row_ids": [
       "e5e23912-c4c0-4a12-8071-76b5f432ff9d",
       "69cff6ac-86b3-45a4-ac99-1497453baf5d",
@@ -29,26 +29,27 @@
     "actor_bucket_key": "andrew hairston|AL"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-xuswdmb1/New Final Post and Capcut template/export/andrew_hairston/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/andrew_hairston/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "AL",
-    "state_family_count": 196,
-    "median_financial_loss": 51000,
-    "median_burden_sample_size": 87,
+    "state_family_count": 194,
+    "median_financial_loss": 50500,
+    "median_burden_sample_size": 86,
     "median_months_lost": 14,
-    "pro_se_pct": 38.3,
-    "pro_se_count": 75,
+    "pro_se_pct": 37.6,
+    "pro_se_count": 73,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 196
+    "movement_total": 6908,
+    "total_submissions": 194
   },
-  "movement_total": 7029,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 6,
-    "actor_report_count": 6,
-    "family_count": 4,
+    "report_count": 5,
+    "actor_report_count": 5,
+    "family_count": 5,
     "family_reports": [
       {
         "body": "Stolen my children’s childhood Allowed myself and children to live in stalking and abuse Supports domestic violence after divorce and helps abuser continue control . Punishes the abused and supports the abuser . Causes continued cptsd and abuse gives abuser control",

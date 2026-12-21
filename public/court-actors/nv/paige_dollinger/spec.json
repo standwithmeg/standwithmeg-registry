@@ -13,10 +13,10 @@
     "state": "Nevada",
     "state_abbr": "NV",
     "mention_count": 6,
-    "family_count": 3,
-    "public_family_count": 3,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 6,
+    "family_count": 4,
+    "public_family_count": 4,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 4,
     "supabase_row_ids": [
       "385ed76b-e03c-419d-9e98-704bcd98255f",
       "a3f2fb4b-c3ec-4ae7-bccb-b93daf5db7c6",
@@ -29,7 +29,7 @@
     "actor_bucket_key": "paige dollinger|NV"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-4b46v7en/New Final Post and Capcut template/export/paige_dollinger/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/paige_dollinger/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
@@ -42,13 +42,14 @@
     "pro_se_pct": 57.9,
     "pro_se_count": 33,
     "source": "scripts/pdf/state_stats_for_share.py",
+    "movement_total": 6908,
     "total_submissions": 57
   },
-  "movement_total": 6976,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 6,
-    "actor_report_count": 6,
-    "family_count": 3,
+    "report_count": 4,
+    "actor_report_count": 4,
+    "family_count": 4,
     "family_reports": [
       {
         "body": "They have created my words nightmare and enabled domestic violence at my kids expense",

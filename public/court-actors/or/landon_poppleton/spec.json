@@ -13,9 +13,9 @@
     "state": "OR",
     "state_abbr": "OR",
     "mention_count": 7,
-    "family_count": 6,
-    "public_family_count": 6,
-    "public_family_count_source": "local_resolver_fallback",
+    "family_count": 7,
+    "public_family_count": 7,
+    "public_family_count_source": "independent_reporters",
     "actor_report_count": 7,
     "supabase_row_ids": [
       "3d1c5950-c241-4e3e-b6a2-4dee76e7a821",
@@ -30,7 +30,7 @@
     "actor_bucket_key": "landon popleton|OR"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-0g1rbjbj/New Final Post and Capcut template/export/landon_poppleton/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/landon_poppleton/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
@@ -43,13 +43,14 @@
     "pro_se_pct": 55.7,
     "pro_se_count": 49,
     "source": "scripts/pdf/state_stats_for_share.py",
+    "movement_total": 6908,
     "total_submissions": 88
   },
-  "movement_total": 6961,
+  "movement_total": 6908,
   "supabase": {
     "report_count": 7,
     "actor_report_count": 7,
-    "family_count": 6,
+    "family_count": 7,
     "family_reports": [
       {
         "body": "Failed my family.",

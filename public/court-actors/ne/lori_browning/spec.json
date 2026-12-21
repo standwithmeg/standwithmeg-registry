@@ -13,10 +13,10 @@
     "state": "NE",
     "state_abbr": "NE",
     "mention_count": 1,
-    "family_count": 1,
-    "public_family_count": 1,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 1,
+    "family_count": 5,
+    "public_family_count": 5,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 5,
     "supabase_row_ids": [
       "ddfca0c3-0e22-4a01-8f35-ad37c7e0072f"
     ],
@@ -37,13 +37,14 @@
     "pro_se_pct": 46.6,
     "pro_se_count": 27,
     "source": "scripts/pdf/state_stats_for_share.py",
+    "movement_total": 6908,
     "total_submissions": 58
   },
-  "movement_total": 6948,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 1,
-    "actor_report_count": 1,
-    "family_count": 1,
+    "report_count": 5,
+    "actor_report_count": 5,
+    "family_count": 5,
     "family_reports": [
       {
         "body": "After working for DHHS and wanting to be the person to help me make a positive change and then seeing how DHHS tore my family apart, it showed how much people care more about power and being right than what is in the right interest of children. Now as a therapist, I hope it can help others, including my own children someday heal from this trauma.",

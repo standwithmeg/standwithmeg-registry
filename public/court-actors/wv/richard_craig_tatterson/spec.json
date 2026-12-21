@@ -13,10 +13,10 @@
     "state": "WV",
     "state_abbr": "WV",
     "mention_count": 1,
-    "family_count": 1,
-    "public_family_count": 1,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 1,
+    "family_count": 3,
+    "public_family_count": 3,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 3,
     "supabase_row_ids": [
       "c26a1e67-60a8-46f5-aad7-333a61d43d89"
     ],
@@ -30,20 +30,21 @@
   },
   "state_stats": {
     "state_abbr": "WV",
-    "state_family_count": 72,
+    "state_family_count": 71,
     "median_financial_loss": 65000,
     "median_burden_sample_size": 19,
     "median_months_lost": 25,
-    "pro_se_pct": 47.2,
-    "pro_se_count": 34,
+    "pro_se_pct": 46.5,
+    "pro_se_count": 33,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 72
+    "movement_total": 6908,
+    "total_submissions": 71
   },
-  "movement_total": 7037,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 1,
-    "actor_report_count": 1,
-    "family_count": 1,
+    "report_count": 3,
+    "actor_report_count": 3,
+    "family_count": 3,
     "family_reports": [
       {
         "body": "Made-up accusations to gain custudy,many fees such as drug testing,child transport visits,many more",

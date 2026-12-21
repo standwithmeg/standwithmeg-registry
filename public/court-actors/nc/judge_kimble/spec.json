@@ -15,8 +15,8 @@
     "mention_count": 6,
     "family_count": 5,
     "public_family_count": 5,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 6,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 5,
     "supabase_row_ids": [
       "29fbf7cc-c00f-4a06-ade8-735d24c15f4f",
       "2cce2617-a6ae-4475-ae6f-5adf455e530f",
@@ -29,25 +29,26 @@
     "actor_bucket_key": "kimble|NC"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-x28ch1xi/New Final Post and Capcut template/export/judge_kimble/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/judge_kimble/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "NC",
-    "state_family_count": 241,
+    "state_family_count": 237,
     "median_financial_loss": 140750,
-    "median_burden_sample_size": 78,
+    "median_burden_sample_size": 76,
     "median_months_lost": 18,
-    "pro_se_pct": 48.5,
-    "pro_se_count": 117,
+    "pro_se_pct": 47.7,
+    "pro_se_count": 113,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 241
+    "movement_total": 6908,
+    "total_submissions": 237
   },
-  "movement_total": 7037,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 6,
-    "actor_report_count": 6,
+    "report_count": 5,
+    "actor_report_count": 5,
     "family_count": 5,
     "family_reports": [
       {

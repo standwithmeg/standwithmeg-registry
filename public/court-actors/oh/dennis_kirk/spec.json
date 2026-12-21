@@ -13,10 +13,10 @@
     "state": "Ohio",
     "state_abbr": "OH",
     "mention_count": 9,
-    "family_count": 6,
-    "public_family_count": 6,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 9,
+    "family_count": 7,
+    "public_family_count": 7,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 7,
     "supabase_row_ids": [
       "84523aae-6f04-4471-b0c2-f5dcb914fbd7",
       "4f37f144-9a31-42d3-ba17-6662e8dc7da8",
@@ -32,26 +32,27 @@
     "actor_bucket_key": "denis kirk|OH"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-8trzrfg8/New Final Post and Capcut template/export/dennis_kirk/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/dennis_kirk/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "OH",
-    "state_family_count": 332,
-    "median_financial_loss": 69500,
-    "median_burden_sample_size": 163,
+    "state_family_count": 316,
+    "median_financial_loss": 63000,
+    "median_burden_sample_size": 158,
     "median_months_lost": 18,
-    "pro_se_pct": 50.9,
-    "pro_se_count": 169,
+    "pro_se_pct": 49.1,
+    "pro_se_count": 155,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 332
+    "movement_total": 6908,
+    "total_submissions": 316
   },
-  "movement_total": 6948,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 9,
-    "actor_report_count": 9,
-    "family_count": 6,
+    "report_count": 7,
+    "actor_report_count": 7,
+    "family_count": 7,
     "family_reports": [
       {
         "body": "The system ripped my family apart. Broke our unity, our circle, caused major anxiety problems, behavior issues and cost the respect my oldest son had for me. He idolized me and now he doesnt respect me,he has been brainwashed my the system and his father whom they gave full custody to because of this last wrongful accusation. Has cause me so much emotional guilt and pain from not having my children with me,the pain of having your infants taken from your arms is the worst pain a mother can have. My children have separation issues and I have major PTSD even from the door being knocked on. It has destroyed our family.",

@@ -15,7 +15,7 @@
     "mention_count": 3,
     "family_count": 3,
     "public_family_count": 3,
-    "public_family_count_source": "local_resolver_fallback",
+    "public_family_count_source": "independent_reporters",
     "actor_report_count": 3,
     "supabase_row_ids": [
       "eaebcbd8-1f95-4f20-8d26-c7a19b84ebdf",
@@ -32,16 +32,17 @@
   },
   "state_stats": {
     "state_abbr": "NH",
-    "state_family_count": 45,
-    "median_financial_loss": 97850,
-    "median_burden_sample_size": 24,
-    "median_months_lost": 14,
-    "pro_se_pct": 48.9,
-    "pro_se_count": 22,
+    "state_family_count": 43,
+    "median_financial_loss": 102500,
+    "median_burden_sample_size": 23,
+    "median_months_lost": 23,
+    "pro_se_pct": 48.8,
+    "pro_se_count": 21,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 45
+    "movement_total": 6908,
+    "total_submissions": 43
   },
-  "movement_total": 6948,
+  "movement_total": 6908,
   "supabase": {
     "report_count": 3,
     "actor_report_count": 3,

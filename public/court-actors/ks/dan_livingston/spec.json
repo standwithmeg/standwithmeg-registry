@@ -13,10 +13,10 @@
     "state": "Kansas",
     "state_abbr": "KS",
     "mention_count": 3,
-    "family_count": 3,
-    "public_family_count": 3,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 3,
+    "family_count": 5,
+    "public_family_count": 5,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 5,
     "supabase_row_ids": [
       "7cd47d13-ff3b-4b03-ab06-db4eb0e08319",
       "27ae93b4-bd2f-499a-ba0a-35e3bc2296ac",
@@ -26,26 +26,27 @@
     "actor_bucket_key": "dan livingston|KS"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-x28ch1xi/New Final Post and Capcut template/export/dan_livingston/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/dan_livingston/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "KS",
-    "state_family_count": 304,
-    "median_financial_loss": 98800,
-    "median_burden_sample_size": 155,
-    "median_months_lost": 20,
-    "pro_se_pct": 48.0,
-    "pro_se_count": 146,
+    "state_family_count": 293,
+    "median_financial_loss": 97205,
+    "median_burden_sample_size": 146,
+    "median_months_lost": 19,
+    "pro_se_pct": 48.1,
+    "pro_se_count": 141,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 304
+    "movement_total": 6908,
+    "total_submissions": 293
   },
-  "movement_total": 7036,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 3,
-    "actor_report_count": 3,
-    "family_count": 3,
+    "report_count": 5,
+    "actor_report_count": 5,
+    "family_count": 5,
     "family_reports": [
       {
         "body": "Court assigned officials in JoCo are not all fit. There MUST be a way for the very people this system is intended to “benefit” to have feedback of providers. Checks and balances of providers should be visible and traceable. JoCo is very much pro-white man privilege. Men are rewarded for providing a fraction of effort (time and money) compared to the expectation of women. Women are held to such a very different standard. Any emotion is considered to make us unreliable and crazy when really we are so exhausted from the very system not listening and changing judges or changing court assigned officials to the highest paid attorney’s demands. Men are not held accountable in family courts at JoCo. They just aren’t.",

@@ -13,10 +13,10 @@
     "state": "Illinois",
     "state_abbr": "IL",
     "mention_count": 4,
-    "family_count": 4,
-    "public_family_count": 4,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 4,
+    "family_count": 5,
+    "public_family_count": 5,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 5,
     "supabase_row_ids": [
       "3a7c666d-0d5e-4a57-af6e-f2f17c532352",
       "f5e550d1-b5f9-4460-983a-38c00fb7786f",
@@ -27,26 +27,27 @@
     "actor_bucket_key": "carlo colosimo|IL"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-ava69nrz/New Final Post and Capcut template/export/carlo_colosimo/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/carlo_colosimo/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "IL",
-    "state_family_count": 197,
-    "median_financial_loss": 126875,
-    "median_burden_sample_size": 116,
-    "median_months_lost": 14,
-    "pro_se_pct": 47.7,
-    "pro_se_count": 94,
+    "state_family_count": 191,
+    "median_financial_loss": 126750,
+    "median_burden_sample_size": 113,
+    "median_months_lost": 15,
+    "pro_se_pct": 48.2,
+    "pro_se_count": 92,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 197
+    "movement_total": 6908,
+    "total_submissions": 191
   },
-  "movement_total": 7016,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 4,
-    "actor_report_count": 4,
-    "family_count": 4,
+    "report_count": 5,
+    "actor_report_count": 5,
+    "family_count": 5,
     "family_reports": [
       {
         "body": "My daughters grades dropped at school significantky and her self confidence wiped out and has missed so much school from the stress.",
@@ -55,13 +56,7 @@
         "row_id": "7d6b3211-bd26-41f6-a8da-09bbac1b301d"
       }
     ],
-    "public_comments": [
-      {
-        "comment_text": "Denied many motions eithout reviewing my facts. Total bias!",
-        "author": "Anonymous parent",
-        "source": "court_actors.notes"
-      }
-    ]
+    "public_comments": []
   },
   "export_dir": "New Final Post and Capcut template/export/carlo_colosimo",
   "unresolved": [
@@ -84,10 +79,6 @@
   },
   "render": {
     "selected_quotes": [
-      {
-        "body": "Denied many motions eithout reviewing my facts. Total bias!",
-        "kind": "comment"
-      },
       {
         "body": "My daughters grades dropped at school significantky and her self confidence wiped out and has missed so much school from the stress.",
         "kind": "family_report"

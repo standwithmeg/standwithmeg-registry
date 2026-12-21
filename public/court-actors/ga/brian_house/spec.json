@@ -13,10 +13,10 @@
     "state": "GA",
     "state_abbr": "GA",
     "mention_count": 2,
-    "family_count": 2,
-    "public_family_count": 2,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 2,
+    "family_count": 6,
+    "public_family_count": 6,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 6,
     "supabase_row_ids": [
       "979a23e2-9ba0-4154-a0bd-43a8be673efc",
       "12f12bb6-2807-4f17-ac8a-a893a3d52322"
@@ -31,20 +31,21 @@
   },
   "state_stats": {
     "state_abbr": "GA",
-    "state_family_count": 197,
+    "state_family_count": 196,
     "median_financial_loss": 151000,
-    "median_burden_sample_size": 101,
+    "median_burden_sample_size": 99,
     "median_months_lost": 19,
-    "pro_se_pct": 43.1,
+    "pro_se_pct": 43.4,
     "pro_se_count": 85,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 197
+    "movement_total": 6908,
+    "total_submissions": 196
   },
-  "movement_total": 7016,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 2,
-    "actor_report_count": 2,
-    "family_count": 2,
+    "report_count": 6,
+    "actor_report_count": 6,
+    "family_count": 6,
     "family_reports": [
       {
         "body": "Stolen time and moments that can never be replaced",

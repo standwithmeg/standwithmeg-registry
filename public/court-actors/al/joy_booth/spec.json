@@ -9,13 +9,13 @@
     "role": "Judge",
     "court": "Autauga",
     "county": "Autauga",
-    "court_or_county": null,
+    "court_or_county": "Autauga",
     "state": "Alabama",
     "state_abbr": "AL",
     "mention_count": 10,
-    "family_count": 8,
-    "public_family_count": 8,
-    "public_family_count_source": "local_resolver_fallback",
+    "family_count": 10,
+    "public_family_count": 10,
+    "public_family_count_source": "independent_reporters",
     "actor_report_count": 10,
     "supabase_row_ids": [
       "5197bb5e-b1cf-4ee7-b6dd-9f872bc3c8f8",
@@ -33,26 +33,27 @@
     "actor_bucket_key": null
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-xuswdmb1/New Final Post and Capcut template/export/joy_booth/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/joy_booth/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "AL",
-    "state_family_count": 196,
-    "median_financial_loss": 51000,
-    "median_burden_sample_size": 87,
+    "state_family_count": 194,
+    "median_financial_loss": 50500,
+    "median_burden_sample_size": 86,
     "median_months_lost": 14,
-    "pro_se_pct": 38.3,
-    "pro_se_count": 75,
+    "pro_se_pct": 37.6,
+    "pro_se_count": 73,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 196
+    "movement_total": 6908,
+    "total_submissions": 194
   },
-  "movement_total": 7029,
+  "movement_total": 6908,
   "supabase": {
     "report_count": 10,
     "actor_report_count": 10,
-    "family_count": 8,
+    "family_count": 10,
     "family_reports": [
       {
         "body": "Cox",
@@ -93,51 +94,52 @@
     ],
     "public_comments": [
       {
-        "comment_text": "Nothing. Still a judge",
+        "comment_text": "Refused Forensic Interview, Hospital Reports, Police Reports, & Therapy Reports into evidence. No due process. Ex-husband tested positive in court for Methamphetamine & Amphetamines, has 7 current warrents, and was on probation. He got full custody. All my rights have been taken. She refused forensic interview, hospital reports, therapy and psychiatric reports on children into evidence. The opposing party tested positive for Amphetamines & Methamphetamine. Oppsing party was on probation with 6 warrents and got given full custody.",
         "author": "Anonymous parent",
-        "source": "court_actors.notes"
-      },
-      {
-        "comment_text": "Denied rights",
-        "author": "Anonymous parent",
-        "source": "court_actors.notes"
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Autauga"
       },
       {
         "comment_text": "Denied rights. Jailed me for not paying Gal. My ex husband still hasn't paid Gal. Judged me to pay my ex husband's attorney fees. Took my children with no explanation Took my visitation with no hearing. Forced vaccines on my children. Allowed my attorney to quit after 2 years, a month before trial. Denied my right to fair trial. Denied motion to continue for time to get attorney. Etc!",
         "author": "Anonymous parent",
-        "source": "court_actors.notes"
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Autauga"
       },
       {
         "comment_text": "Evidence was presented that showed that my child’s father was threatening to harm both me and my child. She said “this was in the past and is irrelevant.” My child was approximately 9 months old at the time and the threats were made after he was born.",
         "author": "Anonymous parent",
-        "source": "court_actors.notes"
-      },
-      {
-        "comment_text": "Ignored evidence, denied my rights and blocked my attempts to get in front of her with the evidence in question",
-        "author": "Anonymous parent",
-        "source": "court_actors.notes"
-      },
-      {
-        "comment_text": "Completely ignored the constitution, deprived me and my daughter of our rights, no due process. Friends with my ex and his new wife. She’s a horrible judge.",
-        "author": "Anonymous parent",
-        "source": "court_actors.notes"
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Autauga"
       },
       {
         "comment_text": "Failed to uphold requirements of a safety plan. Declined to accept testimony on Mother's behalf. Discussed details of the case to people that were outside of the case and made her judgement without ever seeing the mother.",
         "author": "Anonymous parent",
-        "source": "court_actors.notes"
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Autauga"
       },
       {
-        "comment_text": "Refused Forensic Interview, Hospital Reports, Police Reports, & Therapy Reports into evidence. No due process. Ex-husband tested positive in court for Methamphetamine & Amphetamines, has 7 current warrents, and was on probation. He got full custody. All my rights have been taken.",
+        "comment_text": "Completely ignored the constitution, deprived me and my daughter of our rights, no due process. Friends with my ex and his new wife. She’s a horrible judge.",
         "author": "Anonymous parent",
-        "source": "court_actors.notes"
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Autauga"
+      },
+      {
+        "comment_text": "Ignored evidence, denied my rights and blocked my attempts to get in front of her with the evidence in question",
+        "author": "Anonymous parent",
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Autauga"
+      },
+      {
+        "comment_text": "Nothing. Still a judge",
+        "author": "Anonymous parent",
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Autauga"
       }
     ]
   },
   "export_dir": "New Final Post and Capcut template/export/joy_booth",
   "unresolved": [
-    "public_family_count_api: no actors returned for state='AL'",
-    "pdf_public_actor: no 'Joy Pace Boothe' in cache for AL"
+    "public_family_count_api: no actors returned for state='AL'"
   ],
   "guardrails": {
     "voice": "families reported / submitted / alleged — never 'this person did X'",
@@ -157,11 +159,7 @@
   "render": {
     "selected_quotes": [
       {
-        "body": "Nothing. Still a judge",
-        "kind": "comment"
-      },
-      {
-        "body": "Denied rights",
+        "body": "Refused Forensic Interview, Hospital Reports, Police Reports, & Therapy Reports into evidence. No due process. Ex-husband tested positive in court for Methamphetamine & Amphetamines, has 7 current warrents, and was on probation. He got full custody. All my rights have been taken. She refused forensic interview, hospital reports, therapy and psychiatric reports on children into evidence. The opposing party tested positive for Amphetamines & Methamphetamine. Oppsing party was on probation with 6 warrents and got given full custody.",
         "kind": "comment"
       },
       {
@@ -169,7 +167,7 @@
         "kind": "comment"
       },
       {
-        "body": "Ignored evidence, denied my rights and blocked my attempts to get in front of her with the evidence in question",
+        "body": "Failed to uphold requirements of a safety plan. Declined to accept testimony on Mother's behalf. Discussed details of the case to people that were outside of the case and made her judgement without ever seeing the mother.",
         "kind": "comment"
       },
       {
@@ -177,11 +175,11 @@
         "kind": "comment"
       },
       {
-        "body": "Failed to uphold requirements of a safety plan. Declined to accept testimony on Mother's behalf. Discussed details of the case to people that were outside of the case and made her judgement without ever seeing the mother.",
+        "body": "Ignored evidence, denied my rights and blocked my attempts to get in front of her with the evidence in question",
         "kind": "comment"
       },
       {
-        "body": "Refused Forensic Interview, Hospital Reports, Police Reports, & Therapy Reports into evidence. No due process. Ex-husband tested positive in court for Methamphetamine & Amphetamines, has 7 current warrents, and was on probation. He got full custody. All my rights have been taken.",
+        "body": "Nothing. Still a judge",
         "kind": "comment"
       },
       {
@@ -205,7 +203,7 @@
         "kind": "family_report"
       }
     ],
-    "quote_page_count": 7
+    "quote_page_count": 6
   },
   "cta": "STANDWITHMEG.COM ↗"
 }

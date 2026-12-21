@@ -13,10 +13,10 @@
     "state": "OK",
     "state_abbr": "OK",
     "mention_count": 4,
-    "family_count": 2,
-    "public_family_count": 2,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 4,
+    "family_count": 3,
+    "public_family_count": 3,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 3,
     "supabase_row_ids": [
       "5837884f-e4af-4fd1-bae6-33ab44721c64",
       "d25fedcc-80d5-41ab-b16b-3603bf7596a8",
@@ -33,20 +33,21 @@
   },
   "state_stats": {
     "state_abbr": "OK",
-    "state_family_count": 268,
-    "median_financial_loss": 101250,
-    "median_burden_sample_size": 143,
+    "state_family_count": 265,
+    "median_financial_loss": 101500,
+    "median_burden_sample_size": 141,
     "median_months_lost": 16,
-    "pro_se_pct": 39.6,
-    "pro_se_count": 106,
+    "pro_se_pct": 39.2,
+    "pro_se_count": 104,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 268
+    "movement_total": 6908,
+    "total_submissions": 265
   },
-  "movement_total": 7016,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 4,
-    "actor_report_count": 4,
-    "family_count": 2,
+    "report_count": 3,
+    "actor_report_count": 3,
+    "family_count": 3,
     "family_reports": [
       {
         "body": "Taken my children with zero contact for an entire without due process for 10 months. Exposed my children to mental and physical abuse by guardians.",

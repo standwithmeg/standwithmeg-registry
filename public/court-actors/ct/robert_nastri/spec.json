@@ -15,8 +15,8 @@
     "mention_count": 4,
     "family_count": 3,
     "public_family_count": 3,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 4,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 3,
     "supabase_row_ids": [
       "3385909b-1b83-4dd3-8031-9a6f3539059a",
       "3ce47a41-3760-4d40-808e-f619e3585874",
@@ -27,25 +27,26 @@
     "actor_bucket_key": "robert nastri|CT"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-8trzrfg8/New Final Post and Capcut template/export/robert_nastri/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/robert_nastri/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "CT",
-    "state_family_count": 77,
-    "median_financial_loss": 220000,
-    "median_burden_sample_size": 42,
-    "median_months_lost": 24,
+    "state_family_count": 74,
+    "median_financial_loss": 213250,
+    "median_burden_sample_size": 40,
+    "median_months_lost": 20,
     "pro_se_pct": 66.2,
-    "pro_se_count": 51,
+    "pro_se_count": 49,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 77
+    "movement_total": 6908,
+    "total_submissions": 74
   },
-  "movement_total": 6948,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 4,
-    "actor_report_count": 4,
+    "report_count": 3,
+    "actor_report_count": 3,
     "family_count": 3,
     "family_reports": [
       {

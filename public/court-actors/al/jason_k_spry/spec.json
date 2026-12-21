@@ -13,10 +13,10 @@
     "state": "AL",
     "state_abbr": "AL",
     "mention_count": 1,
-    "family_count": 1,
-    "public_family_count": 1,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 1,
+    "family_count": 6,
+    "public_family_count": 6,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 6,
     "supabase_row_ids": [
       "cc37151e-ae62-49c8-9649-aa77368cc6e5"
     ],
@@ -30,20 +30,21 @@
   },
   "state_stats": {
     "state_abbr": "AL",
-    "state_family_count": 196,
-    "median_financial_loss": 51000,
-    "median_burden_sample_size": 87,
+    "state_family_count": 194,
+    "median_financial_loss": 50500,
+    "median_burden_sample_size": 86,
     "median_months_lost": 14,
-    "pro_se_pct": 38.3,
-    "pro_se_count": 75,
+    "pro_se_pct": 37.6,
+    "pro_se_count": 73,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 196
+    "movement_total": 6908,
+    "total_submissions": 194
   },
-  "movement_total": 7029,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 1,
-    "actor_report_count": 1,
-    "family_count": 1,
+    "report_count": 6,
+    "actor_report_count": 6,
+    "family_count": 6,
     "family_reports": [
       {
         "body": "This system has destroyed my family and our belief in justice, hope, and humanity.",
@@ -52,13 +53,7 @@
         "row_id": "7c9b80e6-3e34-4ff9-805e-c4b7b27b5e8d"
       }
     ],
-    "public_comments": [
-      {
-        "comment_text": "Ignored abuse disclosures, acted as adversary against safe parent, used court resources to collect his fees, ignored kids and their interests, suppressed evidence and abuse disclosures. Accepted bond money from court without process. Files motions without authority, overs for advocacy outside the scope of appointment. Acts line debt collector. Is clearly not neutral and says he doesn’t have to be",
-        "author": "Anonymous parent",
-        "source": "court_actors.notes"
-      }
-    ]
+    "public_comments": []
   },
   "export_dir": "New Final Post and Capcut template/export/jason_k_spry",
   "unresolved": [
@@ -82,15 +77,11 @@
   "render": {
     "selected_quotes": [
       {
-        "body": "Ignored abuse disclosures, acted as adversary against safe parent, used court resources to collect his fees, ignored kids and their interests, suppressed evidence and abuse disclosures. Accepted bond money from court without process. Files motions without authority, overs for advocacy outside the scope of appointment. Acts line debt collector. Is clearly not neutral and says he doesn’t have to be",
-        "kind": "comment"
-      },
-      {
         "body": "This system has destroyed my family and our belief in justice, hope, and humanity.",
         "kind": "family_report"
       }
     ],
-    "quote_page_count": 2
+    "quote_page_count": 1
   },
   "cta": "STANDWITHMEG.COM ↗"
 }

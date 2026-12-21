@@ -15,8 +15,8 @@
     "mention_count": 5,
     "family_count": 4,
     "public_family_count": 4,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 5,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 4,
     "supabase_row_ids": [
       "1c2178a8-8062-4959-8bdc-1ee00b97a300",
       "c1d7c6c8-0edc-4d41-ba8f-b59c3bde641d",
@@ -28,25 +28,26 @@
     "actor_bucket_key": "kim openheimer|GA"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-ava69nrz/New Final Post and Capcut template/export/kim_oppenheimer/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/kim_oppenheimer/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "GA",
-    "state_family_count": 197,
+    "state_family_count": 196,
     "median_financial_loss": 151000,
-    "median_burden_sample_size": 101,
+    "median_burden_sample_size": 99,
     "median_months_lost": 19,
-    "pro_se_pct": 43.1,
+    "pro_se_pct": 43.4,
     "pro_se_count": 85,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 197
+    "movement_total": 6908,
+    "total_submissions": 196
   },
-  "movement_total": 7016,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 5,
-    "actor_report_count": 5,
+    "report_count": 4,
+    "actor_report_count": 4,
     "family_count": 4,
     "family_reports": [
       {

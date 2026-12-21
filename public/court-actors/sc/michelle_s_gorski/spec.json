@@ -13,9 +13,9 @@
     "state": "SC",
     "state_abbr": "SC",
     "mention_count": 6,
-    "family_count": 5,
-    "public_family_count": 5,
-    "public_family_count_source": "local_resolver_fallback",
+    "family_count": 6,
+    "public_family_count": 6,
+    "public_family_count_source": "independent_reporters",
     "actor_report_count": 6,
     "supabase_row_ids": [
       "0b7544c7-6029-4212-846f-622e05399d66",
@@ -29,26 +29,27 @@
     "actor_bucket_key": "michele gorski|SC"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-nark9ogp/New Final Post and Capcut template/export/michelle_s_gorski/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/michelle_s_gorski/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "SC",
-    "state_family_count": 143,
-    "median_financial_loss": 102000,
-    "median_burden_sample_size": 90,
-    "median_months_lost": 18,
-    "pro_se_pct": 54.5,
-    "pro_se_count": 78,
+    "state_family_count": 140,
+    "median_financial_loss": 99000,
+    "median_burden_sample_size": 87,
+    "median_months_lost": 19,
+    "pro_se_pct": 54.3,
+    "pro_se_count": 76,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 143
+    "movement_total": 6908,
+    "total_submissions": 140
   },
-  "movement_total": 7004,
+  "movement_total": 6908,
   "supabase": {
     "report_count": 6,
     "actor_report_count": 6,
-    "family_count": 5,
+    "family_count": 6,
     "family_reports": [
       {
         "body": "Went in as a DV victim and mother who raised her 2 kids only to be subjected to half a million dollars to even see my kids. Removed to father who don’t even take of them.",
@@ -77,36 +78,34 @@
     ],
     "public_comments": [
       {
+        "comment_text": "Husband represented father in his divorce. On recording OC told her to stay in her lane and make me look worse. Didn’t protect my child. Hired as 3rd gal and her husband represented father in previous divorce. Recorded her telling me Brian Dumas said to stay in her lane and make me look worse.",
+        "author": "Anonymous parent",
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Lexington, SC"
+      },
+      {
         "comment_text": "Submitted false information in reports, misquoted others in order to mislead the court, agreed to “make me look bad” I found out from an attorney and billed for obtained medical records, but the doctor’s office confirmed they didn’t charge her?",
         "author": "Anonymous parent",
-        "source": "court_actors.notes"
-      },
-      {
-        "comment_text": "Husband represented father in his divorce. On recording OC told her to stay in her lane and make me look worse. Didn’t protect my child.",
-        "author": "Anonymous parent",
-        "source": "court_actors.notes"
-      },
-      {
-        "comment_text": "Hired as 3rd gal and her husband represented father in previous divorce. Recorded her telling me Brian Dumas said to stay in her lane and make me look worse.",
-        "author": "Anonymous parent",
-        "source": "court_actors.notes"
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Lexington, SC"
       },
       {
         "comment_text": "Primary concern is money not the children she represents or the lifelong devastating effects her report will have on them.",
         "author": "Anonymous parent",
-        "source": "court_actors.notes"
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "RICHLAND"
       },
       {
         "comment_text": "Threatened the children",
         "author": "Anonymous parent",
-        "source": "court_actors.notes"
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "RICHLAND"
       }
     ]
   },
   "export_dir": "New Final Post and Capcut template/export/michelle_s_gorski",
   "unresolved": [
-    "public_family_count_api: no actors returned for state='SC'",
-    "pdf_public_actor: no 'Michelle Smith Gorski' in cache for SC"
+    "public_family_count_api: no actors returned for state='SC'"
   ],
   "guardrails": {
     "voice": "families reported / submitted / alleged — never 'this person did X'",
@@ -126,15 +125,11 @@
   "render": {
     "selected_quotes": [
       {
+        "body": "Husband represented father in his divorce. On recording OC told her to stay in her lane and make me look worse. Didn’t protect my child. Hired as 3rd gal and her husband represented father in previous divorce. Recorded her telling me Brian Dumas said to stay in her lane and make me look worse.",
+        "kind": "comment"
+      },
+      {
         "body": "Submitted false information in reports, misquoted others in order to mislead the court, agreed to “make me look bad” I found out from an attorney and billed for obtained medical records, but the doctor’s office confirmed they didn’t charge her?",
-        "kind": "comment"
-      },
-      {
-        "body": "Husband represented father in his divorce. On recording OC told her to stay in her lane and make me look worse. Didn’t protect my child.",
-        "kind": "comment"
-      },
-      {
-        "body": "Hired as 3rd gal and her husband represented father in previous divorce. Recorded her telling me Brian Dumas said to stay in her lane and make me look worse.",
         "kind": "comment"
       },
       {

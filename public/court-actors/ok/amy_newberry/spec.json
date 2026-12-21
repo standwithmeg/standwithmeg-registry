@@ -13,10 +13,10 @@
     "state": "OK",
     "state_abbr": "OK",
     "mention_count": 4,
-    "family_count": 4,
-    "public_family_count": 4,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 4,
+    "family_count": 9,
+    "public_family_count": 9,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 9,
     "supabase_row_ids": [
       "7a212f28-eee2-44a7-b388-865f7ad874c4",
       "cb12f9e4-14c6-41a9-8f4f-4105d0a19f24",
@@ -27,26 +27,27 @@
     "actor_bucket_key": "amy newbery|OK"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-ava69nrz/New Final Post and Capcut template/export/amy_newberry/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/amy_newberry/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "OK",
-    "state_family_count": 268,
-    "median_financial_loss": 101250,
-    "median_burden_sample_size": 143,
+    "state_family_count": 265,
+    "median_financial_loss": 101500,
+    "median_burden_sample_size": 141,
     "median_months_lost": 16,
-    "pro_se_pct": 39.6,
-    "pro_se_count": 106,
+    "pro_se_pct": 39.2,
+    "pro_se_count": 104,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 268
+    "movement_total": 6908,
+    "total_submissions": 265
   },
-  "movement_total": 7016,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 4,
-    "actor_report_count": 4,
-    "family_count": 4,
+    "report_count": 9,
+    "actor_report_count": 9,
+    "family_count": 9,
     "family_reports": [
       {
         "body": "Corrupt",

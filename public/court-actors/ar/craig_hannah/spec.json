@@ -13,10 +13,10 @@
     "state": "Arkansas",
     "state_abbr": "AR",
     "mention_count": 4,
-    "family_count": 4,
-    "public_family_count": 4,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 4,
+    "family_count": 8,
+    "public_family_count": 8,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 8,
     "supabase_row_ids": [
       "1b0056ce-4435-444e-8a9e-a5fa7495bd22",
       "9ee4a914-6c75-4bd8-816a-667364d43704",
@@ -27,26 +27,27 @@
     "actor_bucket_key": null
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-ava69nrz/New Final Post and Capcut template/export/craig_hannah/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/craig_hannah/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "AR",
-    "state_family_count": 107,
-    "median_financial_loss": 107600,
-    "median_burden_sample_size": 46,
+    "state_family_count": 101,
+    "median_financial_loss": 88154,
+    "median_burden_sample_size": 42,
     "median_months_lost": 19,
-    "pro_se_pct": 38.3,
-    "pro_se_count": 41,
+    "pro_se_pct": 35.6,
+    "pro_se_count": 36,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 107
+    "movement_total": 6908,
+    "total_submissions": 101
   },
-  "movement_total": 7016,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 4,
-    "actor_report_count": 4,
-    "family_count": 4,
+    "report_count": 8,
+    "actor_report_count": 8,
+    "family_count": 8,
     "family_reports": [
       {
         "body": "Kept me alienated for several years from my child, judges and attorneys let my abuser keep the control I was trying to escape with my child. Nobody cared.",

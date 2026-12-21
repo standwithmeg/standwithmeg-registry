@@ -13,10 +13,10 @@
     "state": "Texas",
     "state_abbr": "TX",
     "mention_count": 8,
-    "family_count": 8,
-    "public_family_count": 8,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 8,
+    "family_count": 10,
+    "public_family_count": 10,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 10,
     "supabase_row_ids": [
       "516aac31-93e6-4212-b229-8edc32f26314",
       "4f5d4da0-a282-4a80-943a-b1f9319a94b5",
@@ -31,26 +31,27 @@
     "actor_bucket_key": "karl hays|TX"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-e4kkpjuk/New Final Post and Capcut template/export/karl_hays/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/karl_hays/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "TX",
-    "state_family_count": 385,
-    "median_financial_loss": 125265,
-    "median_burden_sample_size": 183,
+    "state_family_count": 376,
+    "median_financial_loss": 129000,
+    "median_burden_sample_size": 179,
     "median_months_lost": 18,
-    "pro_se_pct": 46.8,
-    "pro_se_count": 180,
+    "pro_se_pct": 46.0,
+    "pro_se_count": 173,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 385
+    "movement_total": 6908,
+    "total_submissions": 376
   },
-  "movement_total": 7045,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 8,
-    "actor_report_count": 8,
-    "family_count": 8,
+    "report_count": 10,
+    "actor_report_count": 10,
+    "family_count": 10,
     "family_reports": [
       {
         "body": "The family judicial system has actively participated in parental abuse and alienation, gone with the money, neglected the needs of my young child, and negatively impacted not just my immediate family, that includes siblings of the child this suit is affecting, but has out-poured into extended family and our community. Irreparable harm has been done to my baby girl’s psychological, physical, mental, and emotional well-being; the court system has allowed physical and mental abuse, emotional neglect, coercion and manipulation, and they do it with a smile on their face, to protect the parent who provides a socio-economic benefit to the lawyers, amicus attorney, GAL, and judge, and neglected to protect the child, as is their DUTY. They should all be behind bars.",

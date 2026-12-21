@@ -13,10 +13,10 @@
     "state": "Michigan",
     "state_abbr": "MI",
     "mention_count": 4,
-    "family_count": 4,
-    "public_family_count": 4,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 4,
+    "family_count": 5,
+    "public_family_count": 5,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 5,
     "supabase_row_ids": [
       "55044c0a-f4f8-43d5-a660-fb62a005e639",
       "f17f3146-f454-46fd-b431-08d683cceee7",
@@ -27,26 +27,27 @@
     "actor_bucket_key": "tasha welch|MI"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-lw3x968d/New Final Post and Capcut template/export/tasha_welch/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/tasha_welch/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "MI",
-    "state_family_count": 203,
-    "median_financial_loss": 104500,
-    "median_burden_sample_size": 87,
+    "state_family_count": 198,
+    "median_financial_loss": 106500,
+    "median_burden_sample_size": 83,
     "median_months_lost": 18,
-    "pro_se_pct": 43.3,
-    "pro_se_count": 88,
+    "pro_se_pct": 42.9,
+    "pro_se_count": 85,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 203
+    "movement_total": 6908,
+    "total_submissions": 198
   },
-  "movement_total": 6987,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 4,
-    "actor_report_count": 4,
-    "family_count": 4,
+    "report_count": 5,
+    "actor_report_count": 5,
+    "family_count": 5,
     "family_reports": [
       {
         "body": "The system has did nothing but ruin my life. Try to take my kid or in the middle of trying to take my kid and some false accusations boom.",

@@ -13,10 +13,10 @@
     "state": "GA",
     "state_abbr": "GA",
     "mention_count": 5,
-    "family_count": 3,
-    "public_family_count": 3,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 5,
+    "family_count": 4,
+    "public_family_count": 4,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 4,
     "supabase_row_ids": [
       "6f603d46-7bbf-4bae-8185-3765544f3e66",
       "8769a8a1-835c-4535-80b8-aaf9aa8a01f8",
@@ -34,20 +34,21 @@
   },
   "state_stats": {
     "state_abbr": "GA",
-    "state_family_count": 197,
+    "state_family_count": 196,
     "median_financial_loss": 151000,
-    "median_burden_sample_size": 101,
+    "median_burden_sample_size": 99,
     "median_months_lost": 19,
-    "pro_se_pct": 43.1,
+    "pro_se_pct": 43.4,
     "pro_se_count": 85,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 197
+    "movement_total": 6908,
+    "total_submissions": 196
   },
-  "movement_total": 7016,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 5,
-    "actor_report_count": 5,
-    "family_count": 3,
+    "report_count": 4,
+    "actor_report_count": 4,
+    "family_count": 4,
     "family_reports": [
       {
         "body": "Forever altered my disabled child’s life by denying her care due to false allegations with no evidence",

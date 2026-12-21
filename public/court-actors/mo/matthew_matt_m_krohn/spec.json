@@ -13,10 +13,10 @@
     "state": "MO",
     "state_abbr": "MO",
     "mention_count": 1,
-    "family_count": 1,
-    "public_family_count": 1,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 1,
+    "family_count": 4,
+    "public_family_count": 4,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 4,
     "supabase_row_ids": [
       "a3b3021d-f04d-498f-bf13-47dea9da4769"
     ],
@@ -30,20 +30,21 @@
   },
   "state_stats": {
     "state_abbr": "MO",
-    "state_family_count": 345,
-    "median_financial_loss": 66325,
-    "median_burden_sample_size": 170,
+    "state_family_count": 339,
+    "median_financial_loss": 70400,
+    "median_burden_sample_size": 167,
     "median_months_lost": 21,
-    "pro_se_pct": 48.4,
-    "pro_se_count": 167,
+    "pro_se_pct": 49.0,
+    "pro_se_count": 166,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 345
+    "movement_total": 6908,
+    "total_submissions": 339
   },
-  "movement_total": 7045,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 1,
-    "actor_report_count": 1,
-    "family_count": 1,
+    "report_count": 4,
+    "actor_report_count": 4,
+    "family_count": 4,
     "family_reports": [
       {
         "body": "This system has isolated, an alienated, a daughter and a mother from having a relationship when I could’ve died from cancer, they allowed a father to kidnap a child from her home state and for me and her brother and sister and take her to another state to be held like a prisoner while they made profits off of my daughter, put her on medication and kept her away from me for four years I still haven’t talked to her or seen her since September 9 of 2024. I got one visit after the custody order was issued because he’s on drugs. He refuses to let me see my child and I filed the contempt in the state of Iowa, and they still keep denying my contempt and are not allowing me to see my child. This is ruined my family, my life they’ve harassed me they’ve hacked into my phones. They drove me out of the state of Iowa and now I live in a different state because I could no longer live there anymore after all of this psychological warfare.",
@@ -52,14 +53,7 @@
         "row_id": "2cc2193b-4aaf-4ce0-859d-98aeae2cdfa7"
       }
     ],
-    "public_comments": [
-      {
-        "comment_text": "This judge was a judge that was rotated into our case in April 20 23 after Thomas Alley died- I file motion to judge Crohn’s office before our court date on April 19 and ask for a dismissal of the court case due to judicial conflicts and the fact that I was in the process of having the CPS worker investigated they denied all of my motions when I got to court they swapped out judge krohn for horvack! Everybody else at court that was supposed to have Judge Crown had him that day, but I was the only one that got switched out with Judge Horbeck because I reported the worker and they were pissed at me so the juvenile officer swap the judge!",
-        "author": "Anonymous parent",
-        "source": "scripts/pdf/lib_supabase_rows.py",
-        "court_or_county": "Mercer county judge"
-      }
-    ]
+    "public_comments": []
   },
   "export_dir": "New Final Post and Capcut template/export/matthew_matt_m_krohn",
   "unresolved": [
@@ -83,15 +77,11 @@
   "render": {
     "selected_quotes": [
       {
-        "body": "This judge was a judge that was rotated into our case in April 20 23 after Thomas Alley died- I file motion to judge Crohn’s office before our court date on April 19 and ask for a dismissal of the court case due to judicial conflicts and the fact that I was in the process of having the CPS worker investigated they denied all of my motions when I got to court they swapped out judge krohn for horvack! Everybody else at court that was supposed to have Judge Crown had him that day, but I was the only one that got switched out with Judge Horbeck because I reported the worker and they were pissed at me so the juvenile officer swap the judge!",
-        "kind": "comment"
-      },
-      {
         "body": "This system has isolated, an alienated, a daughter and a mother from having a relationship when I could’ve died from cancer, they allowed a father to kidnap a child from her home state and for me and her brother and sister and take her to another state to be held like a prisoner while they made profits off of my daughter, put her on medication and kept her away from me for four years I still haven’t talked to her or seen her since September 9 of 2024. I got one visit after the custody order was issued because he’s on drugs. He refuses to let me see my child and I filed the contempt in the state of Iowa, and they still keep denying my contempt and are not allowing me to see my child. This is ruined my family, my life they’ve harassed me they’ve hacked into my phones. They drove me out of the state of Iowa and now I live in a different state because I could no longer live there anymore after all of this psychological warfare.",
         "kind": "family_report"
       }
     ],
-    "quote_page_count": 4
+    "quote_page_count": 2
   },
   "cta": "STANDWITHMEG.COM ↗"
 }

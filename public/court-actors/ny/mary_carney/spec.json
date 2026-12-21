@@ -13,9 +13,9 @@
     "state": "NY",
     "state_abbr": "NY",
     "mention_count": 3,
-    "family_count": 2,
-    "public_family_count": 2,
-    "public_family_count_source": "local_resolver_fallback",
+    "family_count": 3,
+    "public_family_count": 3,
+    "public_family_count_source": "independent_reporters",
     "actor_report_count": 3,
     "supabase_row_ids": [
       "eeadf078-bc07-4c5c-928b-6059a03f7dcf",
@@ -32,20 +32,21 @@
   },
   "state_stats": {
     "state_abbr": "NY",
-    "state_family_count": 208,
-    "median_financial_loss": 181525,
-    "median_burden_sample_size": 74,
+    "state_family_count": 205,
+    "median_financial_loss": 189175,
+    "median_burden_sample_size": 72,
     "median_months_lost": 18,
-    "pro_se_pct": 39.4,
+    "pro_se_pct": 40.0,
     "pro_se_count": 82,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 208
+    "movement_total": 6908,
+    "total_submissions": 205
   },
-  "movement_total": 7029,
+  "movement_total": 6908,
   "supabase": {
     "report_count": 3,
     "actor_report_count": 3,
-    "family_count": 2,
+    "family_count": 3,
     "family_reports": [
       {
         "body": "This system has caused me to lose time with my children and the only thing keeping me alive is my trust in God because I have to trust in the court.",

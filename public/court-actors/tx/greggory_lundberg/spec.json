@@ -15,8 +15,8 @@
     "mention_count": 9,
     "family_count": 4,
     "public_family_count": 4,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 9,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 4,
     "supabase_row_ids": [
       "1788d09c-4233-4f90-9deb-30b0152e1426",
       "c4d63dd1-e5e2-4020-93d4-b3a6a54d507b",
@@ -32,25 +32,26 @@
     "actor_bucket_key": "greggory lundberg|TX"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-e4kkpjuk/New Final Post and Capcut template/export/greggory_lundberg/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/greggory_lundberg/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "TX",
-    "state_family_count": 385,
-    "median_financial_loss": 125265,
-    "median_burden_sample_size": 183,
+    "state_family_count": 376,
+    "median_financial_loss": 129000,
+    "median_burden_sample_size": 179,
     "median_months_lost": 18,
-    "pro_se_pct": 46.8,
-    "pro_se_count": 180,
+    "pro_se_pct": 46.0,
+    "pro_se_count": 173,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 385
+    "movement_total": 6908,
+    "total_submissions": 376
   },
-  "movement_total": 7045,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 9,
-    "actor_report_count": 9,
+    "report_count": 4,
+    "actor_report_count": 4,
     "family_count": 4,
     "family_reports": [
       {
@@ -86,46 +87,34 @@
     ],
     "public_comments": [
       {
+        "comment_text": "He took on a case that his father was over. We had no idea that this was not Legal. He refuse and my opinion to object to things that he needed to object to he refuse to play a short video showing that the black eye was on the four year-old as he’s running over to my vehicle at the child exchange that was the first child exchange in six weeks where the children had been with the father solely. The children were taken to the emergency room and when child protective services failed to make contact within 24 hours, Cook Children’s sent us to the Arlington Texas police station because that’s where the father was living and the abuse happened in the father‘s care. This attorney was told to subpoena. The records from Cook Children’s actually told me that he had subpoena the records from Cook Children’s. He also told us that he subpoenaed the records from total compliance Network, which was the hair follicle drug test that. Edited by Loren Hobbs of step one Waxahachie and she testified on the stand that she edited the drug test results. A 10 panel haired follicle drug test result was turned into a nine panel hair, follicle drug test result and she’s trying to say because she’s a forensic certified laboratory that she can edit those drug test results that she did not perform and that the panel that is missing is covered in the other nine panels. No, it’s not the panel that’s missing are the street drugs which there are no prescriptions available for and the judge just accepts her testimony and the attorney accepts her testimony and the attorney just ignores this and he has told us he subpoenaed these records and not those records were never subpoenaed. He fired himself after our daughter and I both called him and said that we got the records from Cook Children’s Medical Center because after they heard that the children were sent back with the father and no hearing was held they unsealed the records for the the mother only to come and get a copy so that she could present them to the court, but both judge Lundberg and Judge Wallace have ignored all evidence and testimony of child abuse Greg Lundberg has not objected to witnesses who are not professional witnesses. Greg Lundberg has not objected to testimony that should not be allowed in court he’s allowing police officers to testify as psychological experts and when my daughter‘s home was force broken into and a human tooth was left in her kitchen and the father did get a full set of false teeth. That tooth was turned over to the Midlothian police Department, who has yet to tell us anything about it or to identify it and it’s been over a year since they’ve had it. I think a DNA result can happen within a year’s time I have recordings of phone calls with the chief of police with police officers, I mean, laughing at us when we’re trying to report violations by the father they don’t care one bit what they do care about is being outed publicly",
+        "author": "Anonymous parent",
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Ellis county Texas"
+      },
+      {
         "comment_text": "Took on my case after his son the asociate judge Kenneth Lundberg signed a TRO taking my kids away. Fired himself when I got a notarized affidavit from a witness who’d testify to false allegations about me and requested sealed medical records for child abuse",
         "author": "Anonymous parent",
-        "source": "court_actors.notes"
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "378th judicial district court Ellis county"
       },
       {
         "comment_text": "Discouraged me from seeking enforcement and contempt for court order violations by my ex. He also discouraged me from seeking a therapist who'd be willing to testify in court about the effects of my exes behavior on my child's mental health.",
         "author": "Anonymous parent",
-        "source": "court_actors.notes"
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Ellis County"
       },
       {
         "comment_text": "Suborned perjury, made multiple misrepresentations, conspired with judge, committed so many crimes against me as far as his legal obligations as an attorney",
         "author": "Anonymous parent",
-        "source": "court_actors.notes"
-      },
-      {
-        "comment_text": "Signed emergency removal order without evidence or any actual immediate danger",
-        "author": "Anonymous parent",
-        "source": "court_actors.notes"
-      },
-      {
-        "comment_text": "Signed a TRO taking all my rights away without a hearing.",
-        "author": "Anonymous parent",
-        "source": "court_actors.notes"
-      },
-      {
-        "comment_text": "He took on a case that his father was over. We had no idea that this was not Legal. He refuse and my opinion to object to things that he needed to object to he refuse to play a short video showing that the black eye was on the four year-old as he’s running over to my vehicle at the child exchange that was the first child exchange in six weeks where the children had been with the father solely. The children were taken to the emergency room and when child protective services failed to make contact within 24 hours, Cook Children’s sent us to the Arlington Texas police station because that’s where the father was living and the abuse happened in the father‘s care. This attorney was told to subpoena. The records from Cook Children’s actually told me that he had subpoena the records from Cook Children’s. He also told us that he subpoenaed the records from total compliance Network, which was the hair follicle drug test that. Edited by Loren Hobbs of step one Waxahachie and she testified on the stand that she edited the drug test results. A 10 panel haired follicle drug test result was turned into a nine panel hair, follicle drug test result and she’s trying to say because she’s a forensic certified laboratory that she can edit those drug test results that she did not perform and that the panel that is missing is covered in the other nine panels. No, it’s not the panel that’s missing are the street drugs which there are no prescriptions available for and the judge just accepts her testimony and the attorney accepts her testimony and the attorney just ignores this and he has told us he subpoenaed these records and not those records were never subpoenaed. He fired himself after our daughter and I both called him and said that we got the records from Cook Children’s Medical Center because after they heard that the children were sent back with the father and no hearing was held they unsealed the records for the the mother only to come and get a copy so that she could present them to the court, but both judge Lundberg and Judge Wallace have ignored all evidence and testimony of child abuse Greg Lundberg has not objected to witnesses who are not professional witnesses. Greg Lundberg has not objected to testimony that should not be allowed in court he’s allowing police officers to testify as psychological experts and when my daughter‘s home was force broken into and a human tooth was left in her kitchen and the father did get a full set of false teeth. That tooth was turned over to the Midlothian police Department, who has yet to tell us anything about it or to identify it and it’s been over a year since they’ve had it. I think a DNA result can happen within a year’s time I have recordings of phone calls with the chief of police with police officers, I mean, laughing at us when we’re trying to report violations by the father they don’t care one bit what they do care about is being outed publicly",
-        "author": "Anonymous parent",
-        "source": "court_actors.notes"
-      },
-      {
-        "comment_text": "He signed the orders, allowing the father who had an active order of protection against him for the sexual assault and beating of the mother. He went and filed papers after two CPS reports were made against him and his Living girlfriend the first was made by me the grandmother on February 27, 2025 after my daughter sent me a video that she had started recording of a FaceTime call she had with her children where he walks over and picks up their four-year-old son by the wrist and he was a hefty built like a linebacker, and he’s telling him to shut the hell up and carries them off camera while his Living girlfriend is sitting there, and he had told his mother that the Living girlfriend had hit him and he wanted to come home and this was on February 24, 2025 and Cps testified in court that they did absolutely nothing so on March 13, 2025 I had a doctors appointment and my doctor asked why I was so anxious and I told her that story and how the children had coming home and stating that daddy was allowing the Living girlfriend to beat them and that he was saying they needed that beating and that he was drinking and they didn’t want to go to his house and he wasn’t supposed to be drinking and so she called child protective services and that’s when they acted and on March 26, 2025 court papers were signed by Kenneth Lundberg and giving the father who had a protective order against him who testified that he knew the mother‘s address only the last two weeks and that her mental decline had been concerning him since the entry of their divorce in 2022 and ever sell more recently the past several weeks and he proceeded to give false statements in an unsworn affidavit, which means that he is saying that under oath he’s telling the truth so being on probation and out on bond for the rape and beating of our daughter, I feel like you should be thrown in jail once you commit perjury which that did not happen, this judge refused to hear testimony when the children were taking to Cook Children’s on May 4, 2025 because when I picked them up from the Midlothian police station, I recorded the father‘s mother and Living girlfriend pulling off of 67 in Midlothian Texas into the parking lot of the police station and I recorded until they left the parking lot and you can see the black eye on the four-year-old at that point in time. I was not believing that an actual adult gave this black eye to the four-year-old and I had 17 people at my house celebrating the seventh birthday of her eldest child that she had to miss so it wasn’t until the next day that we found out that the black guy was given by Emily Noll when she got her second supervised visit that I was supervising, and once he told my daughter that Emily gave him the blackeye and that she was hitting him about the back and my daughter looked down his shirt. She had him come and tell me and we were at her sister‘s house and I went and I called Cook Children’s and explained to them that we have Called or I we meaning myself and my doctor at called child protective services and they have done nothing to help these children and the courts refused to do anything you know they took the kids and gave custody to the father temporarily without even holding a hearing or alerting my daughter, and there’s a order of protection against the father. They said yes bring the kids affair so we did that and then when they called in child protective services child protective services activated, a priority level one case because they’re the ones who decide what level it is. not the hospital well, the father we didn’t return the children on May 4 so the father did a habeas corpus and judge Lundberg refused to even hold a hearing but had Christie Blanchard our daughter‘s first attorney call us and tell us that the children were gonna be in the judges chambers because she did request that the judge speak to the Children and she did request that the judge look at the paperwork that the kids were taken to Cook Children’s ER and sent to the police station and he didn’t let her finish a sentence and told my daughter to stay in the courtroom and myself and told Mr. Putman you can go get your Children and the courtroom got quiet because you heard screaming and crying by the children out in the hallway, and the judge looked at me made eye contact, and then just told the attorneys to come into his chambers. He made no attempt whatsoever to hold a habeas corpus hearing other than nope will discuss that on another day just totally ignored even though there was a picture of the black Eye submitted. He did not care at all.",
-        "author": "Anonymous parent",
-        "source": "court_actors.notes"
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Ellis County"
       }
     ]
   },
   "export_dir": "New Final Post and Capcut template/export/greggory_lundberg",
   "unresolved": [
-    "public_family_count_api: no actors returned for state='TX'",
-    "pdf_public_actor: no 'Greggory Lundberg' in cache for TX"
+    "public_family_count_api: no actors returned for state='TX'"
   ],
   "guardrails": {
     "voice": "families reported / submitted / alleged — never 'this person did X'",
@@ -145,6 +134,10 @@
   "render": {
     "selected_quotes": [
       {
+        "body": "He took on a case that his father was over. We had no idea that this was not Legal. He refuse and my opinion to object to things that he needed to object to he refuse to play a short video showing that the black eye was on the four year-old as he’s running over to my vehicle at the child exchange that was the first child exchange in six weeks where the children had been with the father solely. The children were taken to the emergency room and when child protective services failed to make contact within 24 hours, Cook Children’s sent us to the Arlington Texas police station because that’s where the father was living and the abuse happened in the father‘s care. This attorney was told to subpoena. The records from Cook Children’s actually told me that he had subpoena the records from Cook Children’s. He also told us that he subpoenaed the records from total compliance Network, which was the hair follicle drug test that. Edited by Loren Hobbs of step one Waxahachie and she testified on the stand that she edited the drug test results. A 10 panel haired follicle drug test result was turned into a nine panel hair, follicle drug test result and she’s trying to say because she’s a forensic certified laboratory that she can edit those drug test results that she did not perform and that the panel that is missing is covered in the other nine panels. No, it’s not the panel that’s missing are the street drugs which there are no prescriptions available for and the judge just accepts her testimony and the attorney accepts her testimony and the attorney just ignores this and he has told us he subpoenaed these records and not those records were never subpoenaed. He fired himself after our daughter and I both called him and said that we got the records from Cook Children’s Medical Center because after they heard that the children were sent back with the father and no hearing was held they unsealed the records for the the mother only to come and get a copy so that she could present them to the court, but both judge Lundberg and Judge Wallace have ignored all evidence and testimony of child abuse Greg Lundberg has not objected to witnesses who are not professional witnesses. Greg Lundberg has not objected to testimony that should not be allowed in court he’s allowing police officers to testify as psychological experts and when my daughter‘s home was force broken into and a human tooth was left in her kitchen and the father did get a full set of false teeth. That tooth was turned over to the Midlothian police Department, who has yet to tell us anything about it or to identify it and it’s been over a year since they’ve had it. I think a DNA result can happen within a year’s time I have recordings of phone calls with the chief of police with police officers, I mean, laughing at us when we’re trying to report violations by the father they don’t care one bit what they do care about is being outed publicly",
+        "kind": "comment"
+      },
+      {
         "body": "Took on my case after his son the asociate judge Kenneth Lundberg signed a TRO taking my kids away. Fired himself when I got a notarized affidavit from a witness who’d testify to false allegations about me and requested sealed medical records for child abuse",
         "kind": "comment"
       },
@@ -154,22 +147,6 @@
       },
       {
         "body": "Suborned perjury, made multiple misrepresentations, conspired with judge, committed so many crimes against me as far as his legal obligations as an attorney",
-        "kind": "comment"
-      },
-      {
-        "body": "Signed emergency removal order without evidence or any actual immediate danger",
-        "kind": "comment"
-      },
-      {
-        "body": "Signed a TRO taking all my rights away without a hearing.",
-        "kind": "comment"
-      },
-      {
-        "body": "He took on a case that his father was over. We had no idea that this was not Legal. He refuse and my opinion to object to things that he needed to object to he refuse to play a short video showing that the black eye was on the four year-old as he’s running over to my vehicle at the child exchange that was the first child exchange in six weeks where the children had been with the father solely. The children were taken to the emergency room and when child protective services failed to make contact within 24 hours, Cook Children’s sent us to the Arlington Texas police station because that’s where the father was living and the abuse happened in the father‘s care. This attorney was told to subpoena. The records from Cook Children’s actually told me that he had subpoena the records from Cook Children’s. He also told us that he subpoenaed the records from total compliance Network, which was the hair follicle drug test that. Edited by Loren Hobbs of step one Waxahachie and she testified on the stand that she edited the drug test results. A 10 panel haired follicle drug test result was turned into a nine panel hair, follicle drug test result and she’s trying to say because she’s a forensic certified laboratory that she can edit those drug test results that she did not perform and that the panel that is missing is covered in the other nine panels. No, it’s not the panel that’s missing are the street drugs which there are no prescriptions available for and the judge just accepts her testimony and the attorney accepts her testimony and the attorney just ignores this and he has told us he subpoenaed these records and not those records were never subpoenaed. He fired himself after our daughter and I both called him and said that we got the records from Cook Children’s Medical Center because after they heard that the children were sent back with the father and no hearing was held they unsealed the records for the the mother only to come and get a copy so that she could present them to the court, but both judge Lundberg and Judge Wallace have ignored all evidence and testimony of child abuse Greg Lundberg has not objected to witnesses who are not professional witnesses. Greg Lundberg has not objected to testimony that should not be allowed in court he’s allowing police officers to testify as psychological experts and when my daughter‘s home was force broken into and a human tooth was left in her kitchen and the father did get a full set of false teeth. That tooth was turned over to the Midlothian police Department, who has yet to tell us anything about it or to identify it and it’s been over a year since they’ve had it. I think a DNA result can happen within a year’s time I have recordings of phone calls with the chief of police with police officers, I mean, laughing at us when we’re trying to report violations by the father they don’t care one bit what they do care about is being outed publicly",
-        "kind": "comment"
-      },
-      {
-        "body": "He signed the orders, allowing the father who had an active order of protection against him for the sexual assault and beating of the mother. He went and filed papers after two CPS reports were made against him and his Living girlfriend the first was made by me the grandmother on February 27, 2025 after my daughter sent me a video that she had started recording of a FaceTime call she had with her children where he walks over and picks up their four-year-old son by the wrist and he was a hefty built like a linebacker, and he’s telling him to shut the hell up and carries them off camera while his Living girlfriend is sitting there, and he had told his mother that the Living girlfriend had hit him and he wanted to come home and this was on February 24, 2025 and Cps testified in court that they did absolutely nothing so on March 13, 2025 I had a doctors appointment and my doctor asked why I was so anxious and I told her that story and how the children had coming home and stating that daddy was allowing the Living girlfriend to beat them and that he was saying they needed that beating and that he was drinking and they didn’t want to go to his house and he wasn’t supposed to be drinking and so she called child protective services and that’s when they acted and on March 26, 2025 court papers were signed by Kenneth Lundberg and giving the father who had a protective order against him who testified that he knew the mother‘s address only the last two weeks and that her mental decline had been concerning him since the entry of their divorce in 2022 and ever sell more recently the past several weeks and he proceeded to give false statements in an unsworn affidavit, which means that he is saying that under oath he’s telling the truth so being on probation and out on bond for the rape and beating of our daughter, I feel like you should be thrown in jail once you commit perjury which that did not happen, this judge refused to hear testimony when the children were taking to Cook Children’s on May 4, 2025 because when I picked them up from the Midlothian police station, I recorded the father‘s mother and Living girlfriend pulling off of 67 in Midlothian Texas into the parking lot of the police station and I recorded until they left the parking lot and you can see the black eye on the four-year-old at that point in time. I was not believing that an actual adult gave this black eye to the four-year-old and I had 17 people at my house celebrating the seventh birthday of her eldest child that she had to miss so it wasn’t until the next day that we found out that the black guy was given by Emily Noll when she got her second supervised visit that I was supervising, and once he told my daughter that Emily gave him the blackeye and that she was hitting him about the back and my daughter looked down his shirt. She had him come and tell me and we were at her sister‘s house and I went and I called Cook Children’s and explained to them that we have Called or I we meaning myself and my doctor at called child protective services and they have done nothing to help these children and the courts refused to do anything you know they took the kids and gave custody to the father temporarily without even holding a hearing or alerting my daughter, and there’s a order of protection against the father. They said yes bring the kids affair so we did that and then when they called in child protective services child protective services activated, a priority level one case because they’re the ones who decide what level it is. not the hospital well, the father we didn’t return the children on May 4 so the father did a habeas corpus and judge Lundberg refused to even hold a hearing but had Christie Blanchard our daughter‘s first attorney call us and tell us that the children were gonna be in the judges chambers because she did request that the judge speak to the Children and she did request that the judge look at the paperwork that the kids were taken to Cook Children’s ER and sent to the police station and he didn’t let her finish a sentence and told my daughter to stay in the courtroom and myself and told Mr. Putman you can go get your Children and the courtroom got quiet because you heard screaming and crying by the children out in the hallway, and the judge looked at me made eye contact, and then just told the attorneys to come into his chambers. He made no attempt whatsoever to hold a habeas corpus hearing other than nope will discuss that on another day just totally ignored even though there was a picture of the black Eye submitted. He did not care at all.",
         "kind": "comment"
       },
       {
@@ -193,7 +170,7 @@
         "kind": "family_report"
       }
     ],
-    "quote_page_count": 13
+    "quote_page_count": 11
   },
   "cta": "STANDWITHMEG.COM ↗"
 }

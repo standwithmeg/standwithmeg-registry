@@ -13,10 +13,10 @@
     "state": "New York",
     "state_abbr": "NY",
     "mention_count": 4,
-    "family_count": 4,
-    "public_family_count": 4,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 4,
+    "family_count": 6,
+    "public_family_count": 6,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 6,
     "supabase_row_ids": [
       "e4ed3622-5a03-496a-92cb-cbf9988fddc5",
       "72b65fe7-83d5-4508-9fc9-fe0e9a4d91eb",
@@ -27,26 +27,27 @@
     "actor_bucket_key": null
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-xuswdmb1/New Final Post and Capcut template/export/kelly_brinkworth/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/kelly_brinkworth/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "NY",
-    "state_family_count": 208,
-    "median_financial_loss": 181525,
-    "median_burden_sample_size": 74,
+    "state_family_count": 205,
+    "median_financial_loss": 189175,
+    "median_burden_sample_size": 72,
     "median_months_lost": 18,
-    "pro_se_pct": 39.4,
+    "pro_se_pct": 40.0,
     "pro_se_count": 82,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 208
+    "movement_total": 6908,
+    "total_submissions": 205
   },
-  "movement_total": 7029,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 4,
-    "actor_report_count": 4,
-    "family_count": 4,
+    "report_count": 6,
+    "actor_report_count": 6,
+    "family_count": 6,
     "family_reports": [
       {
         "body": "The system didn't just separate me from my child—it accelerated my documented disability, pushed me into emotional crisis, and left me fighting for stability while being denied basic information about my own son.\" \"After nearly two years of barriers, delays, and unanswered requests, the damage has extended beyond the courtroom, affecting my mental health, my finances, my housing stability, and my ability to maintain a meaningful parent-child relationship.\"",

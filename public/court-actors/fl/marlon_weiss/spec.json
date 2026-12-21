@@ -15,7 +15,7 @@
     "mention_count": 7,
     "family_count": 7,
     "public_family_count": 7,
-    "public_family_count_source": "local_resolver_fallback",
+    "public_family_count_source": "independent_reporters",
     "actor_report_count": 7,
     "supabase_row_ids": [
       "41050936-6282-44d9-8dd9-49226cbb1c53",
@@ -30,22 +30,23 @@
     "actor_bucket_key": null
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-e4kkpjuk/New Final Post and Capcut template/export/marlon_weiss/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/marlon_weiss/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "FL",
-    "state_family_count": 371,
-    "median_financial_loss": 174000,
-    "median_burden_sample_size": 162,
+    "state_family_count": 360,
+    "median_financial_loss": 176500,
+    "median_burden_sample_size": 157,
     "median_months_lost": 18,
-    "pro_se_pct": 57.4,
-    "pro_se_count": 213,
+    "pro_se_pct": 56.7,
+    "pro_se_count": 204,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 371
+    "movement_total": 6908,
+    "total_submissions": 360
   },
-  "movement_total": 7045,
+  "movement_total": 6908,
   "supabase": {
     "report_count": 7,
     "actor_report_count": 7,

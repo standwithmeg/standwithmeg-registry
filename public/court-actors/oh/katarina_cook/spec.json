@@ -13,10 +13,10 @@
     "state": "Ohio",
     "state_abbr": "OH",
     "mention_count": 3,
-    "family_count": 3,
-    "public_family_count": 3,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 3,
+    "family_count": 4,
+    "public_family_count": 4,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 4,
     "supabase_row_ids": [
       "d9624e15-15e3-4a6d-b6b4-714ee085ce81",
       "7076730e-62ab-4d5f-943f-7de40a5b0473",
@@ -26,26 +26,27 @@
     "actor_bucket_key": "katarina cook|OH"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-8trzrfg8/New Final Post and Capcut template/export/katarina_cook/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/katarina_cook/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "OH",
-    "state_family_count": 332,
-    "median_financial_loss": 69500,
-    "median_burden_sample_size": 163,
+    "state_family_count": 316,
+    "median_financial_loss": 63000,
+    "median_burden_sample_size": 158,
     "median_months_lost": 18,
-    "pro_se_pct": 50.9,
-    "pro_se_count": 169,
+    "pro_se_pct": 49.1,
+    "pro_se_count": 155,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 332
+    "movement_total": 6908,
+    "total_submissions": 316
   },
-  "movement_total": 6948,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 3,
-    "actor_report_count": 3,
-    "family_count": 3,
+    "report_count": 4,
+    "actor_report_count": 4,
+    "family_count": 4,
     "family_reports": [
       {
         "body": "Destroyed my family, eroded the finances, dragged on three years, children in Civil war against each other and alienation of Parents. Children’s relationship with Parents forever destroyed.",
@@ -54,13 +55,7 @@
         "row_id": "72fb3409-9c38-4e8b-9cc8-560a77085dc1"
       }
     ],
-    "public_comments": [
-      {
-        "comment_text": "Denied hearings for over 21 months, while significant decisions were made in unrecorded status conferences with attorneys only, regarding finances, visitation and custody, and involvement of legal and mental health professionals and payment without my knowledge or consent. encouraged alienation. Allowed non-court appointed GAL to influence decisions; remove me from the marital home without any hearing based on false allegations of opposing council, denied financial support to stay at home parent, and gave minor children, after being alienated from me because of absence and only influence of the other parent, visitation authority over me.",
-        "author": "Anonymous parent",
-        "source": "court_actors.notes"
-      }
-    ]
+    "public_comments": []
   },
   "export_dir": "New Final Post and Capcut template/export/katarina_cook",
   "unresolved": [
@@ -84,15 +79,11 @@
   "render": {
     "selected_quotes": [
       {
-        "body": "Denied hearings for over 21 months, while significant decisions were made in unrecorded status conferences with attorneys only, regarding finances, visitation and custody, and involvement of legal and mental health professionals and payment without my knowledge or consent. encouraged alienation. Allowed non-court appointed GAL to influence decisions; remove me from the marital home without any hearing based on false allegations of opposing council, denied financial support to stay at home parent, and gave minor children, after being alienated from me because of absence and only influence of the other parent, visitation authority over me.",
-        "kind": "comment"
-      },
-      {
         "body": "Destroyed my family, eroded the finances, dragged on three years, children in Civil war against each other and alienation of Parents. Children’s relationship with Parents forever destroyed.",
         "kind": "family_report"
       }
     ],
-    "quote_page_count": 3
+    "quote_page_count": 1
   },
   "cta": "STANDWITHMEG.COM ↗"
 }

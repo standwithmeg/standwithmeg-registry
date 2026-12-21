@@ -13,10 +13,10 @@
     "state": "MO",
     "state_abbr": "MO",
     "mention_count": 1,
-    "family_count": 1,
-    "public_family_count": 1,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 1,
+    "family_count": 3,
+    "public_family_count": 3,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 3,
     "supabase_row_ids": [
       "b954453c-8523-4ed9-9a6d-cd28ba08fecf"
     ],
@@ -30,28 +30,28 @@
   },
   "state_stats": {
     "state_abbr": "MO",
-    "state_family_count": 345,
-    "median_financial_loss": 66325,
-    "median_burden_sample_size": 170,
+    "state_family_count": 339,
+    "median_financial_loss": 70400,
+    "median_burden_sample_size": 167,
     "median_months_lost": 21,
-    "pro_se_pct": 48.4,
-    "pro_se_count": 167,
+    "pro_se_pct": 49.0,
+    "pro_se_count": 166,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 345
+    "movement_total": 6908,
+    "total_submissions": 339
   },
-  "movement_total": 7045,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 1,
-    "actor_report_count": 1,
-    "family_count": 1,
+    "report_count": 3,
+    "actor_report_count": 3,
+    "family_count": 3,
     "family_reports": [],
     "public_comments": []
   },
   "export_dir": "New Final Post and Capcut template/export/david_betz",
   "unresolved": [
     "public_family_count_api: no actors returned for state='MO'",
-    "public_comments: no merged comments or raw notes available",
-    "pdf_public_actor: no 'David Betts' in cache for MO"
+    "public_comments: no merged comments or raw notes available"
   ],
   "guardrails": {
     "voice": "families reported / submitted / alleged — never 'this person did X'",

@@ -13,10 +13,10 @@
     "state": "Massachusetts",
     "state_abbr": "MA",
     "mention_count": 5,
-    "family_count": 5,
-    "public_family_count": 0,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 5,
+    "family_count": 4,
+    "public_family_count": 4,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 4,
     "supabase_row_ids": [
       "ee282700-9575-425d-a7b5-5ed4e3bf4035",
       "cea90495-d751-4880-83ed-c29f365d6fc5",
@@ -28,26 +28,27 @@
     "actor_bucket_key": "carla salvuci|MA"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-4b46v7en/New Final Post and Capcut template/export/carla_a_salvucci/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/carla_a_salvucci/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "MA",
-    "state_family_count": 119,
+    "state_family_count": 116,
     "median_financial_loss": 141750,
     "median_burden_sample_size": 48,
     "median_months_lost": 18,
-    "pro_se_pct": 53.8,
-    "pro_se_count": 64,
+    "pro_se_pct": 52.6,
+    "pro_se_count": 61,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 119
+    "movement_total": 6908,
+    "total_submissions": 116
   },
-  "movement_total": 6976,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 5,
-    "actor_report_count": 5,
-    "family_count": 5,
+    "report_count": 4,
+    "actor_report_count": 4,
+    "family_count": 4,
     "family_reports": [
       {
         "body": "Denied me any contact with my daughter for a year.",
@@ -91,8 +92,7 @@
   },
   "export_dir": "New Final Post and Capcut template/export/carla_a_salvucci",
   "unresolved": [
-    "public_family_count_api: no actors returned for state='MA'",
-    "family_count: lookup and previous spec returned 0 — using report_count=5 as fallback"
+    "public_family_count_api: no actors returned for state='MA'"
   ],
   "guardrails": {
     "voice": "families reported / submitted / alleged — never 'this person did X'",

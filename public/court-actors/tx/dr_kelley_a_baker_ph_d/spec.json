@@ -15,7 +15,7 @@
     "mention_count": 3,
     "family_count": 3,
     "public_family_count": 3,
-    "public_family_count_source": "local_resolver_fallback",
+    "public_family_count_source": "independent_reporters",
     "actor_report_count": 3,
     "supabase_row_ids": [
       "e99b8061-31c7-4a63-8b48-4c93f13fdacf",
@@ -32,16 +32,17 @@
   },
   "state_stats": {
     "state_abbr": "TX",
-    "state_family_count": 385,
-    "median_financial_loss": 125265,
-    "median_burden_sample_size": 183,
+    "state_family_count": 376,
+    "median_financial_loss": 129000,
+    "median_burden_sample_size": 179,
     "median_months_lost": 18,
-    "pro_se_pct": 46.8,
-    "pro_se_count": 180,
+    "pro_se_pct": 46.0,
+    "pro_se_count": 173,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 385
+    "movement_total": 6908,
+    "total_submissions": 376
   },
-  "movement_total": 7045,
+  "movement_total": 6908,
   "supabase": {
     "report_count": 3,
     "actor_report_count": 3,

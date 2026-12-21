@@ -15,7 +15,7 @@
     "mention_count": 3,
     "family_count": 3,
     "public_family_count": 3,
-    "public_family_count_source": "local_resolver_fallback",
+    "public_family_count_source": "independent_reporters",
     "actor_report_count": 3,
     "supabase_row_ids": [
       "165d308b-4bb9-410b-9548-fb647a8dbd94",
@@ -32,16 +32,17 @@
   },
   "state_stats": {
     "state_abbr": "NC",
-    "state_family_count": 241,
+    "state_family_count": 237,
     "median_financial_loss": 140750,
-    "median_burden_sample_size": 78,
+    "median_burden_sample_size": 76,
     "median_months_lost": 18,
-    "pro_se_pct": 48.5,
-    "pro_se_count": 117,
+    "pro_se_pct": 47.7,
+    "pro_se_count": 113,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 241
+    "movement_total": 6908,
+    "total_submissions": 237
   },
-  "movement_total": 7037,
+  "movement_total": 6908,
   "supabase": {
     "report_count": 3,
     "actor_report_count": 3,
@@ -68,26 +69,28 @@
     ],
     "public_comments": [
       {
+        "comment_text": "This man came in on the tail end of my case as a new judge appointed. I truly do not think he knew or understood what he was up against. He had no reason at that time to disbelieve the dss or gal attorney. He did sign orders that were unconstitutional. He did not verify facts nor speak with parents or allow them to speak on the record or verify the order in court. Six months later in 50 b custody court he undid everything that was put in that original order giving full n sole custody of two of our children back to my husband, their father, after a full trial and him understanding much was hidden and kept from the record in dss court and the kids had in fact been placed with their abuser. This should buy him grace is my book. At great risk to himself and his career here he made it right.",
+        "author": "Anonymous parent",
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Beaufort County"
+      },
+      {
         "comment_text": "Put me in jail for 30 days over birth certificate issue that was never mentioned in any petitions or orders. Was also a lawyer representing another in a case against me.",
         "author": "Anonymous parent",
-        "source": "court_actors.notes"
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Beaufort county"
       },
       {
         "comment_text": "He allowed \"witnesses\" to lie on the stand. Denied me ADA access, the list goes on and on.",
         "author": "Anonymous parent",
-        "source": "court_actors.notes"
-      },
-      {
-        "comment_text": "This man came in on the tail end of my case as a new judge appointed. I truly do not think he knew or understood what he was up against. He had no reason at that time to disbelieve the dss or gal attorney. He did sign orders that were unconstitutional. He did not verify facts nor speak with parents or allow them to speak on the record or verify the order in court. Six months later in 50 b custody court he undid everything that was put in that original order giving full n sole custody of two of our children back to my husband, their father, after a full trial and him understanding much was hidden and kept from the record in dss court and the kids had in fact been placed with their abuser. This should buy him grace is my book. At great risk to himself and his career here he made it right.",
-        "author": "Anonymous parent",
-        "source": "court_actors.notes"
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Beaufort County"
       }
     ]
   },
   "export_dir": "New Final Post and Capcut template/export/jonathan_jones",
   "unresolved": [
-    "public_family_count_api: no actors returned for state='NC'",
-    "pdf_public_actor: no 'Johnathan jones' in cache for NC"
+    "public_family_count_api: no actors returned for state='NC'"
   ],
   "guardrails": {
     "voice": "families reported / submitted / alleged — never 'this person did X'",
@@ -107,15 +110,15 @@
   "render": {
     "selected_quotes": [
       {
+        "body": "This man came in on the tail end of my case as a new judge appointed. I truly do not think he knew or understood what he was up against. He had no reason at that time to disbelieve the dss or gal attorney. He did sign orders that were unconstitutional. He did not verify facts nor speak with parents or allow them to speak on the record or verify the order in court. Six months later in 50 b custody court he undid everything that was put in that original order giving full n sole custody of two of our children back to my husband, their father, after a full trial and him understanding much was hidden and kept from the record in dss court and the kids had in fact been placed with their abuser. This should buy him grace is my book. At great risk to himself and his career here he made it right.",
+        "kind": "comment"
+      },
+      {
         "body": "Put me in jail for 30 days over birth certificate issue that was never mentioned in any petitions or orders. Was also a lawyer representing another in a case against me.",
         "kind": "comment"
       },
       {
         "body": "He allowed \"witnesses\" to lie on the stand. Denied me ADA access, the list goes on and on.",
-        "kind": "comment"
-      },
-      {
-        "body": "This man came in on the tail end of my case as a new judge appointed. I truly do not think he knew or understood what he was up against. He had no reason at that time to disbelieve the dss or gal attorney. He did sign orders that were unconstitutional. He did not verify facts nor speak with parents or allow them to speak on the record or verify the order in court. Six months later in 50 b custody court he undid everything that was put in that original order giving full n sole custody of two of our children back to my husband, their father, after a full trial and him understanding much was hidden and kept from the record in dss court and the kids had in fact been placed with their abuser. This should buy him grace is my book. At great risk to himself and his career here he made it right.",
         "kind": "comment"
       },
       {

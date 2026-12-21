@@ -13,10 +13,10 @@
     "state": "OH",
     "state_abbr": "OH",
     "mention_count": 4,
-    "family_count": 1,
-    "public_family_count": 1,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 4,
+    "family_count": 3,
+    "public_family_count": 3,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 3,
     "supabase_row_ids": [
       "13b04683-8e40-4bee-ae6a-f99f34b8570d",
       "3dc9ca64-5066-4a87-8c8c-8d4561f1bbbe",
@@ -33,20 +33,21 @@
   },
   "state_stats": {
     "state_abbr": "OH",
-    "state_family_count": 332,
-    "median_financial_loss": 69500,
-    "median_burden_sample_size": 163,
+    "state_family_count": 316,
+    "median_financial_loss": 63000,
+    "median_burden_sample_size": 158,
     "median_months_lost": 18,
-    "pro_se_pct": 50.9,
-    "pro_se_count": 169,
+    "pro_se_pct": 49.1,
+    "pro_se_count": 155,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 332
+    "movement_total": 6908,
+    "total_submissions": 316
   },
-  "movement_total": 6948,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 4,
-    "actor_report_count": 4,
-    "family_count": 1,
+    "report_count": 3,
+    "actor_report_count": 3,
+    "family_count": 3,
     "family_reports": [
       {
         "body": "These people have absolutely broken everything I spent 40 years of my life building. A family and career, a future. They have taken my most precious babies, who they traumatized. They stole my kids from me and broken their psyches, and have squandered their future. These people need to be punished for allowing the abuser to abuse with impunity, and covering for him.",
@@ -55,23 +56,7 @@
         "row_id": "a920d553-d489-4994-a095-ca0ce52b6aa7"
       }
     ],
-    "public_comments": [
-      {
-        "comment_text": "Liar! Worked with CPS to hide and suppress evidence of abuse! Called the protective parent an alienator for believing her children when they complained about dads abuse!",
-        "author": "Anonymous parent",
-        "source": "court_actors.notes"
-      },
-      {
-        "comment_text": "She’s beyond crooked!!",
-        "author": "Anonymous parent",
-        "source": "court_actors.notes"
-      },
-      {
-        "comment_text": "Crooked gal that started colluding with CPS immediately as soon as she was appointed to our case. She started suppressing evidence of abuse and coercing my son to go to visitation with his abusive father.",
-        "author": "Anonymous parent",
-        "source": "court_actors.notes"
-      }
-    ]
+    "public_comments": []
   },
   "export_dir": "New Final Post and Capcut template/export/annette_renee_naumoff",
   "unresolved": [
@@ -95,23 +80,11 @@
   "render": {
     "selected_quotes": [
       {
-        "body": "Liar! Worked with CPS to hide and suppress evidence of abuse! Called the protective parent an alienator for believing her children when they complained about dads abuse!",
-        "kind": "comment"
-      },
-      {
-        "body": "She’s beyond crooked!!",
-        "kind": "comment"
-      },
-      {
-        "body": "Crooked gal that started colluding with CPS immediately as soon as she was appointed to our case. She started suppressing evidence of abuse and coercing my son to go to visitation with his abusive father.",
-        "kind": "comment"
-      },
-      {
         "body": "These people have absolutely broken everything I spent 40 years of my life building. A family and career, a future. They have taken my most precious babies, who they traumatized. They stole my kids from me and broken their psyches, and have squandered their future. These people need to be punished for allowing the abuser to abuse with impunity, and covering for him.",
         "kind": "family_report"
       }
     ],
-    "quote_page_count": 2
+    "quote_page_count": 1
   },
   "cta": "STANDWITHMEG.COM ↗"
 }

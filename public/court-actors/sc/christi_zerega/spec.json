@@ -15,8 +15,8 @@
     "mention_count": 6,
     "family_count": 4,
     "public_family_count": 4,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 6,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 4,
     "supabase_row_ids": [
       "6b0d87fc-67fd-446e-a4e4-ebdcd4c7639f",
       "2626ffc6-8ee6-404c-aab5-bc04125fb676",
@@ -29,25 +29,26 @@
     "actor_bucket_key": "christi zerega|SC"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-nark9ogp/New Final Post and Capcut template/export/christi_zerega/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/christi_zerega/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "SC",
-    "state_family_count": 143,
-    "median_financial_loss": 102000,
-    "median_burden_sample_size": 90,
-    "median_months_lost": 18,
-    "pro_se_pct": 54.5,
-    "pro_se_count": 78,
+    "state_family_count": 140,
+    "median_financial_loss": 99000,
+    "median_burden_sample_size": 87,
+    "median_months_lost": 19,
+    "pro_se_pct": 54.3,
+    "pro_se_count": 76,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 143
+    "movement_total": 6908,
+    "total_submissions": 140
   },
-  "movement_total": 7004,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 6,
-    "actor_report_count": 6,
+    "report_count": 4,
+    "actor_report_count": 4,
     "family_count": 4,
     "family_reports": [
       {

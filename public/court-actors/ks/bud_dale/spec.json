@@ -13,10 +13,10 @@
     "state": "Kansas",
     "state_abbr": "KS",
     "mention_count": 5,
-    "family_count": 3,
-    "public_family_count": 3,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 5,
+    "family_count": 6,
+    "public_family_count": 6,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 6,
     "supabase_row_ids": [
       "a14d48fb-950d-42f0-9205-9f04510cb52c",
       "1510a0cd-f735-49b3-8e55-53b5364cf2a5",
@@ -28,26 +28,27 @@
     "actor_bucket_key": "bud dale|KS"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-x28ch1xi/New Final Post and Capcut template/export/bud_dale/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/bud_dale/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "KS",
-    "state_family_count": 304,
-    "median_financial_loss": 98800,
-    "median_burden_sample_size": 155,
-    "median_months_lost": 20,
-    "pro_se_pct": 48.0,
-    "pro_se_count": 146,
+    "state_family_count": 293,
+    "median_financial_loss": 97205,
+    "median_burden_sample_size": 146,
+    "median_months_lost": 19,
+    "pro_se_pct": 48.1,
+    "pro_se_count": 141,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 304
+    "movement_total": 6908,
+    "total_submissions": 293
   },
-  "movement_total": 7036,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 5,
-    "actor_report_count": 5,
-    "family_count": 3,
+    "report_count": 6,
+    "actor_report_count": 6,
+    "family_count": 6,
     "family_reports": [
       {
         "body": "My daughter being in the KVC foster care system cause further trauma for her and for our family. It place her in direct danger, lack of counseling, medical neglect, financial burden, and stress.",

@@ -13,10 +13,10 @@
     "state": "CO",
     "state_abbr": "CO",
     "mention_count": 4,
-    "family_count": 4,
-    "public_family_count": 4,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 4,
+    "family_count": 6,
+    "public_family_count": 6,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 6,
     "supabase_row_ids": [
       "81d60776-74c9-4e9f-8435-2862a275e63b",
       "0accef5f-48f5-44ae-b0be-b5d28df5604a",
@@ -27,26 +27,27 @@
     "actor_bucket_key": null
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-e4kkpjuk/New Final Post and Capcut template/export/kimberly_b_schutt/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/kimberly_b_schutt/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "CO",
-    "state_family_count": 134,
+    "state_family_count": 133,
     "median_financial_loss": 232000,
     "median_burden_sample_size": 63,
     "median_months_lost": 18,
-    "pro_se_pct": 59.0,
+    "pro_se_pct": 59.4,
     "pro_se_count": 79,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 134
+    "movement_total": 6908,
+    "total_submissions": 133
   },
-  "movement_total": 7045,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 4,
-    "actor_report_count": 4,
-    "family_count": 4,
+    "report_count": 6,
+    "actor_report_count": 6,
+    "family_count": 6,
     "family_reports": [
       {
         "body": "This situation has affected our daughter and her siblings relationship which should never happen with Family First in place.",

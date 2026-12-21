@@ -13,10 +13,10 @@
     "state": "Utah",
     "state_abbr": "UT",
     "mention_count": 6,
-    "family_count": 5,
-    "public_family_count": 5,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 6,
+    "family_count": 7,
+    "public_family_count": 7,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 7,
     "supabase_row_ids": [
       "9b79c976-b32e-4784-94c9-40bef5fb1ddb",
       "16d4017c-80a9-4472-81b4-dbe6982846d7",
@@ -29,26 +29,27 @@
     "actor_bucket_key": null
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-4b46v7en/New Final Post and Capcut template/export/kyle_hancock/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/kyle_hancock/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "UT",
-    "state_family_count": 77,
-    "median_financial_loss": 145600,
-    "median_burden_sample_size": 46,
+    "state_family_count": 75,
+    "median_financial_loss": 148000,
+    "median_burden_sample_size": 44,
     "median_months_lost": 9,
-    "pro_se_pct": 49.4,
+    "pro_se_pct": 50.7,
     "pro_se_count": 38,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 77
+    "movement_total": 6908,
+    "total_submissions": 75
   },
-  "movement_total": 6977,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 6,
-    "actor_report_count": 6,
-    "family_count": 5,
+    "report_count": 7,
+    "actor_report_count": 7,
+    "family_count": 7,
     "family_reports": [
       {
         "body": "He broke the system to protect the abuser, forcing me into a legal minefield where my child's physical and biological safety is traded for an abuser's convenience, turning a system meant to protect a toddler into the very mechanism that endangers his life",

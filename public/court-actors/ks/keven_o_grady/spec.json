@@ -13,10 +13,10 @@
     "state": "Kansas",
     "state_abbr": "KS",
     "mention_count": 9,
-    "family_count": 8,
-    "public_family_count": 8,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 9,
+    "family_count": 11,
+    "public_family_count": 11,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 11,
     "supabase_row_ids": [
       "70c4db89-24ff-4a9a-903f-5f9797cfc2ff",
       "f543a634-f368-4d11-8d58-185e536798ae",
@@ -40,26 +40,27 @@
     ]
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-x28ch1xi/New Final Post and Capcut template/export/keven_o_grady/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/keven_o_grady/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "KS",
-    "state_family_count": 304,
-    "median_financial_loss": 98800,
-    "median_burden_sample_size": 155,
-    "median_months_lost": 20,
-    "pro_se_pct": 48.0,
-    "pro_se_count": 146,
+    "state_family_count": 293,
+    "median_financial_loss": 97205,
+    "median_burden_sample_size": 146,
+    "median_months_lost": 19,
+    "pro_se_pct": 48.1,
+    "pro_se_count": 141,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 304
+    "movement_total": 6908,
+    "total_submissions": 293
   },
-  "movement_total": 7037,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 9,
-    "actor_report_count": 9,
-    "family_count": 8,
+    "report_count": 11,
+    "actor_report_count": 11,
+    "family_count": 11,
     "family_reports": [
       {
         "body": "Judge Keven O’Grady forced me to pay for supervised visits for a mother that attempted suicide in front of a 5 year old. “As many visits as she wants” at $100/hour.",

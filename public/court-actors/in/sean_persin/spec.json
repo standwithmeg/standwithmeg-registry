@@ -13,10 +13,10 @@
     "state": "Indiana",
     "state_abbr": "IN",
     "mention_count": 7,
-    "family_count": 5,
-    "public_family_count": 5,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 7,
+    "family_count": 10,
+    "public_family_count": 10,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 10,
     "supabase_row_ids": [
       "597076cb-c9c1-4d9b-88fc-edf0dbf8261d",
       "5bed22ea-b8c4-4f93-988d-ee89a424ebc8",
@@ -30,26 +30,27 @@
     "actor_bucket_key": null
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-wwmm9hxl/New Final Post and Capcut template/export/sean_persin/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/sean_persin/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "IN",
-    "state_family_count": 217,
+    "state_family_count": 214,
     "median_financial_loss": 77000,
-    "median_burden_sample_size": 106,
+    "median_burden_sample_size": 104,
     "median_months_lost": 19,
-    "pro_se_pct": 50.7,
-    "pro_se_count": 110,
+    "pro_se_pct": 50.9,
+    "pro_se_count": 109,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 217
+    "movement_total": 6908,
+    "total_submissions": 214
   },
-  "movement_total": 7025,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 7,
-    "actor_report_count": 7,
-    "family_count": 5,
+    "report_count": 10,
+    "actor_report_count": 10,
+    "family_count": 10,
     "family_reports": [
       {
         "body": "I begged the court to intervene and act in a protective and problem solving capacity. It failed to do so, causing tremendous emotional, mental, and financial harm to our entire family.",

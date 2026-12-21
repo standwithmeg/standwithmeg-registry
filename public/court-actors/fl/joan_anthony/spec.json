@@ -15,8 +15,8 @@
     "mention_count": 4,
     "family_count": 3,
     "public_family_count": 3,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 4,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 3,
     "supabase_row_ids": [
       "6e2bd141-759a-4694-a30b-c8e36ed76619",
       "2c0950c8-d6b0-4b36-82bb-7d5c87e82861",
@@ -27,25 +27,26 @@
     "actor_bucket_key": "joan anthony|FL"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-e4kkpjuk/New Final Post and Capcut template/export/joan_anthony/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/joan_anthony/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "FL",
-    "state_family_count": 371,
-    "median_financial_loss": 174000,
-    "median_burden_sample_size": 162,
+    "state_family_count": 360,
+    "median_financial_loss": 176500,
+    "median_burden_sample_size": 157,
     "median_months_lost": 18,
-    "pro_se_pct": 57.4,
-    "pro_se_count": 213,
+    "pro_se_pct": 56.7,
+    "pro_se_count": 204,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 371
+    "movement_total": 6908,
+    "total_submissions": 360
   },
-  "movement_total": 7045,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 4,
-    "actor_report_count": 4,
+    "report_count": 3,
+    "actor_report_count": 3,
     "family_count": 3,
     "family_reports": [
       {

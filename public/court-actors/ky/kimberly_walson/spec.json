@@ -13,10 +13,10 @@
     "state": "Kentucky",
     "state_abbr": "KY",
     "mention_count": 9,
-    "family_count": 7,
-    "public_family_count": 7,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 9,
+    "family_count": 17,
+    "public_family_count": 17,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 17,
     "supabase_row_ids": [
       "1afeeb7b-f193-4267-857c-33c9d64aebb1",
       "c4586eb2-3e83-4b34-8c5a-9ec4ab9eac71",
@@ -40,26 +40,27 @@
     ]
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-wwmm9hxl/New Final Post and Capcut template/export/kimberly_walson/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/kimberly_walson/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "KY",
-    "state_family_count": 145,
-    "median_financial_loss": 85000,
-    "median_burden_sample_size": 61,
+    "state_family_count": 144,
+    "median_financial_loss": 85550,
+    "median_burden_sample_size": 60,
     "median_months_lost": 18,
-    "pro_se_pct": 41.4,
-    "pro_se_count": 60,
+    "pro_se_pct": 41.0,
+    "pro_se_count": 59,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 145
+    "movement_total": 6908,
+    "total_submissions": 144
   },
-  "movement_total": 7025,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 9,
-    "actor_report_count": 9,
-    "family_count": 7,
+    "report_count": 17,
+    "actor_report_count": 17,
+    "family_count": 17,
     "family_reports": [
       {
         "body": "The family court system has destroyed my and my daughter’s life as we knew it.",
@@ -88,19 +89,13 @@
     ],
     "public_comments": [
       {
-        "comment_text": "Bias, took kids over unrelated incidents to child safety, didn’t let me speak and hear my evidence. Biased, didn’t hear evidence but from one party, delayed reunification, took children over allegations",
+        "comment_text": "Biased, immediately gave my kids to other party without prior reasons Biased, delayed reunification, ignored evidence Bias, took kids over unrelated incidents to child safety, didn’t let me speak and hear my evidence. Biased, didn’t hear evidence but from one party, delayed reunification, took children over allegations",
         "author": "Anonymous parent",
         "source": "scripts/pdf/lib_supabase_rows.py",
         "court_or_county": "Clark"
       },
       {
         "comment_text": "I have been told by both attorneys and others that she is “very tough” on “alcoholics” because she “grew up with an alcoholic father” Does not require any proof from other party. Very biased.",
-        "author": "Anonymous parent",
-        "source": "scripts/pdf/lib_supabase_rows.py",
-        "court_or_county": "Clark"
-      },
-      {
-        "comment_text": "Biased, immediately gave my kids to other party without prior reasons Biased, delayed reunification, ignored evidence",
         "author": "Anonymous parent",
         "source": "scripts/pdf/lib_supabase_rows.py",
         "court_or_county": "Clark"
@@ -129,15 +124,11 @@
   "render": {
     "selected_quotes": [
       {
-        "body": "Bias, took kids over unrelated incidents to child safety, didn’t let me speak and hear my evidence. Biased, didn’t hear evidence but from one party, delayed reunification, took children over allegations",
+        "body": "Biased, immediately gave my kids to other party without prior reasons Biased, delayed reunification, ignored evidence Bias, took kids over unrelated incidents to child safety, didn’t let me speak and hear my evidence. Biased, didn’t hear evidence but from one party, delayed reunification, took children over allegations",
         "kind": "comment"
       },
       {
         "body": "I have been told by both attorneys and others that she is “very tough” on “alcoholics” because she “grew up with an alcoholic father” Does not require any proof from other party. Very biased.",
-        "kind": "comment"
-      },
-      {
-        "body": "Biased, immediately gave my kids to other party without prior reasons Biased, delayed reunification, ignored evidence",
         "kind": "comment"
       },
       {

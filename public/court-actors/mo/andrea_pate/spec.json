@@ -1,0 +1,76 @@
+{
+  "schema_version": 2,
+  "actor": {
+    "slug": "andrea_pate",
+    "display_name": "ANDREA PATE",
+    "title": "",
+    "first_name": "ANDREA",
+    "last_name": "PATE",
+    "role": "Bar Association Official / Member",
+    "court": "GAL and elected judge in stone county",
+    "county": "GAL and elected judge in stone county",
+    "court_or_county": "GAL and elected judge in stone county",
+    "state": "MO",
+    "state_abbr": "MO",
+    "mention_count": 1,
+    "family_count": 3,
+    "public_family_count": 3,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 3,
+    "supabase_row_ids": [
+      "3f394b5f-6f26-46cf-bc77-e608e5c3dea2"
+    ],
+    "actor_row_id": null,
+    "actor_bucket_key": "andrea pate|MO"
+  },
+  "photo": {
+    "path": null,
+    "exists": false,
+    "policy": "covers_only"
+  },
+  "state_stats": {
+    "state_abbr": "MO",
+    "state_family_count": 339,
+    "median_financial_loss": 70400,
+    "median_burden_sample_size": 167,
+    "median_months_lost": 21,
+    "pro_se_pct": 49.0,
+    "pro_se_count": 166,
+    "source": "scripts/pdf/state_stats_for_share.py",
+    "movement_total": 6908,
+    "total_submissions": 339
+  },
+  "movement_total": 6908,
+  "supabase": {
+    "report_count": 3,
+    "actor_report_count": 3,
+    "family_count": 3,
+    "family_reports": [],
+    "public_comments": []
+  },
+  "export_dir": "New Final Post and Capcut template/export/andrea_pate",
+  "unresolved": [
+    "public_family_count_api: no actors returned for state='MO'",
+    "public_comments: no merged comments or raw notes available"
+  ],
+  "guardrails": {
+    "voice": "families reported / submitted / alleged — never 'this person did X'",
+    "footer": "Family-reported submissions.",
+    "strike_through_reserved_for": [
+      "isolated",
+      "dismissed",
+      "ignored"
+    ],
+    "no_minors": true,
+    "no_case_numbers": true
+  },
+  "public_share": {
+    "recommended_route": "/court-actors/mo/andrea_pate/share.html",
+    "draft_only": true
+  },
+  "render": {
+    "selected_quotes": [],
+    "quote_page_count": 1
+  },
+  "cta": "STANDWITHMEG.COM ↗"
+}

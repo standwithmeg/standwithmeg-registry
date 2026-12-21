@@ -8,15 +8,15 @@
     "last_name": "Kimberley",
     "role": "Attorney",
     "court": "Rutherford County",
-    "county": null,
+    "county": "Rutherford County",
     "court_or_county": "Rutherford County",
     "state": "Tennessee",
     "state_abbr": "TN",
     "mention_count": 4,
     "family_count": 3,
     "public_family_count": 3,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 4,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 3,
     "supabase_row_ids": [
       "33584d41-10de-4bc9-956e-f452df96b51d",
       "e8f24541-7b09-4d30-a9d1-5cfa31b25839",
@@ -27,25 +27,26 @@
     "actor_bucket_key": null
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-e4kkpjuk/New Final Post and Capcut template/export/scott_kimberly/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/scott_kimberly/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "TN",
-    "state_family_count": 166,
+    "state_family_count": 163,
     "median_financial_loss": 86750,
     "median_burden_sample_size": 67,
     "median_months_lost": 16,
-    "pro_se_pct": 40.4,
-    "pro_se_count": 67,
+    "pro_se_pct": 40.5,
+    "pro_se_count": 66,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 166
+    "movement_total": 6908,
+    "total_submissions": 163
   },
-  "movement_total": 7045,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 4,
-    "actor_report_count": 4,
+    "report_count": 3,
+    "actor_report_count": 3,
     "family_count": 3,
     "family_reports": [
       {
@@ -69,31 +70,28 @@
     ],
     "public_comments": [
       {
-        "comment_text": "Plays golf with judges. Litigated while another state had jurisdiction and did not catch on until a few months and several thousands in.",
+        "comment_text": "Abusive litigator, tricky aggrements, files false documents and money hungry. Uses manipulation tactics by making a statement and then asking questions so you get trapped. Opposing legal counsel, was very aggressive and accusatory for taking my son to the hospital.",
         "author": "Anonymous parent",
-        "source": "court_actors.notes"
-      },
-      {
-        "comment_text": "Abusive litigator, tricky aggrements, files false documents and money hungry. Uses manipulation tactics by making a statement and then asking questions so you get trapped.",
-        "author": "Anonymous parent",
-        "source": "court_actors.notes"
-      },
-      {
-        "comment_text": "Opposing legal counsel, was very aggressive and accusatory for taking my son to the hospital.",
-        "author": "Anonymous parent",
-        "source": "court_actors.notes"
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Rutherford County"
       },
       {
         "comment_text": "He made several false allegations against me never proved anything or he would try to take something and twist it. He is very manipulative and conniving. I know that there was a court reporter in that room, but yet they are claiming that there wasn't.",
         "author": "Anonymous parent",
-        "source": "court_actors.notes"
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Rutherford County"
+      },
+      {
+        "comment_text": "Plays golf with judges. Litigated while another state had jurisdiction and did not catch on until a few months and several thousands in.",
+        "author": "Anonymous parent",
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Rutherford County"
       }
     ]
   },
   "export_dir": "New Final Post and Capcut template/export/scott_kimberly",
   "unresolved": [
-    "public_family_count_api: no actors returned for state='TN'",
-    "pdf_public_actor: no 'Scott Kimberley' in cache for TN"
+    "public_family_count_api: no actors returned for state='TN'"
   ],
   "guardrails": {
     "voice": "families reported / submitted / alleged — never 'this person did X'",
@@ -113,19 +111,15 @@
   "render": {
     "selected_quotes": [
       {
-        "body": "Plays golf with judges. Litigated while another state had jurisdiction and did not catch on until a few months and several thousands in.",
-        "kind": "comment"
-      },
-      {
-        "body": "Abusive litigator, tricky aggrements, files false documents and money hungry. Uses manipulation tactics by making a statement and then asking questions so you get trapped.",
-        "kind": "comment"
-      },
-      {
-        "body": "Opposing legal counsel, was very aggressive and accusatory for taking my son to the hospital.",
+        "body": "Abusive litigator, tricky aggrements, files false documents and money hungry. Uses manipulation tactics by making a statement and then asking questions so you get trapped. Opposing legal counsel, was very aggressive and accusatory for taking my son to the hospital.",
         "kind": "comment"
       },
       {
         "body": "He made several false allegations against me never proved anything or he would try to take something and twist it. He is very manipulative and conniving. I know that there was a court reporter in that room, but yet they are claiming that there wasn't.",
+        "kind": "comment"
+      },
+      {
+        "body": "Plays golf with judges. Litigated while another state had jurisdiction and did not catch on until a few months and several thousands in.",
         "kind": "comment"
       },
       {
@@ -141,7 +135,7 @@
         "kind": "family_report"
       }
     ],
-    "quote_page_count": 4
+    "quote_page_count": 5
   },
   "cta": "STANDWITHMEG.COM ↗"
 }

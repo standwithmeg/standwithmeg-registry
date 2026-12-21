@@ -13,10 +13,10 @@
     "state": "Connecticut",
     "state_abbr": "CT",
     "mention_count": 6,
-    "family_count": 5,
-    "public_family_count": 5,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 6,
+    "family_count": 4,
+    "public_family_count": 4,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 4,
     "supabase_row_ids": [
       "d008ec3a-04f5-4f0a-84ea-45ae95552d2c",
       "6b547e7b-bee6-4058-816e-e69716aa33f6",
@@ -29,26 +29,27 @@
     "actor_bucket_key": null
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-8trzrfg8/New Final Post and Capcut template/export/thomas_o_neill/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/thomas_o_neill/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "CT",
-    "state_family_count": 77,
-    "median_financial_loss": 220000,
-    "median_burden_sample_size": 42,
-    "median_months_lost": 24,
+    "state_family_count": 74,
+    "median_financial_loss": 213250,
+    "median_burden_sample_size": 40,
+    "median_months_lost": 20,
     "pro_se_pct": 66.2,
-    "pro_se_count": 51,
+    "pro_se_count": 49,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 77
+    "movement_total": 6908,
+    "total_submissions": 74
   },
-  "movement_total": 6948,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 6,
-    "actor_report_count": 6,
-    "family_count": 5,
+    "report_count": 4,
+    "actor_report_count": 4,
+    "family_count": 4,
     "family_reports": [
       {
         "body": "This system took me away from my four-year-old son on his birthday and my one-year-old-infant based on allegations the court itself later rejected. One hundred and twenty-eight days later, my boys remain without their father — not because of any finding of harm, but because in a high-net-worth divorce the legal process itself, asymmetrically applied, became the instrument of our separation.",
@@ -89,19 +90,13 @@
         "court_or_county": "Stamford Family court"
       },
       {
-        "comment_text": "Now notorious as the judge removed from the Ambrose case where he ignored every psychological expert who said the children were abused Stated a proven domestic violence victim of being “the problem”",
+        "comment_text": "Refused to hear imminent harm motions for months until the damage was already done Now notorious as the judge removed from the Ambrose case where he ignored every psychological expert who said the children were abused Stated a proven domestic violence victim of being “the problem”",
         "author": "Anonymous parent",
         "source": "scripts/pdf/lib_supabase_rows.py",
         "court_or_county": "Stamford Family court"
       },
       {
         "comment_text": "Allowed for full financial bankruptcy of a stay at home mom by allowing for delays and harassment to occur",
-        "author": "Anonymous parent",
-        "source": "scripts/pdf/lib_supabase_rows.py",
-        "court_or_county": "Stamford Family court"
-      },
-      {
-        "comment_text": "Refused to hear imminent harm motions for months until the damage was already done",
         "author": "Anonymous parent",
         "source": "scripts/pdf/lib_supabase_rows.py",
         "court_or_county": "Stamford Family court"
@@ -140,15 +135,11 @@
         "kind": "comment"
       },
       {
-        "body": "Now notorious as the judge removed from the Ambrose case where he ignored every psychological expert who said the children were abused Stated a proven domestic violence victim of being “the problem”",
+        "body": "Refused to hear imminent harm motions for months until the damage was already done Now notorious as the judge removed from the Ambrose case where he ignored every psychological expert who said the children were abused Stated a proven domestic violence victim of being “the problem”",
         "kind": "comment"
       },
       {
         "body": "Allowed for full financial bankruptcy of a stay at home mom by allowing for delays and harassment to occur",
-        "kind": "comment"
-      },
-      {
-        "body": "Refused to hear imminent harm motions for months until the damage was already done",
         "kind": "comment"
       },
       {

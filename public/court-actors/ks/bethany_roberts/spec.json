@@ -12,14 +12,13 @@
     "court_or_county": "Osage",
     "state": "Kansas",
     "state_abbr": "KS",
-    "mention_count": 9,
-    "family_count": 8,
-    "public_family_count": 8,
-    "public_family_count_source": "local_resolver_fallback",
+    "mention_count": 8,
+    "family_count": 9,
+    "public_family_count": 9,
+    "public_family_count_source": "independent_reporters",
     "actor_report_count": 9,
     "supabase_row_ids": [
       "b953390b-5647-4054-a73b-5bf7093d0818",
-      "704cfe5d-e9c1-4614-8256-4981a43425f1",
       "3e715af9-17e0-4153-8b9b-d027e5856dd5",
       "8759460b-4365-41e8-811a-07d645668ff0",
       "a477c06e-df1b-4b65-8873-2f5ac9667832",
@@ -32,33 +31,28 @@
     "actor_bucket_key": "bethany roberts|KS"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-x28ch1xi/New Final Post and Capcut template/export/bethany_roberts/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/bethany_roberts/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "KS",
-    "state_family_count": 304,
-    "median_financial_loss": 98800,
-    "median_burden_sample_size": 155,
-    "median_months_lost": 20,
-    "pro_se_pct": 48.0,
-    "pro_se_count": 146,
+    "state_family_count": 293,
+    "median_financial_loss": 97205,
+    "median_burden_sample_size": 146,
+    "median_months_lost": 19,
+    "pro_se_pct": 48.1,
+    "pro_se_count": 141,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 304
+    "movement_total": 6908,
+    "total_submissions": 293
   },
-  "movement_total": 7036,
+  "movement_total": 6908,
   "supabase": {
     "report_count": 9,
     "actor_report_count": 9,
-    "family_count": 8,
+    "family_count": 9,
     "family_reports": [
-      {
-        "body": "My custody time was decreased due to lack of investigative efforts by CPS and GAL, resulting in progressive and ongoing psychological and physical harm being inflicted upon my children.",
-        "state": "KS",
-        "county": "Douglas County",
-        "row_id": "442c436a-a305-4de4-b161-b5aaaf7b3f24"
-      },
       {
         "body": "The only power I truly have, is that over myself, and lucky for me, and you, we can choose peace NO MATTER WHAT ANYONE ELSE IS CHOOSING. Make your reality what you want it to be, once choice at a time.",
         "state": "KS",
@@ -88,6 +82,12 @@
         "state": "KS",
         "county": "Shawnee",
         "row_id": "c9ca7851-1cad-40da-b1d2-5c9dd4622db9"
+      },
+      {
+        "body": "When systems meant to protect children fail to conduct a full and fair investigation and rely on biased recommendations, the result is devastating. My children are struggling emotionally, and I live with the daily pain of being separated from them despite having been their primary caregiver.",
+        "state": "KS",
+        "county": "Unsure",
+        "row_id": "06cb59ec-222f-4abf-aeee-4fe63518aa14"
       }
     ],
     "public_comments": [
@@ -120,12 +120,6 @@
         "author": "Anonymous parent",
         "source": "scripts/pdf/lib_supabase_rows.py",
         "court_or_county": "Osage"
-      },
-      {
-        "comment_text": "Ignored evidence, no communication, increased custody to harmful parent, sealed report/unable to review what lead to outcomes",
-        "author": "Anonymous parent",
-        "source": "scripts/pdf/lib_supabase_rows.py",
-        "court_or_county": "Douglas and Shawnee County"
       },
       {
         "comment_text": "Wrongful reporting, dismissal of evidence",
@@ -177,16 +171,8 @@
         "kind": "comment"
       },
       {
-        "body": "Ignored evidence, no communication, increased custody to harmful parent, sealed report/unable to review what lead to outcomes",
-        "kind": "comment"
-      },
-      {
         "body": "Wrongful reporting, dismissal of evidence",
         "kind": "comment"
-      },
-      {
-        "body": "My custody time was decreased due to lack of investigative efforts by CPS and GAL, resulting in progressive and ongoing psychological and physical harm being inflicted upon my children.",
-        "kind": "family_report"
       },
       {
         "body": "The only power I truly have, is that over myself, and lucky for me, and you, we can choose peace NO MATTER WHAT ANYONE ELSE IS CHOOSING. Make your reality what you want it to be, once choice at a time.",
@@ -207,9 +193,13 @@
       {
         "body": "My children’s childhood was stolen from them. They were taken on false allegations over 3 years. Which were all determined unsubstantiated- they still have not returned home. They have been withheld court ordered therapy treatment for 3 years with no enforcement that could help them heal",
         "kind": "family_report"
+      },
+      {
+        "body": "When systems meant to protect children fail to conduct a full and fair investigation and rely on biased recommendations, the result is devastating. My children are struggling emotionally, and I live with the daily pain of being separated from them despite having been their primary caregiver.",
+        "kind": "family_report"
       }
     ],
-    "quote_page_count": 8
+    "quote_page_count": 9
   },
   "cta": "STANDWITHMEG.COM ↗"
 }

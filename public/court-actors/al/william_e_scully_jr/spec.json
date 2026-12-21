@@ -13,10 +13,10 @@
     "state": "Alabama",
     "state_abbr": "AL",
     "mention_count": 21,
-    "family_count": 16,
-    "public_family_count": 16,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 21,
+    "family_count": 39,
+    "public_family_count": 39,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 39,
     "supabase_row_ids": [
       "c1ad63c0-0458-4e7d-80b8-1a20ff40ed7a",
       "00e75318-ba1f-4fff-9a7f-ac4239e19cfe",
@@ -44,26 +44,27 @@
     "actor_bucket_key": null
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-xuswdmb1/New Final Post and Capcut template/export/william_e_scully_jr/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/william_e_scully_jr/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "AL",
-    "state_family_count": 196,
-    "median_financial_loss": 51000,
-    "median_burden_sample_size": 87,
+    "state_family_count": 194,
+    "median_financial_loss": 50500,
+    "median_burden_sample_size": 86,
     "median_months_lost": 14,
-    "pro_se_pct": 38.3,
-    "pro_se_count": 75,
+    "pro_se_pct": 37.6,
+    "pro_se_count": 73,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 196
+    "movement_total": 6908,
+    "total_submissions": 194
   },
-  "movement_total": 7029,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 21,
-    "actor_report_count": 21,
-    "family_count": 16,
+    "report_count": 39,
+    "actor_report_count": 39,
+    "family_count": 39,
     "family_reports": [
       {
         "body": "William E Scully is deleting documents from the record. Siding with dhr although there is no evidence just false accusations that has never been proven to be true. Terminating my parental rights instead of reunification to families",

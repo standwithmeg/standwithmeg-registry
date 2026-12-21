@@ -13,15 +13,15 @@
     "state": "KS",
     "state_abbr": "KS",
     "mention_count": 4,
-    "family_count": 4,
-    "public_family_count": 4,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 4,
+    "family_count": 10,
+    "public_family_count": 10,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 10,
     "supabase_row_ids": [
       "a23c4562-4a4c-4b24-9134-848cd7e83bc6",
       "d096de7f-a7f7-4b8d-875d-bbb6ed706bc5",
-      "00143871-3265-48f0-aef0-ed6b5b07204c",
-      "3169feef-c25d-4c9e-9a86-b019adf84ece"
+      "3169feef-c25d-4c9e-9a86-b019adf84ece",
+      "00143871-3265-48f0-aef0-ed6b5b07204c"
     ],
     "actor_row_id": null,
     "actor_bucket_key": "mary mativi|KS"
@@ -33,20 +33,21 @@
   },
   "state_stats": {
     "state_abbr": "KS",
-    "state_family_count": 304,
-    "median_financial_loss": 98800,
-    "median_burden_sample_size": 155,
-    "median_months_lost": 20,
-    "pro_se_pct": 48.0,
-    "pro_se_count": 146,
+    "state_family_count": 293,
+    "median_financial_loss": 97205,
+    "median_burden_sample_size": 146,
+    "median_months_lost": 19,
+    "pro_se_pct": 48.1,
+    "pro_se_count": 141,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 304
+    "movement_total": 6908,
+    "total_submissions": 293
   },
-  "movement_total": 7037,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 4,
-    "actor_report_count": 4,
-    "family_count": 4,
+    "report_count": 10,
+    "actor_report_count": 10,
+    "family_count": 10,
     "family_reports": [
       {
         "body": "My children’s childhood was stolen from them. They were taken on false allegations over 3 years. Which were all determined unsubstantiated- they still have not returned home. They have been withheld court ordered therapy treatment for 3 years with no enforcement that could help them heal",

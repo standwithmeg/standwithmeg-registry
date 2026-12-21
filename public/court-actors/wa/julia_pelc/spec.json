@@ -13,10 +13,10 @@
     "state": "WA",
     "state_abbr": "WA",
     "mention_count": 2,
-    "family_count": 2,
-    "public_family_count": 2,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 2,
+    "family_count": 7,
+    "public_family_count": 7,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 7,
     "supabase_row_ids": [
       "0197bb7a-8bde-43d8-b8f1-4e1d25acc6df",
       "07e76fd2-5edf-4cb1-8125-b96e5ee1d929"
@@ -31,20 +31,21 @@
   },
   "state_stats": {
     "state_abbr": "WA",
-    "state_family_count": 167,
+    "state_family_count": 164,
     "median_financial_loss": 125850,
     "median_burden_sample_size": 92,
     "median_months_lost": 18,
-    "pro_se_pct": 59.3,
-    "pro_se_count": 99,
+    "pro_se_pct": 58.5,
+    "pro_se_count": 96,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 167
+    "movement_total": 6908,
+    "total_submissions": 164
   },
-  "movement_total": 6987,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 2,
-    "actor_report_count": 2,
-    "family_count": 2,
+    "report_count": 7,
+    "actor_report_count": 7,
+    "family_count": 7,
     "family_reports": [
       {
         "body": "DCYF Brought 160 children over from a different county and placed them in foster care in spokane county. It added 30 extra cases on to the workers already thirty caseloads , which doubled their load and gives them no time for reunification efforts. The removals from another county is suspicious. The workers are not being transparent.They have been scrutinized multiple times in court recently for providing false information , and I witnessed the judge do nothing",

@@ -13,10 +13,10 @@
     "state": "CT",
     "state_abbr": "CT",
     "mention_count": 11,
-    "family_count": 9,
-    "public_family_count": 9,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 11,
+    "family_count": 8,
+    "public_family_count": 8,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 8,
     "supabase_row_ids": [
       "6da914c4-6428-4620-b53c-c4f2d21518cc",
       "18bc8b64-7cb8-42c7-be89-95cf8c756ceb",
@@ -34,26 +34,27 @@
     "actor_bucket_key": "ronald kowalski|CT"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-8trzrfg8/New Final Post and Capcut template/export/ronald_kowalski/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/ronald_kowalski/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "CT",
-    "state_family_count": 77,
-    "median_financial_loss": 220000,
-    "median_burden_sample_size": 42,
-    "median_months_lost": 24,
+    "state_family_count": 74,
+    "median_financial_loss": 213250,
+    "median_burden_sample_size": 40,
+    "median_months_lost": 20,
     "pro_se_pct": 66.2,
-    "pro_se_count": 51,
+    "pro_se_count": 49,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 77
+    "movement_total": 6908,
+    "total_submissions": 74
   },
-  "movement_total": 6948,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 11,
-    "actor_report_count": 11,
-    "family_count": 9,
+    "report_count": 8,
+    "actor_report_count": 8,
+    "family_count": 8,
     "family_reports": [
       {
         "body": "Connecticut's custody industry, particularly the Fairfield County bar, has made me lose my faith in humanity. It is a system fueled not by children's needs and safety, but by money, false parental alienation claims against mothers, and referrals.",
@@ -124,12 +125,6 @@
         "court_or_county": "Stamford family court"
       },
       {
-        "comment_text": "Denied a motion about imminent harm to my child because the heading wasn’t formatted correctly with no concern to the damage being done to the child",
-        "author": "Anonymous parent",
-        "source": "scripts/pdf/lib_supabase_rows.py",
-        "court_or_county": "Stamford"
-      },
-      {
         "comment_text": "Made sua sponte orders with no hearing, makes key decisions in chambers with attorneys that went strongly against my wishes.",
         "author": "Anonymous parent",
         "source": "scripts/pdf/lib_supabase_rows.py",
@@ -182,10 +177,6 @@
       },
       {
         "body": "Same judge as Ronald kowalksi Denied motions continuously with no explanation and denied my right to even speak at hearings leading to bankruptcy for myself and my children",
-        "kind": "comment"
-      },
-      {
-        "body": "Denied a motion about imminent harm to my child because the heading wasn’t formatted correctly with no concern to the damage being done to the child",
         "kind": "comment"
       },
       {

@@ -13,10 +13,10 @@
     "state": "Oklahoma",
     "state_abbr": "OK",
     "mention_count": 3,
-    "family_count": 3,
-    "public_family_count": 3,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 3,
+    "family_count": 7,
+    "public_family_count": 7,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 7,
     "supabase_row_ids": [
       "1aa8c3b5-bd17-4f78-98bf-9fba3586c3aa",
       "10f0e82c-c841-4810-ab6d-0f94386a3cf5",
@@ -26,26 +26,27 @@
     "actor_bucket_key": "keli kelso|OK"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-ava69nrz/New Final Post and Capcut template/export/kelli_kelso/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/kelli_kelso/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "OK",
-    "state_family_count": 268,
-    "median_financial_loss": 101250,
-    "median_burden_sample_size": 143,
+    "state_family_count": 265,
+    "median_financial_loss": 101500,
+    "median_burden_sample_size": 141,
     "median_months_lost": 16,
-    "pro_se_pct": 39.6,
-    "pro_se_count": 106,
+    "pro_se_pct": 39.2,
+    "pro_se_count": 104,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 268
+    "movement_total": 6908,
+    "total_submissions": 265
   },
-  "movement_total": 7016,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 3,
-    "actor_report_count": 3,
-    "family_count": 3,
+    "report_count": 7,
+    "actor_report_count": 7,
+    "family_count": 7,
     "family_reports": [
       {
         "body": "Has caused me and my daughter ongoing trauma for the last six years. I’ve had to watch my daughter, lose the light from her eyes because of these people while I try desperately to save what’s left.",
@@ -58,14 +59,14 @@
       {
         "comment_text": "Horrible attorney made deal with the other Attorney behind the table in my divorce. Did not fight for my child does not care about anything about the money. She is the reason we are still stuck in this horrible position six years later. Lied and told me that the judge would not honor the GAL’s recommendation never even got to speak to the judge. My attorney made a deal with his attorney for [redacted] against the GAL‘s recommendations and led me to believe there was no choice",
         "author": "Anonymous parent",
-        "source": "court_actors.notes"
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Cleveland County"
       }
     ]
   },
   "export_dir": "New Final Post and Capcut template/export/kelli_kelso",
   "unresolved": [
-    "public_family_count_api: no actors returned for state='OK'",
-    "pdf_public_actor: no 'Kellie Kelso' in cache for OK"
+    "public_family_count_api: no actors returned for state='OK'"
   ],
   "guardrails": {
     "voice": "families reported / submitted / alleged — never 'this person did X'",

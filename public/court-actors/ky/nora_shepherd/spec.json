@@ -13,10 +13,10 @@
     "state": "KY",
     "state_abbr": "KY",
     "mention_count": 0,
-    "family_count": 0,
-    "public_family_count": 0,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 0,
+    "family_count": 11,
+    "public_family_count": 11,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 11,
     "supabase_row_ids": [],
     "actor_row_id": null,
     "actor_bucket_key": "nora shepherd|KY"
@@ -28,20 +28,21 @@
   },
   "state_stats": {
     "state_abbr": "KY",
-    "state_family_count": 145,
-    "median_financial_loss": 85000,
-    "median_burden_sample_size": 61,
+    "state_family_count": 144,
+    "median_financial_loss": 85550,
+    "median_burden_sample_size": 60,
     "median_months_lost": 18,
-    "pro_se_pct": 41.4,
-    "pro_se_count": 60,
+    "pro_se_pct": 41.0,
+    "pro_se_count": 59,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 145
+    "movement_total": 6908,
+    "total_submissions": 144
   },
-  "movement_total": 7025,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 0,
-    "actor_report_count": 0,
-    "family_count": 0,
+    "report_count": 11,
+    "actor_report_count": 11,
+    "family_count": 11,
     "family_reports": [],
     "public_comments": []
   },
@@ -49,8 +50,7 @@
   "unresolved": [
     "public_family_count_api: no actors returned for state='KY'",
     "family_reports: no submission_ids on actor",
-    "public_comments: no merged comments or raw notes available",
-    "pdf_public_actor: no 'Nora J. Shepard' in cache for KY"
+    "public_comments: no merged comments or raw notes available"
   ],
   "guardrails": {
     "voice": "families reported / submitted / alleged — never 'this person did X'",

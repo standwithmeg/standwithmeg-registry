@@ -13,10 +13,10 @@
     "state": "Nebraska",
     "state_abbr": "NE",
     "mention_count": 5,
-    "family_count": 5,
-    "public_family_count": 5,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 5,
+    "family_count": 7,
+    "public_family_count": 7,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 7,
     "supabase_row_ids": [
       "7931607c-ce23-402d-95ad-7ea9a6bf3869",
       "26b12126-c65c-4d06-9d8d-2d1cb17987f5",
@@ -28,7 +28,7 @@
     "actor_bucket_key": "james worden|NE"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-8trzrfg8/New Final Post and Capcut template/export/james_worden/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/james_worden/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
@@ -41,13 +41,14 @@
     "pro_se_pct": 46.6,
     "pro_se_count": 27,
     "source": "scripts/pdf/state_stats_for_share.py",
+    "movement_total": 6908,
     "total_submissions": 58
   },
-  "movement_total": 6948,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 5,
-    "actor_report_count": 5,
-    "family_count": 5,
+    "report_count": 7,
+    "actor_report_count": 7,
+    "family_count": 7,
     "family_reports": [
       {
         "body": "Audrey would argue with the judges like her word was final say. She needs fired",

@@ -13,10 +13,10 @@
     "state": "VA",
     "state_abbr": "VA",
     "mention_count": 1,
-    "family_count": 1,
-    "public_family_count": 1,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 1,
+    "family_count": 3,
+    "public_family_count": 3,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 3,
     "supabase_row_ids": [
       "4c099191-a2fb-45d4-8f98-40b353ef740d"
     ],
@@ -30,20 +30,21 @@
   },
   "state_stats": {
     "state_abbr": "VA",
-    "state_family_count": 161,
-    "median_financial_loss": 139000,
-    "median_burden_sample_size": 61,
+    "state_family_count": 157,
+    "median_financial_loss": 145325,
+    "median_burden_sample_size": 60,
     "median_months_lost": 24,
-    "pro_se_pct": 64.0,
-    "pro_se_count": 103,
+    "pro_se_pct": 63.7,
+    "pro_se_count": 100,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 161
+    "movement_total": 6908,
+    "total_submissions": 157
   },
-  "movement_total": 7004,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 1,
-    "actor_report_count": 1,
-    "family_count": 1,
+    "report_count": 3,
+    "actor_report_count": 3,
+    "family_count": 3,
     "family_reports": [
       {
         "body": "This system has failed my young daughter and myself, “time always tells the truth” a has clearly proven that corruption is prominent and rampant. This system has proven that is it more profitable to be unlawful and corrupt vs upholding or practicing lawfully to protect children and parents from the abusive individuals that are somehow very able to exploit the power in system that seems to side with child trafficking rather to honor the sworn oath these individuals have taken which has proven to mean nothing anymore because these individuals ability to look away and allowing a child to be abused say it all.",

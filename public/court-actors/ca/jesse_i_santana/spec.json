@@ -13,10 +13,10 @@
     "state": "California",
     "state_abbr": "CA",
     "mention_count": 8,
-    "family_count": 6,
-    "public_family_count": 6,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 8,
+    "family_count": 5,
+    "public_family_count": 5,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 5,
     "supabase_row_ids": [
       "d75c3213-cd6d-4736-842f-da2da234e063",
       "d9103b4a-e868-4fcf-80f3-0f8302780ff8",
@@ -31,26 +31,27 @@
     "actor_bucket_key": "jese santana|CA"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-e4kkpjuk/New Final Post and Capcut template/export/jesse_i_santana/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/jesse_i_santana/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "CA",
-    "state_family_count": 559,
-    "median_financial_loss": 226500,
-    "median_burden_sample_size": 245,
+    "state_family_count": 551,
+    "median_financial_loss": 222000,
+    "median_burden_sample_size": 241,
     "median_months_lost": 20,
-    "pro_se_pct": 59.6,
-    "pro_se_count": 333,
+    "pro_se_pct": 59.7,
+    "pro_se_count": 329,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 559
+    "movement_total": 6908,
+    "total_submissions": 551
   },
-  "movement_total": 7045,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 8,
-    "actor_report_count": 8,
-    "family_count": 6,
+    "report_count": 5,
+    "actor_report_count": 5,
+    "family_count": 5,
     "family_reports": [
       {
         "body": "This has torched generations ahead of me. Completely dismantling my childrens safety of what truth and good parents are supposed to be. Having their mother make such forged and false statements to take them from their very affectionate and loving father is insane. The court enables this.",
@@ -91,19 +92,13 @@
     ],
     "public_comments": [
       {
-        "comment_text": "Has used clear breach of proper ethics to serve default judgments, does not communicate to pro per or pro se and frequently abuses \"sharp tactics\" and dishonest practices during custody and divorce hearings. Due process does not exist here. Evidence didnt exist for DVROs and no authentic evidence was used. Heavily linked to other criminal organizations. Wife charged for forging documents on a felony level at which docs were used to gain DVRO and custody of children. Santana allows women to bankrupt men and takes children from the healthy parent. Constantly siding with the women and disregards men’s testimony and facts of evidence. Allows false evidence of texts and false allegations in and using as evidence against other party.",
-        "author": "Anonymous parent",
-        "source": "scripts/pdf/lib_supabase_rows.py",
-        "court_or_county": "Sutter"
-      },
-      {
-        "comment_text": "Lack of due process, abuse of authority, embroilment. Access granted to our abuser during an active DVRO order with no contact (issued by the now retired judge). No 3044 findings, no change in circumstances warranting hearings, no due process. Ex recieved a felony and has documented abuse on file but my daughter and I were ordered to go to reunification therapy.",
+        "comment_text": "Hes terribly biased to women and allows fraudulent behavior from bar members against pro se litigants. This is a judge who is linked to cartel and other bad faith behavior in community. Has used clear breach of proper ethics to serve default judgments, does not communicate to pro per or pro se and frequently abuses \"sharp tactics\" and dishonest practices during custody and divorce hearings. Due process does not exist here. Evidence didnt exist for DVROs and no authentic evidence was used. Heavily linked to other criminal organizations. Wife charged for forging documents on a felony level at which docs were used to gain DVRO and custody of children. Santana allows women to bankrupt men and takes children from the healthy parent. Constantly siding with the women and disregards men’s testimony and facts of evidence. Allows false evidence of texts and false allegations in and using as evidence against other party. Favors women and attorneys.",
         "author": "Anonymous parent",
         "source": "scripts/pdf/lib_supabase_rows.py",
         "court_or_county": "Sutter County"
       },
       {
-        "comment_text": "Hes terribly biased to women and allows fraudulent behavior from bar members against pro se litigants. This is a judge who is linked to cartel and other bad faith behavior in community.",
+        "comment_text": "Lack of due process, abuse of authority, embroilment. Access granted to our abuser during an active DVRO order with no contact (issued by the now retired judge). No 3044 findings, no change in circumstances warranting hearings, no due process. Ex recieved a felony and has documented abuse on file but my daughter and I were ordered to go to reunification therapy.",
         "author": "Anonymous parent",
         "source": "scripts/pdf/lib_supabase_rows.py",
         "court_or_county": "Sutter County"
@@ -116,12 +111,6 @@
       },
       {
         "comment_text": "Lack of due process, embroiled, abuse of authority. Forced victims into contact with their abuser. Yelled in court.",
-        "author": "Anonymous parent",
-        "source": "scripts/pdf/lib_supabase_rows.py",
-        "court_or_county": "Sutter County"
-      },
-      {
-        "comment_text": "Favors women and attorneys.",
         "author": "Anonymous parent",
         "source": "scripts/pdf/lib_supabase_rows.py",
         "court_or_county": "Sutter County"
@@ -150,15 +139,11 @@
   "render": {
     "selected_quotes": [
       {
-        "body": "Has used clear breach of proper ethics to serve default judgments, does not communicate to pro per or pro se and frequently abuses \"sharp tactics\" and dishonest practices during custody and divorce hearings. Due process does not exist here. Evidence didnt exist for DVROs and no authentic evidence was used. Heavily linked to other criminal organizations. Wife charged for forging documents on a felony level at which docs were used to gain DVRO and custody of children. Santana allows women to bankrupt men and takes children from the healthy parent. Constantly siding with the women and disregards men’s testimony and facts of evidence. Allows false evidence of texts and false allegations in and using as evidence against other party.",
+        "body": "Hes terribly biased to women and allows fraudulent behavior from bar members against pro se litigants. This is a judge who is linked to cartel and other bad faith behavior in community. Has used clear breach of proper ethics to serve default judgments, does not communicate to pro per or pro se and frequently abuses \"sharp tactics\" and dishonest practices during custody and divorce hearings. Due process does not exist here. Evidence didnt exist for DVROs and no authentic evidence was used. Heavily linked to other criminal organizations. Wife charged for forging documents on a felony level at which docs were used to gain DVRO and custody of children. Santana allows women to bankrupt men and takes children from the healthy parent. Constantly siding with the women and disregards men’s testimony and facts of evidence. Allows false evidence of texts and false allegations in and using as evidence against other party. Favors women and attorneys.",
         "kind": "comment"
       },
       {
         "body": "Lack of due process, abuse of authority, embroilment. Access granted to our abuser during an active DVRO order with no contact (issued by the now retired judge). No 3044 findings, no change in circumstances warranting hearings, no due process. Ex recieved a felony and has documented abuse on file but my daughter and I were ordered to go to reunification therapy.",
-        "kind": "comment"
-      },
-      {
-        "body": "Hes terribly biased to women and allows fraudulent behavior from bar members against pro se litigants. This is a judge who is linked to cartel and other bad faith behavior in community.",
         "kind": "comment"
       },
       {

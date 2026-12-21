@@ -13,10 +13,10 @@
     "state": "South Carolina",
     "state_abbr": "SC",
     "mention_count": 4,
-    "family_count": 4,
-    "public_family_count": 4,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 4,
+    "family_count": 6,
+    "public_family_count": 6,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 6,
     "supabase_row_ids": [
       "cf035421-ca71-4396-bfbf-997853fb9111",
       "d686eb6a-7ea6-4bc1-b54a-be6c0a07c3ff",
@@ -27,26 +27,27 @@
     "actor_bucket_key": "stephanie fajardo|SC"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-nark9ogp/New Final Post and Capcut template/export/stephanie_fajardo/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/stephanie_fajardo/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "SC",
-    "state_family_count": 143,
-    "median_financial_loss": 102000,
-    "median_burden_sample_size": 90,
-    "median_months_lost": 18,
-    "pro_se_pct": 54.5,
-    "pro_se_count": 78,
+    "state_family_count": 140,
+    "median_financial_loss": 99000,
+    "median_burden_sample_size": 87,
+    "median_months_lost": 19,
+    "pro_se_pct": 54.3,
+    "pro_se_count": 76,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 143
+    "movement_total": 6908,
+    "total_submissions": 140
   },
-  "movement_total": 7004,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 4,
-    "actor_report_count": 4,
-    "family_count": 4,
+    "report_count": 6,
+    "actor_report_count": 6,
+    "family_count": 6,
     "family_reports": [
       {
         "body": "It has crushed me and torn me down to pieces. I still have my belongings in the house from 3 yrs ago because my ex is that dangerous. My son is scared for his life living with his father 65% of the time. He has had to lie about things he knows are not true to the sake of his life being in danger. He is forced to be around my abusive father against his will. My son has had 3 unknown causes of injury. My ex keeps needles for illegal drugs on the counter in the bathroom next to my son’s toothbrush. My son has missed over 20 days of school majority with his father in the last 3 school years.",

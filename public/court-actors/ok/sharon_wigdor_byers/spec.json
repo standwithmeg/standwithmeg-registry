@@ -13,10 +13,10 @@
     "state": "OK",
     "state_abbr": "OK",
     "mention_count": 1,
-    "family_count": 1,
-    "public_family_count": 1,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 1,
+    "family_count": 6,
+    "public_family_count": 6,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 6,
     "supabase_row_ids": [
       "b0dc972d-4c39-4c4e-8c34-386d755549aa"
     ],
@@ -30,20 +30,21 @@
   },
   "state_stats": {
     "state_abbr": "OK",
-    "state_family_count": 268,
-    "median_financial_loss": 101250,
-    "median_burden_sample_size": 143,
+    "state_family_count": 265,
+    "median_financial_loss": 101500,
+    "median_burden_sample_size": 141,
     "median_months_lost": 16,
-    "pro_se_pct": 39.6,
-    "pro_se_count": 106,
+    "pro_se_pct": 39.2,
+    "pro_se_count": 104,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 268
+    "movement_total": 6908,
+    "total_submissions": 265
   },
-  "movement_total": 7016,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 1,
-    "actor_report_count": 1,
-    "family_count": 1,
+    "report_count": 6,
+    "actor_report_count": 6,
+    "family_count": 6,
     "family_reports": [
       {
         "body": "My child was apart of a very close family she has multiple siblings, grand parents nieces&nephews that she spent time with daily bonds that were thought to be unbreakable.all my child has every known is this side of her family mother family wasn't in the picture for child or mother.My child and I went from me being primary care giver physically and financially to seeing me once a week for 1 hour in a room locked up with a total stranger I have to watch my kid break every week when that hour up and I seem to be the only one who cares my child mental health is being wrecked but they tell me she 4 good thing she won't remember wth",

@@ -13,10 +13,10 @@
     "state": "Texas",
     "state_abbr": "TX",
     "mention_count": 5,
-    "family_count": 4,
-    "public_family_count": 4,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 5,
+    "family_count": 7,
+    "public_family_count": 7,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 7,
     "supabase_row_ids": [
       "86e4c73b-dfd0-4e3c-95d6-f9ae8a88ffb9",
       "a963eac0-5b3b-412b-a024-962e1f46c786",
@@ -28,26 +28,27 @@
     "actor_bucket_key": "kely bernstein|TX"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-e4kkpjuk/New Final Post and Capcut template/export/kelly_bernstein/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/kelly_bernstein/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "TX",
-    "state_family_count": 385,
-    "median_financial_loss": 125265,
-    "median_burden_sample_size": 183,
+    "state_family_count": 376,
+    "median_financial_loss": 129000,
+    "median_burden_sample_size": 179,
     "median_months_lost": 18,
-    "pro_se_pct": 46.8,
-    "pro_se_count": 180,
+    "pro_se_pct": 46.0,
+    "pro_se_count": 173,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 385
+    "movement_total": 6908,
+    "total_submissions": 376
   },
-  "movement_total": 7045,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 5,
-    "actor_report_count": 5,
-    "family_count": 4,
+    "report_count": 7,
+    "actor_report_count": 7,
+    "family_count": 7,
     "family_reports": [
       {
         "body": "There are serious concerns about how Karl Hays and his appointed GALs such as Tahlia Stewart approach these cases. It often feels as though reports of abuse are met with skepticism rather than careful consideration, and that the legal process is being shaped to fit a specific narrative rather than the full set of facts. It is deeply troubling to see any position of authority used in a way that could undermine trust in the process.",

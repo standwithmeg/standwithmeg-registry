@@ -13,10 +13,10 @@
     "state": "Tennessee",
     "state_abbr": "TN",
     "mention_count": 10,
-    "family_count": 7,
-    "public_family_count": 7,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 10,
+    "family_count": 16,
+    "public_family_count": 16,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 16,
     "supabase_row_ids": [
       "40c00084-1caf-485b-add0-b8da57212a86",
       "36b1cc60-cb03-4b14-91a3-b11dd4fc38ca",
@@ -33,26 +33,27 @@
     "actor_bucket_key": "angela blevins|TN"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-e4kkpjuk/New Final Post and Capcut template/export/magistrate_angela_blevins/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/magistrate_angela_blevins/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "TN",
-    "state_family_count": 166,
+    "state_family_count": 163,
     "median_financial_loss": 86750,
     "median_burden_sample_size": 67,
     "median_months_lost": 16,
-    "pro_se_pct": 40.4,
-    "pro_se_count": 67,
+    "pro_se_pct": 40.5,
+    "pro_se_count": 66,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 166
+    "movement_total": 6908,
+    "total_submissions": 163
   },
-  "movement_total": 7045,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 10,
-    "actor_report_count": 10,
-    "family_count": 7,
+    "report_count": 16,
+    "actor_report_count": 16,
+    "family_count": 16,
     "family_reports": [
       {
         "body": "My infant died and then DCS decided to take my other son on grounds of “substance abuse and unsafe sleep”",
@@ -87,36 +88,34 @@
     ],
     "public_comments": [
       {
-        "comment_text": "Magistrate Blevens combined Two separate cases to the detriment of my son, but for her own convenience. Magistrate Blevens removed my son from the home against protocol. There is definitely judicial Bias, in my opinion.",
+        "comment_text": "She ignored evidence contradicting dcs's alleged drug test she did not listen to my a&d assessor she labeled me as incredible for no reason She ignored a negative drug screen that was submitted by my attorney she deemed me uncredible because I didn't fill out custody papers correctly and kept my kids in custody and threatened me saying that my rights could be terminated and I needed to watch myself",
         "author": "Anonymous parent",
-        "source": "court_actors.notes"
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Knox"
       },
       {
         "comment_text": "She would not let us testify in our own defense. And was making joking remarks about how there was no way we were getting our kids back. She is corrupt, an absolute deviant, and should be in prison - has no business medling with families' lives.",
         "author": "Anonymous parent",
-        "source": "court_actors.notes"
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Knox County Juvenile Court"
       },
       {
-        "comment_text": "She ignored a negative drug screen that was submitted by my attorney she deemed me uncredible because I didn't fill out custody papers correctly and kept my kids in custody and threatened me saying that my rights could be terminated and I needed to watch myself",
+        "comment_text": "Magistrate Blevens combined Two separate cases to the detriment of my son, but for her own convenience. Magistrate Blevens removed my son from the home against protocol. There is definitely judicial Bias, in my opinion.",
         "author": "Anonymous parent",
-        "source": "court_actors.notes"
-      },
-      {
-        "comment_text": "She ignored evidence contradicting dcs's alleged drug test she did not listen to my a&d assessor she labeled me as incredible for no reason",
-        "author": "Anonymous parent",
-        "source": "court_actors.notes"
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Knox"
       },
       {
         "comment_text": "Signed the order to remove the girls, twice, without, cause, due process, or investigation",
         "author": "Anonymous parent",
-        "source": "court_actors.notes"
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Knox County Family Court"
       }
     ]
   },
   "export_dir": "New Final Post and Capcut template/export/magistrate_angela_blevins",
   "unresolved": [
-    "public_family_count_api: no actors returned for state='TN'",
-    "pdf_public_actor: no 'Angela Blevins - magistrate' in cache for TN"
+    "public_family_count_api: no actors returned for state='TN'"
   ],
   "guardrails": {
     "voice": "families reported / submitted / alleged — never 'this person did X'",
@@ -136,7 +135,7 @@
   "render": {
     "selected_quotes": [
       {
-        "body": "Magistrate Blevens combined Two separate cases to the detriment of my son, but for her own convenience. Magistrate Blevens removed my son from the home against protocol. There is definitely judicial Bias, in my opinion.",
+        "body": "She ignored evidence contradicting dcs's alleged drug test she did not listen to my a&d assessor she labeled me as incredible for no reason She ignored a negative drug screen that was submitted by my attorney she deemed me uncredible because I didn't fill out custody papers correctly and kept my kids in custody and threatened me saying that my rights could be terminated and I needed to watch myself",
         "kind": "comment"
       },
       {
@@ -144,11 +143,7 @@
         "kind": "comment"
       },
       {
-        "body": "She ignored a negative drug screen that was submitted by my attorney she deemed me uncredible because I didn't fill out custody papers correctly and kept my kids in custody and threatened me saying that my rights could be terminated and I needed to watch myself",
-        "kind": "comment"
-      },
-      {
-        "body": "She ignored evidence contradicting dcs's alleged drug test she did not listen to my a&d assessor she labeled me as incredible for no reason",
+        "body": "Magistrate Blevens combined Two separate cases to the detriment of my son, but for her own convenience. Magistrate Blevens removed my son from the home against protocol. There is definitely judicial Bias, in my opinion.",
         "kind": "comment"
       },
       {

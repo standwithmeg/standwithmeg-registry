@@ -13,10 +13,10 @@
     "state": "IN",
     "state_abbr": "IN",
     "mention_count": 2,
-    "family_count": 2,
-    "public_family_count": 2,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 2,
+    "family_count": 3,
+    "public_family_count": 3,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 3,
     "supabase_row_ids": [
       "3cec5754-ba21-41ec-af46-928269838afe",
       "5e7b7e0e-7127-48ec-aa9d-9a2d7cbb90fb"
@@ -31,20 +31,21 @@
   },
   "state_stats": {
     "state_abbr": "IN",
-    "state_family_count": 217,
+    "state_family_count": 214,
     "median_financial_loss": 77000,
-    "median_burden_sample_size": 106,
+    "median_burden_sample_size": 104,
     "median_months_lost": 19,
-    "pro_se_pct": 50.7,
-    "pro_se_count": 110,
+    "pro_se_pct": 50.9,
+    "pro_se_count": 109,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 217
+    "movement_total": 6908,
+    "total_submissions": 214
   },
-  "movement_total": 7025,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 2,
-    "actor_report_count": 2,
-    "family_count": 2,
+    "report_count": 3,
+    "actor_report_count": 3,
+    "family_count": 3,
     "family_reports": [
       {
         "body": "Orchestrated intentional child abuse & neglect, trafficking, elderly abuse, legal abuse financial abuse: laundering, extortion, mail fraud, attempted murder, sabotage, discrimination, torture, consumer fraud",
@@ -61,13 +62,7 @@
     ],
     "public_comments": [
       {
-        "comment_text": "Racketeering, conspiracies to commit murders, attempted and threats for guardianship, tampering with record, falsification, harassment and intimidation, suppression, due process violations, extortion, theft, laundering, trafficking of human and children (“CHINS”, “adoption”, “juvenile delinquency”, “TPR”, paternity, identity theft, etc.), mail fraud, RICO RECORDED",
-        "author": "Anonymous parent",
-        "source": "scripts/pdf/lib_supabase_rows.py",
-        "court_or_county": "Lake County"
-      },
-      {
-        "comment_text": "Colluded, suppressed evidence and falsified an unsubstantiated report in favor of the perpetrators.",
+        "comment_text": "Colluded, suppressed evidence and falsified an unsubstantiated report in favor of the perpetrators. Racketeering, conspiracies to commit murders, attempted and threats for guardianship, tampering with record, falsification, harassment and intimidation, suppression, due process violations, extortion, theft, laundering, trafficking of human and children (“CHINS”, “adoption”, “juvenile delinquency”, “TPR”, paternity, identity theft, etc.), mail fraud, RICO RECORDED",
         "author": "Anonymous parent",
         "source": "scripts/pdf/lib_supabase_rows.py",
         "court_or_county": "Lake County"
@@ -96,11 +91,7 @@
   "render": {
     "selected_quotes": [
       {
-        "body": "Racketeering, conspiracies to commit murders, attempted and threats for guardianship, tampering with record, falsification, harassment and intimidation, suppression, due process violations, extortion, theft, laundering, trafficking of human and children (“CHINS”, “adoption”, “juvenile delinquency”, “TPR”, paternity, identity theft, etc.), mail fraud, RICO RECORDED",
-        "kind": "comment"
-      },
-      {
-        "body": "Colluded, suppressed evidence and falsified an unsubstantiated report in favor of the perpetrators.",
+        "body": "Colluded, suppressed evidence and falsified an unsubstantiated report in favor of the perpetrators. Racketeering, conspiracies to commit murders, attempted and threats for guardianship, tampering with record, falsification, harassment and intimidation, suppression, due process violations, extortion, theft, laundering, trafficking of human and children (“CHINS”, “adoption”, “juvenile delinquency”, “TPR”, paternity, identity theft, etc.), mail fraud, RICO RECORDED",
         "kind": "comment"
       },
       {

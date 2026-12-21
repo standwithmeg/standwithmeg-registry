@@ -15,8 +15,8 @@
     "mention_count": 4,
     "family_count": 3,
     "public_family_count": 3,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 4,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 3,
     "supabase_row_ids": [
       "898e18a5-b863-46de-aec6-e6b474c1639d",
       "42967ed0-db7e-4b29-8820-51caa3c87d01",
@@ -27,25 +27,26 @@
     "actor_bucket_key": null
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-e4kkpjuk/New Final Post and Capcut template/export/daren_adkins/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/daren_adkins/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "MO",
-    "state_family_count": 345,
-    "median_financial_loss": 66325,
-    "median_burden_sample_size": 170,
+    "state_family_count": 339,
+    "median_financial_loss": 70400,
+    "median_burden_sample_size": 167,
     "median_months_lost": 21,
-    "pro_se_pct": 48.4,
-    "pro_se_count": 167,
+    "pro_se_pct": 49.0,
+    "pro_se_count": 166,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 345
+    "movement_total": 6908,
+    "total_submissions": 339
   },
-  "movement_total": 7045,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 4,
-    "actor_report_count": 4,
+    "report_count": 3,
+    "actor_report_count": 3,
     "family_count": 3,
     "family_reports": [
       {

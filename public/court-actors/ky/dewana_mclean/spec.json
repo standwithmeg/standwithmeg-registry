@@ -13,10 +13,10 @@
     "state": "KY",
     "state_abbr": "KY",
     "mention_count": 6,
-    "family_count": 4,
-    "public_family_count": 4,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 6,
+    "family_count": 3,
+    "public_family_count": 3,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 3,
     "supabase_row_ids": [
       "f521e01e-2740-4a81-946f-601f2a83415c",
       "960142ad-0ac4-40d2-9b5a-fbe6d1fcd615",
@@ -35,20 +35,21 @@
   },
   "state_stats": {
     "state_abbr": "KY",
-    "state_family_count": 145,
-    "median_financial_loss": 85000,
-    "median_burden_sample_size": 61,
+    "state_family_count": 144,
+    "median_financial_loss": 85550,
+    "median_burden_sample_size": 60,
     "median_months_lost": 18,
-    "pro_se_pct": 41.4,
-    "pro_se_count": 60,
+    "pro_se_pct": 41.0,
+    "pro_se_count": 59,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 145
+    "movement_total": 6908,
+    "total_submissions": 144
   },
-  "movement_total": 7025,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 6,
-    "actor_report_count": 6,
-    "family_count": 4,
+    "report_count": 3,
+    "actor_report_count": 3,
+    "family_count": 3,
     "family_reports": [
       {
         "body": "Destroyed my family",
@@ -71,31 +72,16 @@
     ],
     "public_comments": [
       {
-        "comment_text": "Falsifying documents",
+        "comment_text": "Biased, didn’t properly investigate Falsifying documents Lied in petitions, biased. Didn’t investigate properly, favored mom over dad despite same allegations in both homes.",
         "author": "Anonymous parent",
-        "source": "court_actors.notes"
-      },
-      {
-        "comment_text": "Didn’t investigate properly, favored mom over dad despite same allegations in both homes.",
-        "author": "Anonymous parent",
-        "source": "court_actors.notes"
-      },
-      {
-        "comment_text": "Biased, didn’t properly investigate",
-        "author": "Anonymous parent",
-        "source": "court_actors.notes"
-      },
-      {
-        "comment_text": "Lied in petitions, biased.",
-        "author": "Anonymous parent",
-        "source": "court_actors.notes"
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Clark"
       }
     ]
   },
   "export_dir": "New Final Post and Capcut template/export/dewana_mclean",
   "unresolved": [
-    "public_family_count_api: no actors returned for state='KY'",
-    "pdf_public_actor: no 'Dewanna Mclean' in cache for KY"
+    "public_family_count_api: no actors returned for state='KY'"
   ],
   "guardrails": {
     "voice": "families reported / submitted / alleged — never 'this person did X'",
@@ -115,19 +101,7 @@
   "render": {
     "selected_quotes": [
       {
-        "body": "Falsifying documents",
-        "kind": "comment"
-      },
-      {
-        "body": "Didn’t investigate properly, favored mom over dad despite same allegations in both homes.",
-        "kind": "comment"
-      },
-      {
-        "body": "Biased, didn’t properly investigate",
-        "kind": "comment"
-      },
-      {
-        "body": "Lied in petitions, biased.",
+        "body": "Biased, didn’t properly investigate Falsifying documents Lied in petitions, biased. Didn’t investigate properly, favored mom over dad despite same allegations in both homes.",
         "kind": "comment"
       },
       {
@@ -143,7 +117,7 @@
         "kind": "family_report"
       }
     ],
-    "quote_page_count": 2
+    "quote_page_count": 1
   },
   "cta": "STANDWITHMEG.COM ↗"
 }

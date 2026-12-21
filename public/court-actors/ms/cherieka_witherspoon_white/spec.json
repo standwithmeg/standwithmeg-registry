@@ -15,7 +15,7 @@
     "mention_count": 3,
     "family_count": 3,
     "public_family_count": 3,
-    "public_family_count_source": "local_resolver_fallback",
+    "public_family_count_source": "independent_reporters",
     "actor_report_count": 3,
     "supabase_row_ids": [
       "8f8779f9-561d-4ef7-a28c-63071901dff4",
@@ -26,22 +26,23 @@
     "actor_bucket_key": "cherieka witherspoon white|MS"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-lw3x968d/New Final Post and Capcut template/export/cherieka_witherspoon_white/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/cherieka_witherspoon_white/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "MS",
-    "state_family_count": 101,
-    "median_financial_loss": 36060,
-    "median_burden_sample_size": 44,
+    "state_family_count": 100,
+    "median_financial_loss": 35120,
+    "median_burden_sample_size": 43,
     "median_months_lost": 16,
-    "pro_se_pct": 38.6,
-    "pro_se_count": 39,
+    "pro_se_pct": 38.0,
+    "pro_se_count": 38,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 101
+    "movement_total": 6908,
+    "total_submissions": 100
   },
-  "movement_total": 6987,
+  "movement_total": 6908,
   "supabase": {
     "report_count": 3,
     "actor_report_count": 3,

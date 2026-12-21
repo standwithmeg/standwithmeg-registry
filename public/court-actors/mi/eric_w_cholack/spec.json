@@ -15,8 +15,8 @@
     "mention_count": 4,
     "family_count": 3,
     "public_family_count": 3,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 4,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 3,
     "supabase_row_ids": [
       "0bd11df8-68ad-45fc-bef7-bffcab8f985b",
       "c53e0b23-926c-4dd3-9910-f6c90e428a86",
@@ -27,25 +27,26 @@
     "actor_bucket_key": null
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-lw3x968d/New Final Post and Capcut template/export/eric_w_cholack/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/eric_w_cholack/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "MI",
-    "state_family_count": 203,
-    "median_financial_loss": 104500,
-    "median_burden_sample_size": 87,
+    "state_family_count": 198,
+    "median_financial_loss": 106500,
+    "median_burden_sample_size": 83,
     "median_months_lost": 18,
-    "pro_se_pct": 43.3,
-    "pro_se_count": 88,
+    "pro_se_pct": 42.9,
+    "pro_se_count": 85,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 203
+    "movement_total": 6908,
+    "total_submissions": 198
   },
-  "movement_total": 6987,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 4,
-    "actor_report_count": 4,
+    "report_count": 3,
+    "actor_report_count": 3,
     "family_count": 3,
     "family_reports": [
       {

@@ -13,10 +13,10 @@
     "state": "OK",
     "state_abbr": "OK",
     "mention_count": 2,
-    "family_count": 2,
-    "public_family_count": 0,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 2,
+    "family_count": 3,
+    "public_family_count": 3,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 3,
     "supabase_row_ids": [
       "e04e64b9-cb08-4ad4-a8eb-8e6b1d4c41f6",
       "8f4a3b14-23c1-4564-8e77-bd3968f78b53"
@@ -31,20 +31,21 @@
   },
   "state_stats": {
     "state_abbr": "OK",
-    "state_family_count": 268,
-    "median_financial_loss": 101250,
-    "median_burden_sample_size": 143,
+    "state_family_count": 265,
+    "median_financial_loss": 101500,
+    "median_burden_sample_size": 141,
     "median_months_lost": 16,
-    "pro_se_pct": 39.6,
-    "pro_se_count": 106,
+    "pro_se_pct": 39.2,
+    "pro_se_count": 104,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 268
+    "movement_total": 6908,
+    "total_submissions": 265
   },
-  "movement_total": 7016,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 2,
-    "actor_report_count": 2,
-    "family_count": 2,
+    "report_count": 3,
+    "actor_report_count": 3,
+    "family_count": 3,
     "family_reports": [
       {
         "body": "My child has been gaslit and mental/emotionally abused by my ex wife since he was 2 years old. He is 9. That is how long I have been fighting to save him from that abuse from this system. It might not seem lik alot or THAT damaging from an outsiders perspective, but my child is broken. I am his only voice and I keep getting silenced. They will not win. This system is so incredibly fucked and I will not stop fighting any kind of change.",
@@ -64,8 +65,7 @@
   },
   "export_dir": "New Final Post and Capcut template/export/michelle_l_greene",
   "unresolved": [
-    "public_family_count_api: no actors returned for state='OK'",
-    "family_count: lookup and previous spec returned 0 — using report_count=2 as fallback"
+    "public_family_count_api: no actors returned for state='OK'"
   ],
   "guardrails": {
     "voice": "families reported / submitted / alleged — never 'this person did X'",

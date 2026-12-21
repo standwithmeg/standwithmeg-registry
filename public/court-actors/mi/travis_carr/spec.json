@@ -13,10 +13,10 @@
     "state": "Michigan",
     "state_abbr": "MI",
     "mention_count": 7,
-    "family_count": 7,
-    "public_family_count": 7,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 7,
+    "family_count": 8,
+    "public_family_count": 8,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 8,
     "supabase_row_ids": [
       "dd61d479-f89e-44d6-a592-b99c761b037b",
       "4ed01b4b-ea1e-4713-a00c-d8aee0abe0c0",
@@ -30,26 +30,27 @@
     "actor_bucket_key": "travis carr|MI"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-lw3x968d/New Final Post and Capcut template/export/travis_carr/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/travis_carr/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "MI",
-    "state_family_count": 203,
-    "median_financial_loss": 104500,
-    "median_burden_sample_size": 87,
+    "state_family_count": 198,
+    "median_financial_loss": 106500,
+    "median_burden_sample_size": 83,
     "median_months_lost": 18,
-    "pro_se_pct": 43.3,
-    "pro_se_count": 88,
+    "pro_se_pct": 42.9,
+    "pro_se_count": 85,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 203
+    "movement_total": 6908,
+    "total_submissions": 198
   },
-  "movement_total": 6987,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 7,
-    "actor_report_count": 7,
-    "family_count": 7,
+    "report_count": 8,
+    "actor_report_count": 8,
+    "family_count": 8,
     "family_reports": [
       {
         "body": "The system has did nothing but ruin my life. Try to take my kid or in the middle of trying to take my kid and some false accusations boom.",

@@ -13,10 +13,10 @@
     "state": "Connecticut",
     "state_abbr": "CT",
     "mention_count": 10,
-    "family_count": 5,
-    "public_family_count": 5,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 10,
+    "family_count": 3,
+    "public_family_count": 3,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 3,
     "supabase_row_ids": [
       "90b30b64-4e5f-48b0-8dfc-8688edcf9a8c",
       "e1a94f09-16fd-4a36-a4ca-bbea6e60e18f",
@@ -33,26 +33,27 @@
     "actor_bucket_key": null
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-8trzrfg8/New Final Post and Capcut template/export/ingemar_heredia/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/ingemar_heredia/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "CT",
-    "state_family_count": 77,
-    "median_financial_loss": 220000,
-    "median_burden_sample_size": 42,
-    "median_months_lost": 24,
+    "state_family_count": 74,
+    "median_financial_loss": 213250,
+    "median_burden_sample_size": 40,
+    "median_months_lost": 20,
     "pro_se_pct": 66.2,
-    "pro_se_count": 51,
+    "pro_se_count": 49,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 77
+    "movement_total": 6908,
+    "total_submissions": 74
   },
-  "movement_total": 6948,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 10,
-    "actor_report_count": 10,
-    "family_count": 5,
+    "report_count": 3,
+    "actor_report_count": 3,
+    "family_count": 3,
     "family_reports": [
       {
         "body": "The Family Court allowed all my assets to be lost without any concern to the financial and emotional damage done to myself and my child.",
@@ -81,7 +82,7 @@
     ],
     "public_comments": [
       {
-        "comment_text": "Contacted numerous people in my life and the public to spread lies slandering my character Encouraged his client to withhold ordered support of his child while charging and receiving 6 digits in legal fees. Recently fired from The Prince Law Firm for unethical conduct Ethics nonexistent- heavy DARVO litigator",
+        "comment_text": "Kept child support payments that go through him if his legal fees aren’t up to date Contacted numerous people in my life and the public to spread lies slandering my character Encouraged his client to withhold ordered support of his child while charging and receiving 6 digits in legal fees. Recently fired from The Prince Law Firm for unethical conduct Ethics nonexistent- heavy DARVO litigator",
         "author": "Anonymous parent",
         "source": "scripts/pdf/lib_supabase_rows.py",
         "court_or_county": "Fairfield Attorney"
@@ -94,12 +95,6 @@
       },
       {
         "comment_text": "Gave his client complete false hope costing my family (and children!) their home to support his legal fees and unethical practices.",
-        "author": "Anonymous parent",
-        "source": "scripts/pdf/lib_supabase_rows.py",
-        "court_or_county": "Fairfield Attorney"
-      },
-      {
-        "comment_text": "Kept child support payments that go through him if his legal fees aren’t up to date",
         "author": "Anonymous parent",
         "source": "scripts/pdf/lib_supabase_rows.py",
         "court_or_county": "Fairfield Attorney"
@@ -128,7 +123,7 @@
   "render": {
     "selected_quotes": [
       {
-        "body": "Contacted numerous people in my life and the public to spread lies slandering my character Encouraged his client to withhold ordered support of his child while charging and receiving 6 digits in legal fees. Recently fired from The Prince Law Firm for unethical conduct Ethics nonexistent- heavy DARVO litigator",
+        "body": "Kept child support payments that go through him if his legal fees aren’t up to date Contacted numerous people in my life and the public to spread lies slandering my character Encouraged his client to withhold ordered support of his child while charging and receiving 6 digits in legal fees. Recently fired from The Prince Law Firm for unethical conduct Ethics nonexistent- heavy DARVO litigator",
         "kind": "comment"
       },
       {
@@ -137,10 +132,6 @@
       },
       {
         "body": "Gave his client complete false hope costing my family (and children!) their home to support his legal fees and unethical practices.",
-        "kind": "comment"
-      },
-      {
-        "body": "Kept child support payments that go through him if his legal fees aren’t up to date",
         "kind": "comment"
       },
       {

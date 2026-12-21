@@ -15,7 +15,7 @@
     "mention_count": 3,
     "family_count": 3,
     "public_family_count": 3,
-    "public_family_count_source": "local_resolver_fallback",
+    "public_family_count_source": "independent_reporters",
     "actor_report_count": 3,
     "supabase_row_ids": [
       "702e2f08-f194-4895-b40b-1330e43e4801",
@@ -32,16 +32,17 @@
   },
   "state_stats": {
     "state_abbr": "ID",
-    "state_family_count": 62,
-    "median_financial_loss": 160100,
-    "median_burden_sample_size": 39,
+    "state_family_count": 61,
+    "median_financial_loss": 170250,
+    "median_burden_sample_size": 38,
     "median_months_lost": 18,
-    "pro_se_pct": 46.8,
-    "pro_se_count": 29,
+    "pro_se_pct": 45.9,
+    "pro_se_count": 28,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 62
+    "movement_total": 6908,
+    "total_submissions": 61
   },
-  "movement_total": 7036,
+  "movement_total": 6908,
   "supabase": {
     "report_count": 3,
     "actor_report_count": 3,

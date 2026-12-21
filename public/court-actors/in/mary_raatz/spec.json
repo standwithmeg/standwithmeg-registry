@@ -13,10 +13,10 @@
     "state": "Indiana",
     "state_abbr": "IN",
     "mention_count": 14,
-    "family_count": 10,
-    "public_family_count": 10,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 14,
+    "family_count": 13,
+    "public_family_count": 13,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 13,
     "supabase_row_ids": [
       "5e8449ee-321a-45aa-ac7d-993eadd45a6f",
       "10399f0a-4bc6-4915-983d-e585569a84f9",
@@ -37,26 +37,27 @@
     "actor_bucket_key": null
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-wwmm9hxl/New Final Post and Capcut template/export/mary_raatz/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/mary_raatz/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "IN",
-    "state_family_count": 217,
+    "state_family_count": 214,
     "median_financial_loss": 77000,
-    "median_burden_sample_size": 106,
+    "median_burden_sample_size": 104,
     "median_months_lost": 19,
-    "pro_se_pct": 50.7,
-    "pro_se_count": 110,
+    "pro_se_pct": 50.9,
+    "pro_se_count": 109,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 217
+    "movement_total": 6908,
+    "total_submissions": 214
   },
-  "movement_total": 7025,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 14,
-    "actor_report_count": 14,
-    "family_count": 10,
+    "report_count": 13,
+    "actor_report_count": 13,
+    "family_count": 13,
     "family_reports": [
       {
         "body": "I’ve lost precious time with my children because I was forced to pay a stranger to pretend she knows what’s best for my children. The judge clearly doesn’t know the constitution and continues to violate the rights of families everyday. Mary and Bonfiglio ruined their own reputations by the corruption they’ve created.",

@@ -13,10 +13,10 @@
     "state": "Indiana",
     "state_abbr": "IN",
     "mention_count": 5,
-    "family_count": 4,
-    "public_family_count": 4,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 5,
+    "family_count": 6,
+    "public_family_count": 6,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 6,
     "supabase_row_ids": [
       "c363192d-bb66-4957-a621-4bf6a76bc206",
       "7fec2ca7-d5f3-41ad-8d3f-36037b16b4a2",
@@ -28,26 +28,27 @@
     "actor_bucket_key": "linda haris|IN"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-wwmm9hxl/New Final Post and Capcut template/export/linda_harris/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/linda_harris/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "IN",
-    "state_family_count": 217,
+    "state_family_count": 214,
     "median_financial_loss": 77000,
-    "median_burden_sample_size": 106,
+    "median_burden_sample_size": 104,
     "median_months_lost": 19,
-    "pro_se_pct": 50.7,
-    "pro_se_count": 110,
+    "pro_se_pct": 50.9,
+    "pro_se_count": 109,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 217
+    "movement_total": 6908,
+    "total_submissions": 214
   },
-  "movement_total": 7025,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 5,
-    "actor_report_count": 5,
-    "family_count": 4,
+    "report_count": 6,
+    "actor_report_count": 6,
+    "family_count": 6,
     "family_reports": [
       {
         "body": "Continued conspiracies to commit murders and attempts, extortion, misappropriation of funds & government programs, embezzlement, harassment, intimidation, falsification of the record, fraud upon the Courts, human and child trafficking, mail fraud, public corruption, health care fraud, perjury, fiduciary breaches, tampering with, suppression of the record, evidence, targets, witnesses, and victims, RICO violations, due process and civil rights violations, conflicts of interests, quid pro quo, sabotage, organized violence, covert government programs, theft, laundering, stalking, identity theft, death threats, discrimination, bias, endangerment, aidiing and abetting,",

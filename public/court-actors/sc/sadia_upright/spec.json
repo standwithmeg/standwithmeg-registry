@@ -13,10 +13,10 @@
     "state": "South Carolina",
     "state_abbr": "SC",
     "mention_count": 4,
-    "family_count": 2,
-    "public_family_count": 2,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 4,
+    "family_count": 3,
+    "public_family_count": 3,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 3,
     "supabase_row_ids": [
       "10fe98ac-d970-4ba5-8ed3-c9bcd0b5c618",
       "c96071eb-bf76-4c68-bcfe-14c19ba43ec1",
@@ -27,26 +27,27 @@
     "actor_bucket_key": "sadia upright|SC"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-nark9ogp/New Final Post and Capcut template/export/sadia_upright/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/sadia_upright/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "SC",
-    "state_family_count": 143,
-    "median_financial_loss": 102000,
-    "median_burden_sample_size": 90,
-    "median_months_lost": 18,
-    "pro_se_pct": 54.5,
-    "pro_se_count": 78,
+    "state_family_count": 140,
+    "median_financial_loss": 99000,
+    "median_burden_sample_size": 87,
+    "median_months_lost": 19,
+    "pro_se_pct": 54.3,
+    "pro_se_count": 76,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 143
+    "movement_total": 6908,
+    "total_submissions": 140
   },
-  "movement_total": 7004,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 4,
-    "actor_report_count": 4,
-    "family_count": 2,
+    "report_count": 3,
+    "actor_report_count": 3,
+    "family_count": 3,
     "family_reports": [
       {
         "body": "I rebuilt my life in 4 years from nothing when we left our abuser to 6 figure salary, purchased two homes, children had security, and I was healing and thriving. Alienation claims and a notoriously corrupt attorney have taken it all away to punish us but despite the gift of PTSD they expect us to continue to suffer from, we have found our hope in God’s love, justice, and mercy. Praise God for His renewal and peace in the midst of our persecutions and suffering!",

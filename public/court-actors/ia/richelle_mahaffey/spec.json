@@ -13,10 +13,10 @@
     "state": "IA",
     "state_abbr": "IA",
     "mention_count": 3,
-    "family_count": 2,
-    "public_family_count": 2,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 3,
+    "family_count": 6,
+    "public_family_count": 6,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 6,
     "supabase_row_ids": [
       "48aff732-bc2a-42d1-8b24-beeaa2b96949",
       "adee2a98-8f45-4e50-b299-6e2909a3849c",
@@ -39,13 +39,14 @@
     "pro_se_pct": 48.3,
     "pro_se_count": 57,
     "source": "scripts/pdf/state_stats_for_share.py",
+    "movement_total": 6908,
     "total_submissions": 118
   },
-  "movement_total": 6987,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 3,
-    "actor_report_count": 3,
-    "family_count": 2,
+    "report_count": 6,
+    "actor_report_count": 6,
+    "family_count": 6,
     "family_reports": [
       {
         "body": "Irreparable harm and damage done to my children and I. No monetary damages will ever fixed the damage this court has done to my family. Our lives will never be the same again. #ParentsUngrounded",

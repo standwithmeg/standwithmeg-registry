@@ -15,7 +15,7 @@
     "mention_count": 3,
     "family_count": 3,
     "public_family_count": 3,
-    "public_family_count_source": "local_resolver_fallback",
+    "public_family_count_source": "independent_reporters",
     "actor_report_count": 3,
     "supabase_row_ids": [
       "cb225c27-b9a7-40c3-822c-76037bc66b1c",
@@ -32,16 +32,17 @@
   },
   "state_stats": {
     "state_abbr": "NC",
-    "state_family_count": 241,
+    "state_family_count": 237,
     "median_financial_loss": 140750,
-    "median_burden_sample_size": 78,
+    "median_burden_sample_size": 76,
     "median_months_lost": 18,
-    "pro_se_pct": 48.5,
-    "pro_se_count": 117,
+    "pro_se_pct": 47.7,
+    "pro_se_count": 113,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 241
+    "movement_total": 6908,
+    "total_submissions": 237
   },
-  "movement_total": 7037,
+  "movement_total": 6908,
   "supabase": {
     "report_count": 3,
     "actor_report_count": 3,
@@ -62,21 +63,22 @@
     ],
     "public_comments": [
       {
-        "comment_text": "denied my due process, acted illegally, and shamed me",
-        "author": "Anonymous parent",
-        "source": "court_actors.notes"
-      },
-      {
         "comment_text": "Denied reviewing the current hundreds of contempts against my ex and called my charges “tit for tat” despite me having a lifetime DVRO!",
         "author": "Anonymous parent",
-        "source": "court_actors.notes"
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": ""
+      },
+      {
+        "comment_text": "denied my due process, acted illegally, and shamed me",
+        "author": "Anonymous parent",
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Charlotte-Mecklenburg"
       }
     ]
   },
   "export_dir": "New Final Post and Capcut template/export/jonathan_rex_marvel",
   "unresolved": [
-    "public_family_count_api: no actors returned for state='NC'",
-    "pdf_public_actor: no 'Johnathan Rex Marvel' in cache for NC"
+    "public_family_count_api: no actors returned for state='NC'"
   ],
   "guardrails": {
     "voice": "families reported / submitted / alleged — never 'this person did X'",
@@ -96,11 +98,11 @@
   "render": {
     "selected_quotes": [
       {
-        "body": "denied my due process, acted illegally, and shamed me",
+        "body": "Denied reviewing the current hundreds of contempts against my ex and called my charges “tit for tat” despite me having a lifetime DVRO!",
         "kind": "comment"
       },
       {
-        "body": "Denied reviewing the current hundreds of contempts against my ex and called my charges “tit for tat” despite me having a lifetime DVRO!",
+        "body": "denied my due process, acted illegally, and shamed me",
         "kind": "comment"
       },
       {

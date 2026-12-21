@@ -13,10 +13,10 @@
     "state": "MO",
     "state_abbr": "MO",
     "mention_count": 3,
-    "family_count": 7,
-    "public_family_count": 7,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 3,
+    "family_count": 17,
+    "public_family_count": 17,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 17,
     "supabase_row_ids": [
       "472e1e97-32d2-47ff-84b8-bea35f09516c",
       "0dc5de84-8c31-4ef2-a8f0-efaa3826076d",
@@ -32,20 +32,21 @@
   },
   "state_stats": {
     "state_abbr": "MO",
-    "state_family_count": 345,
-    "median_financial_loss": 66325,
-    "median_burden_sample_size": 170,
+    "state_family_count": 339,
+    "median_financial_loss": 70400,
+    "median_burden_sample_size": 167,
     "median_months_lost": 21,
-    "pro_se_pct": 48.4,
-    "pro_se_count": 167,
+    "pro_se_pct": 49.0,
+    "pro_se_count": 166,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 345
+    "movement_total": 6908,
+    "total_submissions": 339
   },
-  "movement_total": 7045,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 3,
-    "actor_report_count": 3,
-    "family_count": 7,
+    "report_count": 17,
+    "actor_report_count": 17,
+    "family_count": 17,
     "family_reports": [
       {
         "body": "The system has wrecked my family. If my older children want to speak to their seven year-old brother, they have to deal with the man who abused us. I’ve lost eight months with my son. He was forced into public school. We don’t do public schools. My son is living with an abuser someone who’s tried to kill himself multiple times and someone who has tried to kill me multiple times. I’ve been harassed by law-enforcement in court officials. I had to move thousands of miles away for safety from the system. I’m not even allowed to speak to my son. My son sent me a Snapchat video where he was telling me. He loves me. He misses me. He really wants to see me. Hurry up and get my stuff done so I can see him. The court refuses to give me my final judgment since January 9 and I don’t even know what my legal last name is. There’s no way for me to know what stipulations to court have in order to see my son. I feel like my life is pointless until I can get my child away from that man. I’ve been labeled as mentally unstable for simply being a victim of domestic violence.",
@@ -70,24 +71,50 @@
       {
         "comment_text": "She’s bias, lies on the docket, refuses transcripts and court access. The clerk blocked my email and hangs up on me when I call the court. (Recorded) judge made final judgement and then backdated it 69 days later- preventing my filings. (They were already filed prior to this backdate.)",
         "author": "Anonymous parent",
-        "source": "court_actors.notes"
-      },
-      {
-        "comment_text": "She is the judge on my case and always rules for the other side.",
-        "author": "Anonymous parent",
-        "source": "court_actors.notes"
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Callaway"
       },
       {
         "comment_text": "Sent my children with our abuser didn't allow evidence to be shown from my side, no other household members (3 adults) (2 minors) we spoken to about allegations. She also did my protection order against ex sister in law and ex husband as well as divorce, knew of previous abuse by him.",
         "author": "Anonymous parent",
-        "source": "court_actors.notes"
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Callaway"
+      },
+      {
+        "comment_text": "Ignored evidence I had against the father and now ex-step mom, she handed my child over to a father that wasn’t even involved in our daughters life for 6 years without a real reason that was actually true",
+        "author": "Anonymous parent",
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Callaway"
+      },
+      {
+        "comment_text": "Sue crane told us at our first court date my kids was safe then took my 3 kids the next court date. If my kids was in harms way then why not take them the first court date .",
+        "author": "Anonymous parent",
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Callaway"
+      },
+      {
+        "comment_text": "One sided and bias. Wouldn’t listen to my side of story then told me she would “deal with me” in family court",
+        "author": "Anonymous parent",
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Callaway"
+      },
+      {
+        "comment_text": "Judge refused to review evidence of child abuse. Therefore, allowing child to live with other parent.",
+        "author": "Anonymous parent",
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Callaway"
+      },
+      {
+        "comment_text": "She is the judge on my case and always rules for the other side.",
+        "author": "Anonymous parent",
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Callaway"
       }
     ]
   },
   "export_dir": "New Final Post and Capcut template/export/sue_crane",
   "unresolved": [
-    "public_family_count_api: no actors returned for state='MO'",
-    "pdf_public_actor: no 'Sue m Crain' in cache for MO"
+    "public_family_count_api: no actors returned for state='MO'"
   ],
   "guardrails": {
     "voice": "families reported / submitted / alleged — never 'this person did X'",
@@ -111,11 +138,27 @@
         "kind": "comment"
       },
       {
-        "body": "She is the judge on my case and always rules for the other side.",
+        "body": "Sent my children with our abuser didn't allow evidence to be shown from my side, no other household members (3 adults) (2 minors) we spoken to about allegations. She also did my protection order against ex sister in law and ex husband as well as divorce, knew of previous abuse by him.",
         "kind": "comment"
       },
       {
-        "body": "Sent my children with our abuser didn't allow evidence to be shown from my side, no other household members (3 adults) (2 minors) we spoken to about allegations. She also did my protection order against ex sister in law and ex husband as well as divorce, knew of previous abuse by him.",
+        "body": "Ignored evidence I had against the father and now ex-step mom, she handed my child over to a father that wasn’t even involved in our daughters life for 6 years without a real reason that was actually true",
+        "kind": "comment"
+      },
+      {
+        "body": "Sue crane told us at our first court date my kids was safe then took my 3 kids the next court date. If my kids was in harms way then why not take them the first court date .",
+        "kind": "comment"
+      },
+      {
+        "body": "One sided and bias. Wouldn’t listen to my side of story then told me she would “deal with me” in family court",
+        "kind": "comment"
+      },
+      {
+        "body": "Judge refused to review evidence of child abuse. Therefore, allowing child to live with other parent.",
+        "kind": "comment"
+      },
+      {
+        "body": "She is the judge on my case and always rules for the other side.",
         "kind": "comment"
       },
       {
@@ -131,7 +174,7 @@
         "kind": "family_report"
       }
     ],
-    "quote_page_count": 5
+    "quote_page_count": 7
   },
   "cta": "STANDWITHMEG.COM ↗"
 }

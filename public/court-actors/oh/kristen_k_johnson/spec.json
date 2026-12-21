@@ -13,10 +13,10 @@
     "state": "Ohio",
     "state_abbr": "OH",
     "mention_count": 13,
-    "family_count": 11,
-    "public_family_count": 11,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 13,
+    "family_count": 10,
+    "public_family_count": 10,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 10,
     "supabase_row_ids": [
       "02012677-e69a-4ba3-b2bf-635b3acfa3f5",
       "fa918d31-ec10-4615-9ac2-586c88dffcf7",
@@ -36,26 +36,27 @@
     "actor_bucket_key": "kristen johnson|OH"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-8trzrfg8/New Final Post and Capcut template/export/kristen_k_johnson/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/kristen_k_johnson/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "OH",
-    "state_family_count": 332,
-    "median_financial_loss": 69500,
-    "median_burden_sample_size": 163,
+    "state_family_count": 316,
+    "median_financial_loss": 63000,
+    "median_burden_sample_size": 158,
     "median_months_lost": 18,
-    "pro_se_pct": 50.9,
-    "pro_se_count": 169,
+    "pro_se_pct": 49.1,
+    "pro_se_count": 155,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 332
+    "movement_total": 6908,
+    "total_submissions": 316
   },
-  "movement_total": 6948,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 13,
-    "actor_report_count": 13,
-    "family_count": 11,
+    "report_count": 10,
+    "actor_report_count": 10,
+    "family_count": 10,
     "family_reports": [
       {
         "body": "This system allows legal kidnapping, because there are no checks and balances for Juvenile Court Judges. Judge Kristen Johnson has caused tremendous trauma to not only me and my son but our entire family. Director Randall Galbraith and Supervisor Karmen Lauth intentionally delayed the process of developing a caseplan for me to obtain custody. Then lied under oath about my contact with the agency",
@@ -112,12 +113,6 @@
         "author": "Anonymous parent",
         "source": "scripts/pdf/lib_supabase_rows.py",
         "court_or_county": "Hancock"
-      },
-      {
-        "comment_text": "She refused to admit my emails with CPS as evidence in my trial for custody. However during appeal the Ohio Thrid District court of Appeals did accept jurisdiction of my emails but still upheld her judgment.",
-        "author": "Anonymous parent",
-        "source": "scripts/pdf/lib_supabase_rows.py",
-        "court_or_county": "Hancock County"
       },
       {
         "comment_text": "Prior cps prosecuting attorney, no due process, denied intervention, kinship, supervised visits, and custody. Cherry picked evidence and twisted it to fit the narrative .",
@@ -184,10 +179,6 @@
       },
       {
         "body": "Used blanket statements on all family not there to represent themselves. Allows Kelli Millet to lie on the stand. Overruled many objections. Cherry picked the lines she wanted to deny and progress with family.",
-        "kind": "comment"
-      },
-      {
-        "body": "She refused to admit my emails with CPS as evidence in my trial for custody. However during appeal the Ohio Thrid District court of Appeals did accept jurisdiction of my emails but still upheld her judgment.",
         "kind": "comment"
       },
       {

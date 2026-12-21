@@ -13,10 +13,10 @@
     "state": "IA",
     "state_abbr": "IA",
     "mention_count": 2,
-    "family_count": 2,
-    "public_family_count": 2,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 2,
+    "family_count": 3,
+    "public_family_count": 3,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 3,
     "supabase_row_ids": [
       "f3bfc2e3-17c6-41dd-81c8-f448142f3da1",
       "d7fe35fd-a021-4616-82ed-640ffce7fbe9"
@@ -38,13 +38,14 @@
     "pro_se_pct": 48.3,
     "pro_se_count": 57,
     "source": "scripts/pdf/state_stats_for_share.py",
+    "movement_total": 6908,
     "total_submissions": 118
   },
-  "movement_total": 6987,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 2,
-    "actor_report_count": 2,
-    "family_count": 2,
+    "report_count": 3,
+    "actor_report_count": 3,
+    "family_count": 3,
     "family_reports": [
       {
         "body": "Caused severe P.T.S.D. as well as put a major damper on my personal relationship with my daughters as well as my current relationship & my social life due to D.H.H.S. coming to my home weekly.",
@@ -57,14 +58,14 @@
       {
         "comment_text": "Dusty Clements is a lousy court appointment attorney that refuses to file the appropriate documents we continuously ask her to file in my C.I.N.A. case, she is very dismissive and only wants to take calls when its the day of my court hearings which is very unprofessional.",
         "author": "Anonymous parent",
-        "source": "court_actors.notes"
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Wapello County"
       }
     ]
   },
   "export_dir": "New Final Post and Capcut template/export/dusty_clements",
   "unresolved": [
-    "public_family_count_api: no actors returned for state='IA'",
-    "pdf_public_actor: no 'Dusty Clement’s' in cache for IA"
+    "public_family_count_api: no actors returned for state='IA'"
   ],
   "guardrails": {
     "voice": "families reported / submitted / alleged — never 'this person did X'",

@@ -13,10 +13,10 @@
     "state": "Massachusetts",
     "state_abbr": "MA",
     "mention_count": 6,
-    "family_count": 5,
-    "public_family_count": 5,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 6,
+    "family_count": 4,
+    "public_family_count": 4,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 4,
     "supabase_row_ids": [
       "129be829-7ec9-419f-9cdc-0ec6e07b3fad",
       "9602bcfe-ca64-48d4-b13d-375dc39cdd81",
@@ -29,26 +29,27 @@
     "actor_bucket_key": null
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-4b46v7en/New Final Post and Capcut template/export/frances_m_giordano/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/frances_m_giordano/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "MA",
-    "state_family_count": 119,
+    "state_family_count": 116,
     "median_financial_loss": 141750,
     "median_burden_sample_size": 48,
     "median_months_lost": 18,
-    "pro_se_pct": 53.8,
-    "pro_se_count": 64,
+    "pro_se_pct": 52.6,
+    "pro_se_count": 61,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 119
+    "movement_total": 6908,
+    "total_submissions": 116
   },
-  "movement_total": 6976,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 6,
-    "actor_report_count": 6,
-    "family_count": 5,
+    "report_count": 4,
+    "actor_report_count": 4,
+    "family_count": 4,
     "family_reports": [
       {
         "body": "The stress I deal with daily. I am a present, active father and spend outside of the court order child support. Which is $578 a week. Financial it crippling me. High credit card debt, etc. I cry most day because I lost my oldest kids and I feel like I could be losing my youngest soon. No one will look at the evidence of her false allegations. I feel like a criminal and prisoner in my own life.",

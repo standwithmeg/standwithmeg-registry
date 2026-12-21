@@ -15,7 +15,7 @@
     "mention_count": 3,
     "family_count": 3,
     "public_family_count": 3,
-    "public_family_count_source": "local_resolver_fallback",
+    "public_family_count_source": "independent_reporters",
     "actor_report_count": 3,
     "supabase_row_ids": [
       "fb664839-a591-4c09-b67b-e7d1d219f9fd",
@@ -32,16 +32,17 @@
   },
   "state_stats": {
     "state_abbr": "FL",
-    "state_family_count": 371,
-    "median_financial_loss": 174000,
-    "median_burden_sample_size": 162,
+    "state_family_count": 360,
+    "median_financial_loss": 176500,
+    "median_burden_sample_size": 157,
     "median_months_lost": 18,
-    "pro_se_pct": 57.4,
-    "pro_se_count": 213,
+    "pro_se_pct": 56.7,
+    "pro_se_count": 204,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 371
+    "movement_total": 6908,
+    "total_submissions": 360
   },
-  "movement_total": 7045,
+  "movement_total": 6908,
   "supabase": {
     "report_count": 3,
     "actor_report_count": 3,
@@ -68,13 +69,7 @@
     ],
     "public_comments": [
       {
-        "comment_text": "Fraudulently obtained his seat on the bench by default, he didn't even get appointed to his seat the naacp already had a field day....he also ignored evidence and hosts a adaptation earning praise for his achievements in permanency but does say where he gets his children from wrongfully terminating our rights and ruling unfair trials",
-        "author": "Anonymous parent",
-        "source": "scripts/pdf/lib_supabase_rows.py",
-        "court_or_county": "Duval"
-      },
-      {
-        "comment_text": "Ignored the contempt, and ignored evidence then told us to our face he didn't trust us so therefore terminating even thou we proved the distrust on their side and did a verbatim adoption he was super partial to the d a allowing her objections but not ours for the same thing",
+        "comment_text": "Fraudulently obtained his seat on the bench by default, he didn't even get appointed to his seat the naacp already had a field day....he also ignored evidence and hosts a adaptation earning praise for his achievements in permanency but does say where he gets his children from wrongfully terminating our rights and ruling unfair trials Ignored the contempt, and ignored evidence then told us to our face he didn't trust us so therefore terminating even thou we proved the distrust on their side and did a verbatim adoption he was super partial to the d a allowing her objections but not ours for the same thing",
         "author": "Anonymous parent",
         "source": "scripts/pdf/lib_supabase_rows.py",
         "court_or_county": "Duval"
@@ -109,11 +104,7 @@
   "render": {
     "selected_quotes": [
       {
-        "body": "Fraudulently obtained his seat on the bench by default, he didn't even get appointed to his seat the naacp already had a field day....he also ignored evidence and hosts a adaptation earning praise for his achievements in permanency but does say where he gets his children from wrongfully terminating our rights and ruling unfair trials",
-        "kind": "comment"
-      },
-      {
-        "body": "Ignored the contempt, and ignored evidence then told us to our face he didn't trust us so therefore terminating even thou we proved the distrust on their side and did a verbatim adoption he was super partial to the d a allowing her objections but not ours for the same thing",
+        "body": "Fraudulently obtained his seat on the bench by default, he didn't even get appointed to his seat the naacp already had a field day....he also ignored evidence and hosts a adaptation earning praise for his achievements in permanency but does say where he gets his children from wrongfully terminating our rights and ruling unfair trials Ignored the contempt, and ignored evidence then told us to our face he didn't trust us so therefore terminating even thou we proved the distrust on their side and did a verbatim adoption he was super partial to the d a allowing her objections but not ours for the same thing",
         "kind": "comment"
       },
       {
@@ -125,7 +116,7 @@
         "kind": "family_report"
       }
     ],
-    "quote_page_count": 4
+    "quote_page_count": 3
   },
   "cta": "STANDWITHMEG.COM ↗"
 }

@@ -13,10 +13,10 @@
     "state": "IA",
     "state_abbr": "IA",
     "mention_count": 1,
-    "family_count": 1,
-    "public_family_count": 1,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 1,
+    "family_count": 4,
+    "public_family_count": 4,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 4,
     "supabase_row_ids": [
       "36f610d7-dbac-4398-984f-5316fa837476"
     ],
@@ -37,13 +37,14 @@
     "pro_se_pct": 48.3,
     "pro_se_count": 57,
     "source": "scripts/pdf/state_stats_for_share.py",
+    "movement_total": 6908,
     "total_submissions": 118
   },
-  "movement_total": 6987,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 1,
-    "actor_report_count": 1,
-    "family_count": 1,
+    "report_count": 4,
+    "actor_report_count": 4,
+    "family_count": 4,
     "family_reports": [
       {
         "body": "The courts were allowed to violate every constitutional protected right of parent and children. Record everything, video footage, audio, document.",

@@ -13,10 +13,10 @@
     "state": "CT",
     "state_abbr": "CT",
     "mention_count": 2,
-    "family_count": 2,
-    "public_family_count": 2,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 2,
+    "family_count": 4,
+    "public_family_count": 4,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 4,
     "supabase_row_ids": [
       "e22dc865-9bed-4934-9b89-243136d0dc16",
       "a7cd798e-ec29-483e-831a-ccf7fbdafc68"
@@ -31,20 +31,21 @@
   },
   "state_stats": {
     "state_abbr": "CT",
-    "state_family_count": 77,
-    "median_financial_loss": 220000,
-    "median_burden_sample_size": 42,
-    "median_months_lost": 24,
+    "state_family_count": 74,
+    "median_financial_loss": 213250,
+    "median_burden_sample_size": 40,
+    "median_months_lost": 20,
     "pro_se_pct": 66.2,
-    "pro_se_count": 51,
+    "pro_se_count": 49,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 77
+    "movement_total": 6908,
+    "total_submissions": 74
   },
-  "movement_total": 6948,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 2,
-    "actor_report_count": 2,
-    "family_count": 2,
+    "report_count": 4,
+    "actor_report_count": 4,
+    "family_count": 4,
     "family_reports": [
       {
         "body": "The family court system does not truly care about what is in the best interest of the child, despite constantly claiming that it does. Instead, I watched prolonged litigation, power imbalances, and financial incentives take priority over preserving the parent-child relationship. You are welcome to reach out to me if you have any follow up questions. I can also give you my real name. I have to be careful like many of us out there.",

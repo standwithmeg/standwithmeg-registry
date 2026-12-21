@@ -13,10 +13,10 @@
     "state": "NY",
     "state_abbr": "NY",
     "mention_count": 3,
-    "family_count": 2,
-    "public_family_count": 2,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 3,
+    "family_count": 4,
+    "public_family_count": 4,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 4,
     "supabase_row_ids": [
       "b49a89c8-93ca-4f47-a8de-5519af08bc73",
       "c6894503-2790-4f0d-807e-69e28c5a9dd2",
@@ -32,20 +32,21 @@
   },
   "state_stats": {
     "state_abbr": "NY",
-    "state_family_count": 208,
-    "median_financial_loss": 181525,
-    "median_burden_sample_size": 74,
+    "state_family_count": 205,
+    "median_financial_loss": 189175,
+    "median_burden_sample_size": 72,
     "median_months_lost": 18,
-    "pro_se_pct": 39.4,
+    "pro_se_pct": 40.0,
     "pro_se_count": 82,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 208
+    "movement_total": 6908,
+    "total_submissions": 205
   },
-  "movement_total": 7029,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 3,
-    "actor_report_count": 3,
-    "family_count": 2,
+    "report_count": 4,
+    "actor_report_count": 4,
+    "family_count": 4,
     "family_reports": [
       {
         "body": "What happened in family court cost me years with my daughter, drained my finances, and left lasting emotional scars. When a judge’s undisclosed connections create questions about impartiality, families like mine are the ones who pay the price!",

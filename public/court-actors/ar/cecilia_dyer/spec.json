@@ -13,10 +13,10 @@
     "state": "AR",
     "state_abbr": "AR",
     "mention_count": 3,
-    "family_count": 2,
-    "public_family_count": 2,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 3,
+    "family_count": 12,
+    "public_family_count": 12,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 12,
     "supabase_row_ids": [
       "0923b5eb-a98e-4320-b01b-aca42abf8b67",
       "682bf104-272f-4ed7-82ff-d6f5bad39ee7",
@@ -32,28 +32,28 @@
   },
   "state_stats": {
     "state_abbr": "AR",
-    "state_family_count": 107,
-    "median_financial_loss": 107600,
-    "median_burden_sample_size": 46,
+    "state_family_count": 101,
+    "median_financial_loss": 88154,
+    "median_burden_sample_size": 42,
     "median_months_lost": 19,
-    "pro_se_pct": 38.3,
-    "pro_se_count": 41,
+    "pro_se_pct": 35.6,
+    "pro_se_count": 36,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 107
+    "movement_total": 6908,
+    "total_submissions": 101
   },
-  "movement_total": 7016,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 3,
-    "actor_report_count": 3,
-    "family_count": 2,
+    "report_count": 12,
+    "actor_report_count": 12,
+    "family_count": 12,
     "family_reports": [],
     "public_comments": []
   },
   "export_dir": "New Final Post and Capcut template/export/cecilia_dyer",
   "unresolved": [
     "public_family_count_api: no actors returned for state='AR'",
-    "public_comments: no merged comments or raw notes available",
-    "pdf_public_actor: no 'Cycilia dryer' in cache for AR"
+    "public_comments: no merged comments or raw notes available"
   ],
   "guardrails": {
     "voice": "families reported / submitted / alleged — never 'this person did X'",

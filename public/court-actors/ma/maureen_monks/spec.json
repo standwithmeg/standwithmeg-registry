@@ -13,10 +13,10 @@
     "state": "Massachusetts",
     "state_abbr": "MA",
     "mention_count": 3,
-    "family_count": 3,
-    "public_family_count": 3,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 3,
+    "family_count": 4,
+    "public_family_count": 4,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 4,
     "supabase_row_ids": [
       "2486b76e-2434-4be6-aa50-5d8707d0644c",
       "52bb29f6-ecd7-4ff2-a814-13612a5e6d0b",
@@ -26,26 +26,27 @@
     "actor_bucket_key": null
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-4b46v7en/New Final Post and Capcut template/export/maureen_monks/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/maureen_monks/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "MA",
-    "state_family_count": 119,
+    "state_family_count": 116,
     "median_financial_loss": 141750,
     "median_burden_sample_size": 48,
     "median_months_lost": 18,
-    "pro_se_pct": 53.8,
-    "pro_se_count": 64,
+    "pro_se_pct": 52.6,
+    "pro_se_count": 61,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 119
+    "movement_total": 6908,
+    "total_submissions": 116
   },
-  "movement_total": 6976,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 3,
-    "actor_report_count": 3,
-    "family_count": 3,
+    "report_count": 4,
+    "actor_report_count": 4,
+    "family_count": 4,
     "family_reports": [
       {
         "body": "Years of abusive litigation by my ex -- that has gone unchecked by multiple courts in multiple jurisdictions -- destroyed my employment, savings, and mental health.",

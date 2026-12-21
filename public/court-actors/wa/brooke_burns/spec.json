@@ -13,10 +13,10 @@
     "state": "WA",
     "state_abbr": "WA",
     "mention_count": 3,
-    "family_count": 3,
-    "public_family_count": 0,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 3,
+    "family_count": 4,
+    "public_family_count": 4,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 4,
     "supabase_row_ids": [
       "d30089a7-922a-4d55-91bd-43ef6dc5bfcb",
       "84ba2fa1-1457-419d-86bf-18ad320118ed",
@@ -32,20 +32,21 @@
   },
   "state_stats": {
     "state_abbr": "WA",
-    "state_family_count": 167,
+    "state_family_count": 164,
     "median_financial_loss": 125850,
     "median_burden_sample_size": 92,
     "median_months_lost": 18,
-    "pro_se_pct": 59.3,
-    "pro_se_count": 99,
+    "pro_se_pct": 58.5,
+    "pro_se_count": 96,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 167
+    "movement_total": 6908,
+    "total_submissions": 164
   },
-  "movement_total": 6987,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 3,
-    "actor_report_count": 3,
-    "family_count": 3,
+    "report_count": 4,
+    "actor_report_count": 4,
+    "family_count": 4,
     "family_reports": [
       {
         "body": "Ruined my littles childhood, cause severe trust issues, trauma. They have failed my littles future, they have allowed someone to harm my littles for their pleasure!",
@@ -77,8 +78,7 @@
   },
   "export_dir": "New Final Post and Capcut template/export/brooke_burns",
   "unresolved": [
-    "public_family_count_api: no actors returned for state='WA'",
-    "family_count: lookup and previous spec returned 0 — using report_count=3 as fallback"
+    "public_family_count_api: no actors returned for state='WA'"
   ],
   "guardrails": {
     "voice": "families reported / submitted / alleged — never 'this person did X'",

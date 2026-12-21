@@ -13,10 +13,10 @@
     "state": "MT",
     "state_abbr": "MT",
     "mention_count": 1,
-    "family_count": 1,
-    "public_family_count": 1,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 1,
+    "family_count": 3,
+    "public_family_count": 3,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 3,
     "supabase_row_ids": [
       "28fd4105-dbca-492a-9bc1-39e95bbede6a"
     ],
@@ -37,13 +37,14 @@
     "pro_se_pct": 60.7,
     "pro_se_count": 51,
     "source": "scripts/pdf/state_stats_for_share.py",
+    "movement_total": 6908,
     "total_submissions": 84
   },
-  "movement_total": 6987,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 1,
-    "actor_report_count": 1,
-    "family_count": 1,
+    "report_count": 3,
+    "actor_report_count": 3,
+    "family_count": 3,
     "family_reports": [
       {
         "body": "The system stole time that can't be given back deprived of making memories that should of been remembered in stories later told that would help you feel sense of belonging, rooted with sense of family unity. Instead of feelings of loneliness worthlessness abandonment, looking for brief comfort in drugs ECT after being deprived ability to give and receive love to rebuild strengthen parent/child relationships,",
@@ -52,13 +53,7 @@
         "row_id": "a3e3e58c-81e3-4c5e-aae6-399a03a97b43"
       }
     ],
-    "public_comments": [
-      {
-        "comment_text": "Nothing yet I'm still seeking Justice and trying to expose what all they had done in violating my rights in multiple ways. As well as falsifying information in between documents that were submitted and signed by judge amy Eddie",
-        "author": "Anonymous parent",
-        "source": "court_actors.notes"
-      }
-    ]
+    "public_comments": []
   },
   "export_dir": "New Final Post and Capcut template/export/leigh_ann_miller",
   "unresolved": [
@@ -82,15 +77,11 @@
   "render": {
     "selected_quotes": [
       {
-        "body": "Nothing yet I'm still seeking Justice and trying to expose what all they had done in violating my rights in multiple ways. As well as falsifying information in between documents that were submitted and signed by judge amy Eddie",
-        "kind": "comment"
-      },
-      {
         "body": "The system stole time that can't be given back deprived of making memories that should of been remembered in stories later told that would help you feel sense of belonging, rooted with sense of family unity. Instead of feelings of loneliness worthlessness abandonment, looking for brief comfort in drugs ECT after being deprived ability to give and receive love to rebuild strengthen parent/child relationships,",
         "kind": "family_report"
       }
     ],
-    "quote_page_count": 2
+    "quote_page_count": 1
   },
   "cta": "STANDWITHMEG.COM ↗"
 }

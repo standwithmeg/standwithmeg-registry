@@ -13,9 +13,9 @@
     "state": "Texas",
     "state_abbr": "TX",
     "mention_count": 5,
-    "family_count": 4,
-    "public_family_count": 4,
-    "public_family_count_source": "local_resolver_fallback",
+    "family_count": 5,
+    "public_family_count": 5,
+    "public_family_count_source": "independent_reporters",
     "actor_report_count": 5,
     "supabase_row_ids": [
       "cf71cf13-1232-4c4a-8a2a-d36a8348f396",
@@ -28,26 +28,27 @@
     "actor_bucket_key": "monica rawlins|TX"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-e4kkpjuk/New Final Post and Capcut template/export/monica_rawlins/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/monica_rawlins/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "TX",
-    "state_family_count": 385,
-    "median_financial_loss": 125265,
-    "median_burden_sample_size": 183,
+    "state_family_count": 376,
+    "median_financial_loss": 129000,
+    "median_burden_sample_size": 179,
     "median_months_lost": 18,
-    "pro_se_pct": 46.8,
-    "pro_se_count": 180,
+    "pro_se_pct": 46.0,
+    "pro_se_count": 173,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 385
+    "movement_total": 6908,
+    "total_submissions": 376
   },
-  "movement_total": 7045,
+  "movement_total": 6908,
   "supabase": {
     "report_count": 5,
     "actor_report_count": 5,
-    "family_count": 4,
+    "family_count": 5,
     "family_reports": [
       {
         "body": "“The court stripped me of my rights and contact with my children based on unproven allegations, ignored evidence of ongoing custody interference and emotional abuse, and allowed my ex to repeatedly violate court orders without consequence. While my children suffered and my family was torn apart, the judge took two months just to issue a ruling, leaving us trapped in limbo and devastation.”",

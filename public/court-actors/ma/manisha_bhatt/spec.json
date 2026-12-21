@@ -13,10 +13,10 @@
     "state": "Massachusetts",
     "state_abbr": "MA",
     "mention_count": 4,
-    "family_count": 4,
-    "public_family_count": 4,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 4,
+    "family_count": 6,
+    "public_family_count": 6,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 6,
     "supabase_row_ids": [
       "1a20b9b2-7ec9-4f56-b55a-7cffd467d474",
       "076ab722-fe04-4fb8-a646-738d5351d13c",
@@ -27,26 +27,27 @@
     "actor_bucket_key": null
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-4b46v7en/New Final Post and Capcut template/export/manisha_bhatt/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/manisha_bhatt/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "MA",
-    "state_family_count": 119,
+    "state_family_count": 116,
     "median_financial_loss": 141750,
     "median_burden_sample_size": 48,
     "median_months_lost": 18,
-    "pro_se_pct": 53.8,
-    "pro_se_count": 64,
+    "pro_se_pct": 52.6,
+    "pro_se_count": 61,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 119
+    "movement_total": 6908,
+    "total_submissions": 116
   },
-  "movement_total": 6976,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 4,
-    "actor_report_count": 4,
-    "family_count": 4,
+    "report_count": 6,
+    "actor_report_count": 6,
+    "family_count": 6,
     "family_reports": [
       {
         "body": "Haven’t seen children in two years. Children have had chronic absenteeism from school and has a false reporting case pending…Bhatt has done nothing to help my children and has further helped isolate them from me!",

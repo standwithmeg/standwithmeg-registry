@@ -13,10 +13,10 @@
     "state": "MN",
     "state_abbr": "MN",
     "mention_count": 1,
-    "family_count": 1,
-    "public_family_count": 1,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 1,
+    "family_count": 3,
+    "public_family_count": 3,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 3,
     "supabase_row_ids": [
       "71004484-c32f-48ed-a052-230aed8c480e"
     ],
@@ -37,13 +37,14 @@
     "pro_se_pct": 57.1,
     "pro_se_count": 60,
     "source": "scripts/pdf/state_stats_for_share.py",
+    "movement_total": 6908,
     "total_submissions": 105
   },
-  "movement_total": 7022,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 1,
-    "actor_report_count": 1,
-    "family_count": 1,
+    "report_count": 3,
+    "actor_report_count": 3,
+    "family_count": 3,
     "family_reports": [
       {
         "body": "This poor excuse of a family justice system costed me my life, literally. My daughter and son are my life and the very reason I breathe, but because of a bias referee and myself not being very knowledgeable when it came to representing myself in family court, I was literally prayed upon. I thought the truth would set me free and I jumped through every hoop I was asked to and not asked to do and I proved everything my exhusband was alleging against me as false and still I lost my kids not all at once, it started little by little and eventually nothing.",

@@ -13,10 +13,10 @@
     "state": "AR",
     "state_abbr": "AR",
     "mention_count": 1,
-    "family_count": 1,
-    "public_family_count": 1,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 1,
+    "family_count": 6,
+    "public_family_count": 6,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 6,
     "supabase_row_ids": [
       "8ce0bec2-e8a1-494b-a109-838d65353247"
     ],
@@ -30,20 +30,21 @@
   },
   "state_stats": {
     "state_abbr": "AR",
-    "state_family_count": 107,
-    "median_financial_loss": 107600,
-    "median_burden_sample_size": 46,
+    "state_family_count": 101,
+    "median_financial_loss": 88154,
+    "median_burden_sample_size": 42,
     "median_months_lost": 19,
-    "pro_se_pct": 38.3,
-    "pro_se_count": 41,
+    "pro_se_pct": 35.6,
+    "pro_se_count": 36,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 107
+    "movement_total": 6908,
+    "total_submissions": 101
   },
-  "movement_total": 7016,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 1,
-    "actor_report_count": 1,
-    "family_count": 1,
+    "report_count": 6,
+    "actor_report_count": 6,
+    "family_count": 6,
     "family_reports": [
       {
         "body": "Destroying the children. Making a new generation of abusers. Ignoring EVIDENCE OF RAPE, SEXUAL MOLESTATION, sibling abuse, self-harm, neglect, physical, psychological, &’emotional abuse. EVIDENCE IS COMPLETELY NOT RECOGNIZED whatsoever. Therapists have tried but ended up ignored or threatened by other party & completely dismissed children. Meaning kids had to be sent back this terror & abuse. TERRORIZES THE ENTIRE FAMILY.",

@@ -13,10 +13,10 @@
     "state": "AZ",
     "state_abbr": "AZ",
     "mention_count": 1,
-    "family_count": 1,
-    "public_family_count": 1,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 1,
+    "family_count": 4,
+    "public_family_count": 4,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 4,
     "supabase_row_ids": [
       "4d398831-4ae0-48e2-b908-1b9ec37f637b"
     ],
@@ -30,20 +30,21 @@
   },
   "state_stats": {
     "state_abbr": "AZ",
-    "state_family_count": 102,
-    "median_financial_loss": 140500,
-    "median_burden_sample_size": 53,
+    "state_family_count": 101,
+    "median_financial_loss": 140250,
+    "median_burden_sample_size": 52,
     "median_months_lost": 14,
-    "pro_se_pct": 52.0,
-    "pro_se_count": 53,
+    "pro_se_pct": 51.5,
+    "pro_se_count": 52,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 102
+    "movement_total": 6908,
+    "total_submissions": 101
   },
-  "movement_total": 6948,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 1,
-    "actor_report_count": 1,
-    "family_count": 1,
+    "report_count": 4,
+    "actor_report_count": 4,
+    "family_count": 4,
     "family_reports": [
       {
         "body": "I watched my happy, healthy, beautiful children become shells of themselves as they slowly lost faith that they would ever be saved from the darkness the system entrusted to protect them placed them in. My boys lost their childhood, their innocence and their belief in humanity at the hands of bad actors who saw my children as opportunities to profit.",

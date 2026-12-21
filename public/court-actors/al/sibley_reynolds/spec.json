@@ -13,9 +13,9 @@
     "state": "Alabama",
     "state_abbr": "AL",
     "mention_count": 5,
-    "family_count": 4,
-    "public_family_count": 4,
-    "public_family_count_source": "local_resolver_fallback",
+    "family_count": 5,
+    "public_family_count": 5,
+    "public_family_count_source": "independent_reporters",
     "actor_report_count": 5,
     "supabase_row_ids": [
       "00c73c36-6209-448a-824f-f9e6f912277f",
@@ -28,26 +28,27 @@
     "actor_bucket_key": "sibley reynolds|AL"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-xuswdmb1/New Final Post and Capcut template/export/sibley_reynolds/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/sibley_reynolds/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "AL",
-    "state_family_count": 196,
-    "median_financial_loss": 51000,
-    "median_burden_sample_size": 87,
+    "state_family_count": 194,
+    "median_financial_loss": 50500,
+    "median_burden_sample_size": 86,
     "median_months_lost": 14,
-    "pro_se_pct": 38.3,
-    "pro_se_count": 75,
+    "pro_se_pct": 37.6,
+    "pro_se_count": 73,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 196
+    "movement_total": 6908,
+    "total_submissions": 194
   },
-  "movement_total": 7029,
+  "movement_total": 6908,
   "supabase": {
     "report_count": 5,
     "actor_report_count": 5,
-    "family_count": 4,
+    "family_count": 5,
     "family_reports": [
       {
         "body": "One woman was allowed to change the trajectory of my whole family",

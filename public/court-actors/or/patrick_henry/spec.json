@@ -13,10 +13,10 @@
     "state": "OR",
     "state_abbr": "OR",
     "mention_count": 2,
-    "family_count": 2,
-    "public_family_count": 2,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 2,
+    "family_count": 3,
+    "public_family_count": 3,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 3,
     "supabase_row_ids": [
       "39f47c74-cba1-433b-822d-e9fa01069600",
       "2b8104cc-b263-44d7-9017-1be6e6faa496"
@@ -38,13 +38,14 @@
     "pro_se_pct": 55.7,
     "pro_se_count": 49,
     "source": "scripts/pdf/state_stats_for_share.py",
+    "movement_total": 6908,
     "total_submissions": 88
   },
-  "movement_total": 6961,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 2,
-    "actor_report_count": 2,
-    "family_count": 2,
+    "report_count": 3,
+    "actor_report_count": 3,
+    "family_count": 3,
     "family_reports": [
       {
         "body": "The court took my daughter from me based on an emergency order that was neither jurisdictionally valid nor supported by anything more than a hearsay written statement, kept temporary orders in place for three years during the most important formative years of her life, ignored every piece of evidence that favored me, turned a mother fighting for her child into the problem for fighting at all, and has stolen her childhood since this began.",

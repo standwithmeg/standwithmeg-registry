@@ -13,10 +13,10 @@
     "state": "Tennessee",
     "state_abbr": "TN",
     "mention_count": 7,
-    "family_count": 5,
-    "public_family_count": 5,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 7,
+    "family_count": 6,
+    "public_family_count": 6,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 6,
     "supabase_row_ids": [
       "0407e398-6e95-409c-a356-baca88cb7774",
       "e2038615-69c5-4692-b635-d0eca5923536",
@@ -30,26 +30,27 @@
     "actor_bucket_key": "diana rusel|TN"
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-e4kkpjuk/New Final Post and Capcut template/export/dianna_russell/image_1080.png",
+    "path": "/tmp/swm-share-pages-ltqdvlsf/New Final Post and Capcut template/export/dianna_russell/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "TN",
-    "state_family_count": 166,
+    "state_family_count": 163,
     "median_financial_loss": 86750,
     "median_burden_sample_size": 67,
     "median_months_lost": 16,
-    "pro_se_pct": 40.4,
-    "pro_se_count": 67,
+    "pro_se_pct": 40.5,
+    "pro_se_count": 66,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 166
+    "movement_total": 6908,
+    "total_submissions": 163
   },
-  "movement_total": 7045,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 7,
-    "actor_report_count": 7,
-    "family_count": 5,
+    "report_count": 6,
+    "actor_report_count": 6,
+    "family_count": 6,
     "family_reports": [
       {
         "body": "Kidnapped my child across state lines on false allegations with bad signatures and notarization on petitions based on events that took place 3+ years ago and/or in another state. 3 states total.",

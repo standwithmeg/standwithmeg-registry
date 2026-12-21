@@ -13,10 +13,10 @@
     "state": "NH",
     "state_abbr": "NH",
     "mention_count": 3,
-    "family_count": 2,
-    "public_family_count": 2,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 3,
+    "family_count": 4,
+    "public_family_count": 4,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 4,
     "supabase_row_ids": [
       "0be0bc30-ab07-48c4-a382-e10c0f4a96f2",
       "35e55688-be8c-4162-9fc8-09fe0329c604",
@@ -32,20 +32,21 @@
   },
   "state_stats": {
     "state_abbr": "NH",
-    "state_family_count": 45,
-    "median_financial_loss": 97850,
-    "median_burden_sample_size": 24,
-    "median_months_lost": 14,
-    "pro_se_pct": 48.9,
-    "pro_se_count": 22,
+    "state_family_count": 43,
+    "median_financial_loss": 102500,
+    "median_burden_sample_size": 23,
+    "median_months_lost": 23,
+    "pro_se_pct": 48.8,
+    "pro_se_count": 21,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 45
+    "movement_total": 6908,
+    "total_submissions": 43
   },
-  "movement_total": 6948,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 3,
-    "actor_report_count": 3,
-    "family_count": 2,
+    "report_count": 4,
+    "actor_report_count": 4,
+    "family_count": 4,
     "family_reports": [
       {
         "body": "They have STOLEN my boys childhood. Once happy and healthy kids, now just look lost",

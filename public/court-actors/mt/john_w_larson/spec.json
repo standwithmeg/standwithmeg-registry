@@ -13,10 +13,10 @@
     "state": "MT",
     "state_abbr": "MT",
     "mention_count": 4,
-    "family_count": 3,
-    "public_family_count": 3,
-    "public_family_count_source": "local_resolver_fallback",
-    "actor_report_count": 4,
+    "family_count": 8,
+    "public_family_count": 8,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 8,
     "supabase_row_ids": [
       "15d5813c-ad40-42e6-991e-8e33b9356804",
       "aa6321de-44fc-4601-90cc-dd68347207a4",
@@ -40,13 +40,14 @@
     "pro_se_pct": 60.7,
     "pro_se_count": 51,
     "source": "scripts/pdf/state_stats_for_share.py",
+    "movement_total": 6908,
     "total_submissions": 84
   },
-  "movement_total": 6987,
+  "movement_total": 6908,
   "supabase": {
-    "report_count": 4,
-    "actor_report_count": 4,
-    "family_count": 3,
+    "report_count": 8,
+    "actor_report_count": 8,
+    "family_count": 8,
     "family_reports": [
       {
         "body": "By endorsing factually impossible recommendations and ignoring documented non-compliance, the current legal process has systematically deprived my children of stability and safety while allowing their developmental milestones to be traded for high-conflict trauma.",
