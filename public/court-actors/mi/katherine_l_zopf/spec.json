@@ -12,14 +12,15 @@
     "court_or_county": "Oakland",
     "state": "Michigan",
     "state_abbr": "MI",
-    "mention_count": 7,
-    "family_count": 5,
-    "public_family_count": 5,
-    "public_family_count_source": "local_resolver_fallback",
+    "mention_count": 8,
+    "family_count": 7,
+    "public_family_count": 7,
+    "public_family_count_source": "independent_reporters",
     "actor_report_count": 7,
     "supabase_row_ids": [
       "9cbb2e83-68de-4b26-a358-145b7162a53c",
       "c96e3e76-6a89-42f8-a20b-367f27ff00f8",
+      "0a7f0972-75c9-46ed-b876-0a8d658a1eb0",
       "e53109e1-8e69-4e03-a517-e15ba0467a2d",
       "0021b2e5-89f7-4a5b-aef9-9754c33c1d99",
       "f45dac9b-7c91-430f-935c-9ab7d2a64963",
@@ -38,26 +39,27 @@
     ]
   },
   "photo": {
-    "path": "/tmp/swm-share-pages-lw3x968d/New Final Post and Capcut template/export/katherine_l_zopf/image_1080.png",
+    "path": "/tmp/swm-share-pages-rfcug3cl/New Final Post and Capcut template/export/katherine_l_zopf/image_1080.png",
     "exists": true,
     "policy": "covers_only"
   },
   "state_stats": {
     "state_abbr": "MI",
-    "state_family_count": 203,
-    "median_financial_loss": 104500,
-    "median_burden_sample_size": 87,
+    "state_family_count": 199,
+    "median_financial_loss": 108250,
+    "median_burden_sample_size": 84,
     "median_months_lost": 18,
-    "pro_se_pct": 43.3,
-    "pro_se_count": 88,
+    "pro_se_pct": 42.7,
+    "pro_se_count": 85,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "total_submissions": 203
+    "movement_total": 6914,
+    "total_submissions": 199
   },
-  "movement_total": 6987,
+  "movement_total": 6914,
   "supabase": {
     "report_count": 7,
     "actor_report_count": 7,
-    "family_count": 5,
+    "family_count": 7,
     "family_reports": [
       {
         "body": "The system, paid by our taxes, should protect victims of assault, however there is a funnel of money going towards trafficking kids instead because they know you'll do anything to try to get them back. Its been impossible to hold them accountable. They ruined my life and family relationships.",

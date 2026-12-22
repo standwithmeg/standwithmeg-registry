@@ -2,10 +2,10 @@
   "schema_version": 2,
   "actor": {
     "slug": "carl_folsom",
-    "display_name": "Carl Folsom",
+    "display_name": "Carl Folsom III",
     "title": "",
     "first_name": "Carl",
-    "last_name": "Folsom",
+    "last_name": "Folsom III",
     "role": "Judge",
     "court": "Douglas",
     "county": "Douglas",
@@ -35,10 +35,10 @@
     "pro_se_pct": 48.1,
     "pro_se_count": 141,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "movement_total": 6908,
+    "movement_total": 6914,
     "total_submissions": 293
   },
-  "movement_total": 6908,
+  "movement_total": 6914,
   "supabase": {
     "report_count": 3,
     "actor_report_count": 3,
