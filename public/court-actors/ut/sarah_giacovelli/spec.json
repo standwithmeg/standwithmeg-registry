@@ -32,16 +32,16 @@
   "state_stats": {
     "state_abbr": "UT",
     "state_family_count": 75,
-    "median_financial_loss": 148000,
-    "median_burden_sample_size": 44,
-    "median_months_lost": 9,
+    "median_financial_loss": 134000,
+    "median_burden_sample_size": 43,
+    "median_months_lost": 10,
     "pro_se_pct": 50.7,
     "pro_se_count": 38,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "movement_total": 6914,
+    "movement_total": 6926,
     "total_submissions": 75
   },
-  "movement_total": 6914,
+  "movement_total": 6926,
   "supabase": {
     "report_count": 3,
     "actor_report_count": 3,

@@ -13,10 +13,10 @@
     "state": "MO",
     "state_abbr": "MO",
     "mention_count": 0,
-    "family_count": 5,
-    "public_family_count": 5,
+    "family_count": 6,
+    "public_family_count": 6,
     "public_family_count_source": "independent_reporters",
-    "actor_report_count": 5,
+    "actor_report_count": 6,
     "supabase_row_ids": [],
     "actor_row_id": null,
     "actor_bucket_key": "tracey dawn martin|MO"
@@ -28,21 +28,21 @@
   },
   "state_stats": {
     "state_abbr": "MO",
-    "state_family_count": 340,
+    "state_family_count": 342,
     "median_financial_loss": 72700,
     "median_burden_sample_size": 168,
     "median_months_lost": 21,
     "pro_se_pct": 49.1,
-    "pro_se_count": 167,
+    "pro_se_count": 168,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "movement_total": 6914,
-    "total_submissions": 340
+    "movement_total": 6926,
+    "total_submissions": 342
   },
-  "movement_total": 6914,
+  "movement_total": 6926,
   "supabase": {
-    "report_count": 5,
-    "actor_report_count": 5,
-    "family_count": 5,
+    "report_count": 6,
+    "actor_report_count": 6,
+    "family_count": 6,
     "family_reports": [],
     "public_comments": []
   },

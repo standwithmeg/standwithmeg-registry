@@ -1,0 +1,99 @@
+{
+  "schema_version": 2,
+  "actor": {
+    "slug": "alisha_o_hara",
+    "display_name": "Alisha O'Hara",
+    "title": "",
+    "first_name": "Alisha",
+    "last_name": "O'Hara",
+    "role": "Judge",
+    "court": "Clay",
+    "county": "Clay",
+    "court_or_county": "Clay",
+    "state": "MO",
+    "state_abbr": "MO",
+    "mention_count": 2,
+    "family_count": 3,
+    "public_family_count": 3,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 3,
+    "supabase_row_ids": [
+      "ab5ce9b1-1987-4291-9645-f14023e1d8ff",
+      "85166681-3427-453d-af79-c122eb481898"
+    ],
+    "actor_row_id": null,
+    "actor_bucket_key": "alisha hara|MO"
+  },
+  "photo": {
+    "path": null,
+    "exists": false,
+    "policy": "covers_only"
+  },
+  "state_stats": {
+    "state_abbr": "MO",
+    "state_family_count": 342,
+    "median_financial_loss": 72700,
+    "median_burden_sample_size": 168,
+    "median_months_lost": 21,
+    "pro_se_pct": 49.1,
+    "pro_se_count": 168,
+    "source": "scripts/pdf/state_stats_for_share.py",
+    "movement_total": 6926,
+    "total_submissions": 342
+  },
+  "movement_total": 6926,
+  "supabase": {
+    "report_count": 3,
+    "actor_report_count": 3,
+    "family_count": 3,
+    "family_reports": [
+      {
+        "body": "This has made my children feel scared and unsafe, they have made me financially drained, as well as emotionally exhausted. My children do not understand why the courts would take them away or make them go to their avusers house. We are always feeling like our world will be flipped upside down, all because the judge can do what she wants no matter what evidence is put in front of her, if she will look.",
+        "state": "MO",
+        "county": "Clay County",
+        "row_id": "0b4a7df7-a133-4708-95b1-b17dbe097ef8"
+      }
+    ],
+    "public_comments": [
+      {
+        "comment_text": "She simply did not hear any evidence, told us to make an agreement or there will be 50/50 ordered. Even though father has a history of DV, and child abuse, she also is making me wear a drug patch when both parties agreed that we smoke Marijuana, she continues to allow false allegations with no proof be heard as facts. First time in front of her she told us to make an agreement or she will order 50/50 custody. Father is very abusive and violent, put the kids in harms way. Tried a change of venue because no partoes live in Clay County, she claims she knows the other party so wants to keep it in her court.She recently order me to wear a drug patch even though both parties admitted to using marijuana, but he doesn't have to, she has never heard any testimony of what this man has done. Told me if I did not send my kids to theor dads she would flop custody to him. My kids have never lived with their dad, and kids are disclosing abuse to their therapist.",
+        "author": "Anonymous parent",
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Clay county"
+      }
+    ]
+  },
+  "export_dir": "New Final Post and Capcut template/export/alisha_o_hara",
+  "unresolved": [
+    "public_family_count_api: no actors returned for state='MO'"
+  ],
+  "guardrails": {
+    "voice": "families reported / submitted / alleged — never 'this person did X'",
+    "footer": "Family-reported submissions.",
+    "strike_through_reserved_for": [
+      "isolated",
+      "dismissed",
+      "ignored"
+    ],
+    "no_minors": true,
+    "no_case_numbers": true
+  },
+  "public_share": {
+    "recommended_route": "/court-actors/mo/alisha_o_hara/share.html",
+    "draft_only": true
+  },
+  "render": {
+    "selected_quotes": [
+      {
+        "body": "She simply did not hear any evidence, told us to make an agreement or there will be 50/50 ordered. Even though father has a history of DV, and child abuse, she also is making me wear a drug patch when both parties agreed that we smoke Marijuana, she continues to allow false allegations with no proof be heard as facts. First time in front of her she told us to make an agreement or she will order 50/50 custody. Father is very abusive and violent, put the kids in harms way. Tried a change of venue because no partoes live in Clay County, she claims she knows the other party so wants to keep it in her court.She recently order me to wear a drug patch even though both parties admitted to using marijuana, but he doesn't have to, she has never heard any testimony of what this man has done. Told me if I did not send my kids to theor dads she would flop custody to him. My kids have never lived with their dad, and kids are disclosing abuse to their therapist.",
+        "kind": "comment"
+      },
+      {
+        "body": "This has made my children feel scared and unsafe, they have made me financially drained, as well as emotionally exhausted. My children do not understand why the courts would take them away or make them go to their avusers house. We are always feeling like our world will be flipped upside down, all because the judge can do what she wants no matter what evidence is put in front of her, if she will look.",
+        "kind": "family_report"
+      }
+    ],
+    "quote_page_count": 3
+  },
+  "cta": "STANDWITHMEG.COM ↗"
+}

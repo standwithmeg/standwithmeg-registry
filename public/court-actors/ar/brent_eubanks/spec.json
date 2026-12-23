@@ -28,17 +28,17 @@
   },
   "state_stats": {
     "state_abbr": "AR",
-    "state_family_count": 101,
+    "state_family_count": 106,
     "median_financial_loss": 88154,
     "median_burden_sample_size": 42,
     "median_months_lost": 19,
-    "pro_se_pct": 35.6,
+    "pro_se_pct": 34.0,
     "pro_se_count": 36,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "movement_total": 6914,
-    "total_submissions": 101
+    "movement_total": 6926,
+    "total_submissions": 106
   },
-  "movement_total": 6914,
+  "movement_total": 6926,
   "supabase": {
     "report_count": 5,
     "actor_report_count": 5,

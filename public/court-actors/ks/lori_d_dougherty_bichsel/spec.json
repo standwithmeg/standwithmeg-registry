@@ -1,0 +1,119 @@
+{
+  "schema_version": 2,
+  "actor": {
+    "slug": "lori_d_dougherty_bichsel",
+    "display_name": "Lori D. Dougherty-Bichsel",
+    "title": "",
+    "first_name": "Lori D.",
+    "last_name": "Dougherty-Bichsel",
+    "role": "Judge",
+    "court": "Shawnee",
+    "county": "Shawnee",
+    "court_or_county": "Shawnee",
+    "state": "KS",
+    "state_abbr": "KS",
+    "mention_count": 2,
+    "family_count": 3,
+    "public_family_count": 3,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 3,
+    "supabase_row_ids": [
+      "7438b620-e572-4a3a-ae3c-4272d2c39be4",
+      "6b2ae15b-9f9f-4552-b60d-a55cda369ba5"
+    ],
+    "actor_row_id": null,
+    "actor_bucket_key": "lori dougherty-bichsel|KS"
+  },
+  "photo": {
+    "path": null,
+    "exists": false,
+    "policy": "covers_only"
+  },
+  "state_stats": {
+    "state_abbr": "KS",
+    "state_family_count": 295,
+    "median_financial_loss": 98000,
+    "median_burden_sample_size": 147,
+    "median_months_lost": 19,
+    "pro_se_pct": 48.5,
+    "pro_se_count": 143,
+    "source": "scripts/pdf/state_stats_for_share.py",
+    "movement_total": 6926,
+    "total_submissions": 295
+  },
+  "movement_total": 6926,
+  "supabase": {
+    "report_count": 3,
+    "actor_report_count": 3,
+    "family_count": 3,
+    "family_reports": [
+      {
+        "body": "This case has ripped my family apart. It has destroyed our home, my life, the lives of my children, the lives of my parents, the lives of every family member, the lives of everyone that I loved. This case has destroyed our whole entire town. It has destroyed everything that I've worked for. Has ruined my work reputation and everything that I work so hard my whole entire life for. My home is physically devastated. I am financially devastated. And everything that is written in the court is based on all false accusations that have completely been disproven and the whole case is legally null and void in all five counties. It truly is based completely on fruit of the poisonous tree from the very second the concept completely started. And the fact that I have to go to the United States federal court system to undo what a criminal was allowed to do to my family the fact that any criminal can go into anyone's home and be able to tear up someone's life based on hearsay and fraud at any given point and our law enforcement agency just stands by and does nothing about it something is so broken in the United States that that is allowed to happen. That is not the country that are forefathers built the Constitution of the United States on. Where is are God given rights of Protection in this Country??",
+        "state": "KS",
+        "county": "Cherokee",
+        "row_id": "2b778bec-0fb2-46a8-9d2a-427604e9d534"
+      },
+      {
+        "body": "My kids are traumatized from being ripped away from who was their primary caregiver their entire lives for zero valid reason, and I am forever changed because of the abuse I’ve endured through this process.",
+        "state": "KS",
+        "county": "Shawnee",
+        "row_id": "24cddb42-2cbb-4553-b29d-b6d09308e4d9"
+      }
+    ],
+    "public_comments": [
+      {
+        "comment_text": "Denial of due process: knowingly filing false statements: perjury to the United States Court: judicial misconduct: ex parte communication with Royce Cantrell",
+        "author": "Anonymous parent",
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Shawnee"
+      },
+      {
+        "comment_text": "Ordered supervised parenting time with no hearing",
+        "author": "Anonymous parent",
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Shawnee"
+      }
+    ]
+  },
+  "export_dir": "New Final Post and Capcut template/export/lori_d_dougherty_bichsel",
+  "unresolved": [
+    "public_family_count_api: no actors returned for state='KS'"
+  ],
+  "guardrails": {
+    "voice": "families reported / submitted / alleged — never 'this person did X'",
+    "footer": "Family-reported submissions.",
+    "strike_through_reserved_for": [
+      "isolated",
+      "dismissed",
+      "ignored"
+    ],
+    "no_minors": true,
+    "no_case_numbers": true
+  },
+  "public_share": {
+    "recommended_route": "/court-actors/ks/lori_d_dougherty_bichsel/share.html",
+    "draft_only": true
+  },
+  "render": {
+    "selected_quotes": [
+      {
+        "body": "Denial of due process: knowingly filing false statements: perjury to the United States Court: judicial misconduct: ex parte communication with Royce Cantrell",
+        "kind": "comment"
+      },
+      {
+        "body": "Ordered supervised parenting time with no hearing",
+        "kind": "comment"
+      },
+      {
+        "body": "This case has ripped my family apart. It has destroyed our home, my life, the lives of my children, the lives of my parents, the lives of every family member, the lives of everyone that I loved. This case has destroyed our whole entire town. It has destroyed everything that I've worked for. Has ruined my work reputation and everything that I work so hard my whole entire life for. My home is physically devastated. I am financially devastated. And everything that is written in the court is based on all false accusations that have completely been disproven and the whole case is legally null and void in all five counties. It truly is based completely on fruit of the poisonous tree from the very second the concept completely started. And the fact that I have to go to the United States federal court system to undo what a criminal was allowed to do to my family the fact that any criminal can go into anyone's home and be able to tear up someone's life based on hearsay and fraud at any given point and our law enforcement agency just stands by and does nothing about it something is so broken in the United States that that is allowed to happen. That is not the country that are forefathers built the Constitution of the United States on. Where is are God given rights of Protection in this Country??",
+        "kind": "family_report"
+      },
+      {
+        "body": "My kids are traumatized from being ripped away from who was their primary caregiver their entire lives for zero valid reason, and I am forever changed because of the abuse I’ve endured through this process.",
+        "kind": "family_report"
+      }
+    ],
+    "quote_page_count": 4
+  },
+  "cta": "STANDWITHMEG.COM ↗"
+}

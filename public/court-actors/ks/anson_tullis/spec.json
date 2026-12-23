@@ -1,0 +1,98 @@
+{
+  "schema_version": 2,
+  "actor": {
+    "slug": "anson_tullis",
+    "display_name": "Anson Tullis",
+    "title": "",
+    "first_name": "Anson",
+    "last_name": "Tullis",
+    "role": "Attorney / GAL / Child Representative",
+    "court": "5th, Shawnee",
+    "county": "Shawnee",
+    "court_or_county": "5th, Shawnee",
+    "state": "KS",
+    "state_abbr": "KS",
+    "mention_count": 1,
+    "family_count": 3,
+    "public_family_count": 3,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 3,
+    "supabase_row_ids": [
+      "03a50cec-db9c-42fc-800b-5f36e77f7cc0"
+    ],
+    "actor_row_id": null,
+    "actor_bucket_key": "anson tulis|KS"
+  },
+  "photo": {
+    "path": null,
+    "exists": false,
+    "policy": "covers_only"
+  },
+  "state_stats": {
+    "state_abbr": "KS",
+    "state_family_count": 295,
+    "median_financial_loss": 98000,
+    "median_burden_sample_size": 147,
+    "median_months_lost": 19,
+    "pro_se_pct": 48.5,
+    "pro_se_count": 143,
+    "source": "scripts/pdf/state_stats_for_share.py",
+    "movement_total": 6926,
+    "total_submissions": 295
+  },
+  "movement_total": 6926,
+  "supabase": {
+    "report_count": 3,
+    "actor_report_count": 3,
+    "family_count": 3,
+    "family_reports": [
+      {
+        "body": "My kids are traumatized from being ripped away from who was their primary caregiver their entire lives for zero valid reason, and I am forever changed because of the abuse I’ve endured through this process.",
+        "state": "KS",
+        "county": "Shawnee",
+        "row_id": "24cddb42-2cbb-4553-b29d-b6d09308e4d9"
+      }
+    ],
+    "public_comments": [
+      {
+        "comment_text": "Anson is the conciliator in our case. He violated many of my due process rights and the ADR guidelines, such as not filing the report properly, not releasing the full report and evidence to me as a pro se litigant, not following Shawnee county family court GLs on supervised visitation, and not verifying evidence submitted for validity.",
+        "author": "Anonymous parent",
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Shawnee"
+      }
+    ]
+  },
+  "export_dir": "New Final Post and Capcut template/export/anson_tullis",
+  "unresolved": [
+    "public_family_count_api: no actors returned for state='KS'"
+  ],
+  "guardrails": {
+    "voice": "families reported / submitted / alleged — never 'this person did X'",
+    "footer": "Family-reported submissions.",
+    "strike_through_reserved_for": [
+      "isolated",
+      "dismissed",
+      "ignored"
+    ],
+    "no_minors": true,
+    "no_case_numbers": true
+  },
+  "public_share": {
+    "recommended_route": "/court-actors/ks/anson_tullis/share.html",
+    "draft_only": true
+  },
+  "render": {
+    "selected_quotes": [
+      {
+        "body": "Anson is the conciliator in our case. He violated many of my due process rights and the ADR guidelines, such as not filing the report properly, not releasing the full report and evidence to me as a pro se litigant, not following Shawnee county family court GLs on supervised visitation, and not verifying evidence submitted for validity.",
+        "kind": "comment"
+      },
+      {
+        "body": "My kids are traumatized from being ripped away from who was their primary caregiver their entire lives for zero valid reason, and I am forever changed because of the abuse I’ve endured through this process.",
+        "kind": "family_report"
+      }
+    ],
+    "quote_page_count": 2
+  },
+  "cta": "STANDWITHMEG.COM ↗"
+}
