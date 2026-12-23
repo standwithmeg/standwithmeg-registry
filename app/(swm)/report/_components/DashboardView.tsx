@@ -9,6 +9,7 @@ import { SponsorCtaButton } from "../../SponsorCtaButton";
 import type { ReportInitialCourtActors } from "../../../../lib/report-initial-court-actors";
 import { DONATION_URL, HOW_TO_USE_VIDEO_EMBED_URL } from "../../../../lib/site-links";
 import { GOLD, BG, colors, shadows } from "../../../../lib/design-tokens";
+import { countReportingCountries, isReportingState } from "../../../../lib/reporting-countries";
 import { Skeleton } from "@/components/ui/Skeleton";
 
 const StateTable = dynamic(() => import("./StateTable").then(m => ({ default: m.StateTable })), { loading: () => <SectionSkeleton /> });
@@ -379,7 +380,7 @@ export function DashboardView({ initialCourtActors }: DashboardViewProps) {
       const statsData = await statsRes.json().catch(() => null) as StatsResponse | null;
       const optionalWarnings: ApiWarning[] = [];
       if (!statsRes.ok || !statsData) {
-        // Degraded: continue rendering everything else; top stats will show 0 + warning.
+        // Degraded: continue rendering everything else; hide missing totals and show a warning.
         optionalWarnings.push({ key: "movement-stats", message: "Movement totals are temporarily unavailable. Other data below is live." });
       } else if (statsData.warning && !isGeneratedSnapshotWarning(statsData.warning)) {
         optionalWarnings.push({ key: "movement-stats", message: statsData.warning });
@@ -435,8 +436,8 @@ export function DashboardView({ initialCourtActors }: DashboardViewProps) {
           COURT_ACTORS_API_TIMEOUT_MS,
         ),
       ]);
-      setTotal((statsData?.total ?? 0) || 0);
-      setByState(statsData?.by_state ?? []);
+      setTotal(statsRes.ok ? statsData?.total ?? 0 : 0);
+      setByState(statsRes.ok ? statsData?.by_state ?? [] : []);
       setDataMode(statsData && statsData.data_mode === "snapshot" ? "snapshot" : "live");
       setSnapshotUnallocatedSubmissions(Number(statsData?.snapshot_unallocated_submissions ?? 0) || 0);
       setSnapshotTotalLoss(Number(statsData?.snapshot_total_financial_loss ?? 0) || 0);
@@ -471,8 +472,9 @@ export function DashboardView({ initialCourtActors }: DashboardViewProps) {
 
   useEffect(() => { load(); }, [load]);
 
-  const usStates = byState.filter(r => r.is_us);
-  const intlCountries = byState.filter(r => !r.is_us);
+  const usStates = byState.filter(isReportingState);
+  const countries = countReportingCountries(byState);
+  const hasStats = byState.length > 0;
   const rowsLoss = byState.reduce((sum, r) => sum + (Number(r.total_financial_loss) || 0), 0);
   const statesOver30 = usStates.filter(r => r.total_submissions >= 30).length;
   const isSnapshot = dataMode === "snapshot";
@@ -676,7 +678,7 @@ export function DashboardView({ initialCourtActors }: DashboardViewProps) {
         )}
 
         {/* Stat Cards */}
-        <motion.div 
+        {hasStats && <motion.div
           className="grid grid-cols-2 md:grid-cols-4 gap-4"
           variants={staggerContainerVariants}
           initial="hidden"
@@ -696,13 +698,13 @@ export function DashboardView({ initialCourtActors }: DashboardViewProps) {
               className="h-full"
             >
               <div className="text-xs font-bold uppercase tracking-widest mb-2" style={{ color: "rgba(201,162,39,0.7)" }}>
-                Families Documented
+                Survey records counted
               </div>
               <div className="text-4xl font-black leading-none" style={{ color: GOLD }}>
                 <AnimatedCounter value={total} />
               </div>
               <div className="text-xs mt-2" style={{ color: "rgba(245,245,245,0.35)" }}>
-                {isSnapshot ? "latest generated report snapshot" : "and counting"}
+                {isSnapshot ? "latest generated report snapshot" : "likely repeats grouped per location"}
               </div>
             </motion.div>
           </motion.div>
@@ -729,12 +731,12 @@ export function DashboardView({ initialCourtActors }: DashboardViewProps) {
               </div>
               <div>
                 <div className="text-4xl font-black text-white leading-none">
-                  <AnimatedCounter value={intlCountries.length} />
+                  <AnimatedCounter value={countries} />
                 </div>
                 <div className="text-xs mt-2" style={{ color: "rgba(245,245,245,0.35)" }}>
                   {isSnapshot && snapshotUnallocatedSubmissions > 0
-                    ? `${intlCountries.length === 1 ? "country" : "countries"} shown`
-                    : `${intlCountries.length === 1 ? "country" : "countries"} worldwide`}
+                    ? `${countries === 1 ? "country" : "countries"} shown`
+                    : `${countries === 1 ? "country" : "countries"} worldwide`}
                 </div>
               </div>
             </div>
@@ -789,10 +791,10 @@ export function DashboardView({ initialCourtActors }: DashboardViewProps) {
               <div className="text-4xl font-black leading-none" style={{ color: GOLD }}>
                 <AnimatedCounter value={statesOver30} />
               </div>
-              <div className="text-xs mt-2" style={{ color: "rgba(245,245,245,0.35)" }}>states with 30+ families</div>
+              <div className="text-xs mt-2" style={{ color: "rgba(245,245,245,0.35)" }}>states with 30+ records</div>
             </motion.div>
           </motion.div>
-        </motion.div>
+        </motion.div>}
 
         {/* Donate band — sits between the headline stats and the actor list */}
         <DonateBand line={FEATURED_DONATE_LINE} className="rounded-2xl" />
@@ -918,12 +920,12 @@ export function DashboardView({ initialCourtActors }: DashboardViewProps) {
           <div className="px-6 py-3 flex items-center justify-center gap-6"
             style={{ backgroundColor: "rgba(185,28,28,0.06)", borderTop: "1px solid rgba(185,28,28,0.2)" }}>
             <div className="text-center">
-              <div className="text-lg font-black" style={{ color: GOLD }}>{total.toLocaleString()}</div>
-              <div className="text-xs" style={{ color: "rgba(245,245,245,0.4)" }}>families have shared</div>
+              <div className="text-lg font-black" style={{ color: GOLD }}>{hasStats ? total.toLocaleString() : "Unavailable"}</div>
+              <div className="text-xs" style={{ color: "rgba(245,245,245,0.4)" }}>survey records counted</div>
             </div>
             <div className="w-px h-8" style={{ backgroundColor: "rgba(255,255,255,0.1)" }} />
             <div className="text-center">
-              <div className="text-lg font-black text-white">{usStates.length}</div>
+              <div className="text-lg font-black text-white">{hasStats ? usStates.length : "Unavailable"}</div>
               <div className="text-xs" style={{ color: "rgba(245,245,245,0.4)" }}>states</div>
             </div>
             <div className="w-px h-8" style={{ backgroundColor: "rgba(255,255,255,0.1)" }} />
