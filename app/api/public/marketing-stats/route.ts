@@ -15,6 +15,7 @@
  * The shape of the response is intentionally narrow. New fields should be
  * added with the same discipline.
  */
+import { countReportingCountries, isReportingState } from "../../../../lib/reporting-countries";
 import fs from "node:fs/promises";
 import path from "node:path";
 import { createAdminSupabaseClient } from "../../../../lib/supabase-admin";
@@ -172,20 +173,6 @@ interface ByStateRow {
   total_financial_loss: number | null;
 }
 
-interface StaticMarketingFallback {
-  total: number;
-  snapshot_total_financial_loss: number;
-  by_state: Array<{
-    state: string;
-    is_us: boolean;
-    total_submissions: number;
-    total_financial_loss: number | null;
-    avg_months_lost: number | null;
-    pro_se_count: number;
-  }>;
-  state_reports: StateReportEntry[];
-}
-
 interface CountyAggKey {
   state: string;
   county: string;
@@ -215,48 +202,6 @@ async function loadStateReports(): Promise<StateReportEntry[]> {
   } catch {
     return [];
   }
-}
-
-async function loadFinancialSnapshot(): Promise<{
-  total_financial_loss?: number;
-  by_state?: Record<string, number>;
-}> {
-  try {
-    const filePath = path.join(process.cwd(), "public", "state-reports", "financials.json");
-    const raw = await fs.readFile(filePath, "utf-8");
-    return JSON.parse(raw) as {
-      total_financial_loss?: number;
-      by_state?: Record<string, number>;
-    };
-  } catch {
-    return {};
-  }
-}
-
-async function loadStaticMarketingFallback(): Promise<StaticMarketingFallback> {
-  const [stateReports, financials] = await Promise.all([
-    loadStateReports(),
-    loadFinancialSnapshot(),
-  ]);
-  const lossByState = financials.by_state ?? {};
-  const byState = stateReports.map(report => ({
-    state: report.state,
-    is_us: Object.prototype.hasOwnProperty.call(US_STATE_NAMES, report.state),
-    total_submissions: Number(report.submissions) || 0,
-    total_financial_loss: typeof lossByState[report.state] === "number" ? lossByState[report.state] : null,
-    avg_months_lost: null,
-    pro_se_count: 0,
-  }));
-  const total = byState.reduce((sum, row) => sum + row.total_submissions, 0);
-  const snapshotTotalLoss = typeof financials.total_financial_loss === "number"
-    ? financials.total_financial_loss
-    : byState.reduce((sum, row) => sum + (Number(row.total_financial_loss) || 0), 0);
-  return {
-    total,
-    snapshot_total_financial_loss: snapshotTotalLoss,
-    by_state: byState,
-    state_reports: stateReports,
-  };
 }
 
 function aggregateProSeAndParenting(records: ReportingRecord[]) {
@@ -407,9 +352,9 @@ export async function GET() {
   try {
     if (!process.env.SUPABASE_SERVICE_ROLE_KEY || !process.env.NEXT_PUBLIC_SUPABASE_URL) {
       const live = await fetch("https://my.standwithmeg.com/api/public/marketing-stats", {
-        redirect: "error", next: { revalidate: 60 },
+        redirect: "error", cache: "no-store", signal: AbortSignal.timeout(9000),
       });
-      if (live.ok) return Response.json(await live.json());
+      if (live.ok) return Response.json(await live.json(), { headers: { "Cache-Control": "no-store", "Access-Control-Allow-Origin": "*" } });
       throw new Error("Public totals unavailable");
     }
     const supabase = createAdminSupabaseClient();
@@ -440,17 +385,18 @@ export async function GET() {
       totalLoss += Number(row.total_financial_loss) || 0;
       const stateLabel = (row.state ?? "").trim();
       if (!stateLabel) continue;
-      if (row.is_us) usStates.add(stateLabel);
+      if (isReportingState({ state: stateLabel, is_us: Boolean(row.is_us) })) usStates.add(stateLabel);
     }
 
     const globalCountries = buildGlobalCountriesFromRows(rows);
-    // countries_count: 1 (United States) + the cleaned non-US country list.
-    // Both the headline number and the rendered country chips on the
-    // marketing site read off the same source of truth — they should always
-    // agree. The cleaned list still drops sentinel labels like
-    // "International (location unspecified)" but keeps US territories with a
-    // distinct region tag so the count matches the public dashboard.
-    const countriesCount = (usStates.size > 0 ? 1 : 0) + globalCountries.length;
+    const countriesCount = countReportingCountries(rows.map(row => ({
+      state: row.state ?? "", is_us: Boolean(row.is_us),
+    })));
+    const publishedStates = stateReports.flatMap(report => {
+      const current = grouped.get(report.state);
+      if (!current?.is_us || !usStates.has(report.state)) return [];
+      return [{ ...report, submissions: current.total_submissions ?? 0 }];
+    });
 
     const stats: PublicMarketingStats = {
       generated_at: new Date().toISOString(),
@@ -460,8 +406,8 @@ export async function GET() {
       total_financial_loss: Math.round(totalLoss),
       parenting_time_lost_years: Math.round(agg.parenting_time_months / 12),
       pro_se_count: agg.pro_se_count,
-      report_ready_states: stateReports.length,
-      state_reports: stateReports,
+      report_ready_states: publishedStates.length,
+      state_reports: publishedStates,
       global_countries: globalCountries,
       top_counties: topCounties,
     };
@@ -469,51 +415,15 @@ export async function GET() {
     return Response.json(stats, {
       headers: {
         "Cache-Control":
-          "public, max-age=300, s-maxage=900, stale-while-revalidate=3600",
+          "public, max-age=0, s-maxage=60, stale-while-revalidate=300",
         "Access-Control-Allow-Origin": "*",
       },
     });
   } catch (err) {
     console.error("GET /api/public/marketing-stats error:", err);
-    const fallback = await loadStaticMarketingFallback();
-    const rows = fallback.by_state;
-    const stateReports = fallback.state_reports;
-    const usStates = new Set(rows.filter(row => row.is_us).map(row => row.state));
-    const globalCountries = rows
-      .filter(row => !row.is_us)
-      .map(row => ({
-        slug: slugify(row.state),
-        country: row.state,
-        region: COUNTRY_REGION[slugify(row.state)] ?? "Global",
-      }));
-    const parentingMonths = rows.reduce(
-      (sum, row) => sum + (Number(row.avg_months_lost) || 0) * (Number(row.total_submissions) || 0),
-      0,
-    );
-
-    return Response.json(
-      {
-        generated_at: new Date().toISOString(),
-        total_submissions: fallback.total,
-        us_states_count: usStates.size,
-        countries_count: (usStates.size > 0 ? 1 : 0) + globalCountries.length,
-        total_financial_loss: fallback.snapshot_total_financial_loss ?? 0,
-        parenting_time_lost_years: Math.round(parentingMonths / 12),
-        pro_se_count: rows.reduce((sum, row) => sum + (Number(row.pro_se_count) || 0), 0),
-        report_ready_states: stateReports.length,
-        state_reports: stateReports,
-        global_countries: globalCountries,
-        top_counties: [],
-      },
-      {
-        // Short-lived: this is the static snapshot fallback. Caching it for the
-        // success-path window (s-maxage=900 + SWR=3600) would pin degraded data
-        // at the edge for over an hour after Supabase recovers.
-        headers: {
-          "Cache-Control": "public, max-age=0, s-maxage=10",
-          "Access-Control-Allow-Origin": "*",
-        },
-      },
-    );
+    // A PDF index covers only eligible locations, never the whole survey.
+    return Response.json({ error: "Survey totals temporarily unavailable" }, {
+      status: 503, headers: { "Cache-Control": "no-store", "Access-Control-Allow-Origin": "*" },
+    });
   }
 }

@@ -106,12 +106,12 @@ export function StateTable({
   const [quoteState, setQuoteState] = useState<StateRow | null>(null);
   const [searchQuery, setSearchQuery] = useState("");
 
-  const resourceMap = new Map(resources.map(r => [r.state_code, r]));
+  const resourceMap = new Map(resources.map(r => [r.state_code.toUpperCase(), r]));
 
   // Click behavior: 30+ locations with an uploaded report go to the PDF. Everyone
   // else opens the quotes modal so people can still read what's been shared.
   function handleRowClick(row: StateRow) {
-    const res = resourceMap.get(row.state);
+    const res = resourceMap.get(row.state.toUpperCase());
     if (row.total_submissions >= REPORT_THRESHOLD && res?.report_available && res.drive_folder_url) {
       window.open(res.drive_folder_url, "_blank", "noopener,noreferrer");
       return;
@@ -123,7 +123,7 @@ export function StateTable({
     const parts = [row.state];
     const fullName = US_JURISDICTION_NAMES[row.state as keyof typeof US_JURISDICTION_NAMES];
     if (fullName) parts.push(fullName);
-    const res = resourceMap.get(row.state);
+    const res = resourceMap.get(row.state.toUpperCase());
     if (res?.state_name) parts.push(res.state_name);
     return parts.join(" ").toLowerCase();
   }
@@ -155,7 +155,7 @@ export function StateTable({
               <p className="text-xs mt-0.5" style={{ color: "rgba(245,245,245,0.4)" }}>
                 Every location with at least one submission is shown. Locations with {REPORT_THRESHOLD}+
                 submissions become eligible for a Family Rights Report. Click a location with a published
-                report to download it. Click any other location to read what families shared.
+                report to download it. Each PDF shows totals as of its cover date. Click any other location to read what families shared.
               </p>
             </div>
             <div className="relative w-full md:w-64">
@@ -197,9 +197,9 @@ export function StateTable({
             <thead>
               <tr style={{ backgroundColor: "rgba(30,58,95,0.6)", borderBottom: `1px solid rgba(201,162,39,0.2)` }}>
                 <SortHeader field="state" label="Location" {...headerProps} />
-                <SortHeader field="total_submissions" label="Families" {...headerProps} />
+                <SortHeader field="total_submissions" label="Records" {...headerProps} />
                 <th className="px-3 py-3 text-left text-xs font-bold uppercase tracking-wide whitespace-nowrap"
-                  style={{ color: "rgba(245,245,245,0.45)" }} title="Families still needed before this location gets a downloadable report">Left</th>
+                  style={{ color: "rgba(245,245,245,0.45)" }} title="Survey records still needed before this location gets a downloadable report">Left</th>
                 <th className="px-3 py-3 text-left text-xs font-bold uppercase tracking-wide whitespace-nowrap"
                   style={{ color: "rgba(245,245,245,0.45)" }}>Shareable Quotes</th>
                 <th className="px-3 py-3 text-left text-xs font-bold uppercase tracking-wide whitespace-nowrap"
@@ -215,7 +215,7 @@ export function StateTable({
             </thead>
             <tbody>
               {states.map((row, i) => {
-                const res = resourceMap.get(row.state);
+                const res = resourceMap.get(row.state.toUpperCase());
                 const isHighlighted = row.total_submissions >= REPORT_THRESHOLD;
                 const commentCount = commentCounts[row.state] ?? 0;
                 const actorCount = courtActorCounts[row.state] ?? 0;
@@ -316,7 +316,7 @@ export function StateTable({
           state={quoteState.state}
           isUs={quoteState.is_us}
           totalSubmissions={quoteState.total_submissions}
-          resource={resourceMap.get(quoteState.state)}
+          resource={resourceMap.get(quoteState.state.toUpperCase())}
           actorThreshold={actorThreshold}
           onClose={() => setQuoteState(null)}
         />

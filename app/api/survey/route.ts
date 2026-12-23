@@ -1,5 +1,3 @@
-import { promises as fs } from "fs";
-import path from "path";
 import { createServerSupabaseClient } from "../../../lib/supabase";
 import { createAdminSupabaseClient } from "../../../lib/supabase-admin";
 import {
@@ -7,7 +5,7 @@ import {
   normalizeOutsideCountryForReporting,
 } from "../../../lib/survey-location";
 import { VALID_US_JURISDICTION_CODES } from "../../../lib/us-jurisdictions";
-import { PUBLIC_REPORT_CACHE_HEADERS, PUBLIC_REPORT_FALLBACK_CACHE_HEADERS } from "../../../lib/public-cache";
+import { PUBLIC_REPORT_CACHE_HEADERS } from "../../../lib/public-cache";
 import { actorLooseNameKey, courtActorLocationKey } from "../../../lib/court-actors";
 import { dispatchPendingPhotoRequests } from "../../../lib/court-actor-public-notifications";
 import { isCourtActorRoleOption, normalizeCourtActorRoleLabel } from "../../../lib/court-actor-roles";
@@ -38,13 +36,6 @@ function appOrigin(request: Request): string {
 const VALID_SHARE_PERMISSIONS = new Set(["public", "anonymous", "first_name", "data_only"]);
 const ACTOR_NOTE_MIN_CHARS = 12;
 
-type StaticSurveySummaryRow = {
-  state: string;
-  is_us: boolean;
-  total_submissions: number;
-  total_financial_loss: number | null;
-};
-
 type AdminSupabaseClient = ReturnType<typeof createAdminSupabaseClient>;
 
 type ExistingSurveySubmission = {
@@ -67,30 +58,6 @@ function actorMatchKey(actor: { role: string | null; name: string | null; court_
     actorLooseNameKey(actor.name ?? ""),
     String(actor.court_or_county ?? "").trim().toLowerCase(),
   ].join("|");
-}
-
-async function loadStaticSurveySummary() {
-  try {
-    const [indexRaw, financialsRaw] = await Promise.all([
-      fs.readFile(path.join(process.cwd(), "public", "state-reports", "index.json"), "utf-8"),
-      fs.readFile(path.join(process.cwd(), "public", "state-reports", "financials.json"), "utf-8").catch(() => "{}"),
-    ]);
-    const index = JSON.parse(indexRaw) as Array<{ state: string; submissions: number }>;
-    const financials = JSON.parse(financialsRaw) as { by_state?: Record<string, number> };
-    const lossByState = financials.by_state ?? {};
-    const byState: StaticSurveySummaryRow[] = index.map(row => ({
-      state: row.state,
-      is_us: VALID_US_JURISDICTION_CODES.has(row.state),
-      total_submissions: Number(row.submissions) || 0,
-      total_financial_loss: typeof lossByState[row.state] === "number" ? lossByState[row.state] : null,
-    }));
-    return {
-      total: byState.reduce((sum, row) => sum + row.total_submissions, 0),
-      by_state: byState,
-    };
-  } catch {
-    return { total: 0, by_state: [] as StaticSurveySummaryRow[] };
-  }
 }
 
 function safeNumeric(v: unknown): number | null {
@@ -688,9 +655,9 @@ export async function GET() {
   try {
     if (!process.env.SUPABASE_SERVICE_ROLE_KEY || !process.env.NEXT_PUBLIC_SUPABASE_URL) {
       const live = await fetch("https://my.standwithmeg.com/api/survey", {
-        redirect: "error", next: { revalidate: 60 },
+        redirect: "error", cache: "no-store", signal: AbortSignal.timeout(9000),
       });
-      if (live.ok) return Response.json(await live.json());
+      if (live.ok) return Response.json(await live.json(), { headers: { "Cache-Control": "no-store" } });
       throw new Error("Public totals unavailable");
     }
     const now = Date.now();
@@ -708,7 +675,9 @@ export async function GET() {
     );
   } catch (err) {
     console.error("GET /api/survey error:", err);
-    const fallback = await loadStaticSurveySummary();
-    return Response.json(fallback, { headers: PUBLIC_REPORT_FALLBACK_CACHE_HEADERS });
+    // The PDF index omits smaller locations. Its subtotal is never a national count.
+    return Response.json({ error: "Survey totals temporarily unavailable" }, {
+      status: 503, headers: { "Cache-Control": "no-store" },
+    });
   }
 }

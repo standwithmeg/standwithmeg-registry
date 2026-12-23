@@ -1,3 +1,5 @@
+import reportIndex from "../../../../public/state-reports/index.json";
+import { US_JURISDICTION_NAMES } from "../../../../lib/us-jurisdictions";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ConnectionCirclesCta } from "../../ConnectionCirclesCta";
@@ -7,53 +9,30 @@ const REGISTRY = "https://my.standwithmeg.com";
 const GOLD = "#c9a227";
 const THRESHOLD = 30;
 
-// Cache the rendered page (ISR). Without this the route is fully dynamic and
-// re-runs every fetch on each click, which is why it felt slow to open.
-export const revalidate = 3600;
-
-// Pre-render every region that already has a report so the first click is
-// instant. Regions not listed here still render on demand, then cache.
-export async function generateStaticParams(): Promise<{ state: string }[]> {
-  try {
-    const res = await fetch(`${REGISTRY}/api/public/marketing-stats`, { next: { revalidate: 3600 } });
-    const data = await res.json();
-    const reports: StateReport[] = Array.isArray(data?.state_reports) ? data.state_reports : [];
-    return reports
-      .filter((r) => r.pdf && r.state)
-      .map((r) => ({ state: r.state }));
-  } catch {
-    return [];
-  }
-}
-
-// Canada is a live region with a >2-char key; everything else is a 2-letter state.
+// Published files determine availability. Survey totals include smaller locations, too.
 function normalizeRegion(input: string): string {
-  const raw = (input ?? "").trim();
-  if (raw.toLowerCase() === "canada") return "Canada";
-  return raw.toUpperCase().slice(0, 2);
+  const code = input.trim().toUpperCase();
+  return reportIndex.find(row => row.state.toUpperCase() === code)?.state ?? code;
 }
 
-interface StateReport {
-  state: string;
-  state_name: string;
-  submissions: number;
-  pdf?: string;
-}
-
-async function getStateReport(abbr: string): Promise<StateReport | null> {
+async function getStateReport(abbr: string) {
+  const pdf = reportIndex.find(row => row.state === abbr)?.file;
+  const state_name = US_JURISDICTION_NAMES[abbr as keyof typeof US_JURISDICTION_NAMES] ?? abbr;
   try {
-    const res = await fetch(`${REGISTRY}/api/public/marketing-stats`, { next: { revalidate: 3600 } });
+    const res = await fetch(`${REGISTRY}/api/survey`, { cache: "no-store", signal: AbortSignal.timeout(9000) });
+    if (!res.ok) throw new Error("Survey totals unavailable");
     const data = await res.json();
-    const reports: StateReport[] = Array.isArray(data?.state_reports) ? data.state_reports : [];
-    return reports.find((r) => (r.state ?? "").toUpperCase() === abbr.toUpperCase()) ?? null;
+    const rows: { state: string; total_submissions: number }[] = data.by_state;
+    const entry = rows.find(r => r.state.toUpperCase() === abbr.toUpperCase());
+    return { state_name, pdf, submissions: entry?.total_submissions ?? null };
   } catch {
-    return null;
+    return { state_name, pdf, submissions: null };
   }
 }
 
 async function getCourtActorCount(abbr: string): Promise<number | null> {
   try {
-    const res = await fetch(`${REGISTRY}/api/survey/court-actors?state=${abbr}`, { next: { revalidate: 3600 } });
+    const res = await fetch(`${REGISTRY}/api/survey/court-actors?state=${encodeURIComponent(abbr)}`, { next: { revalidate: 3600 } });
     const data = await res.json();
     return Array.isArray(data?.actors) ? data.actors.length : null;
   } catch {
@@ -111,8 +90,8 @@ export default async function StateReportPage({ params }: { params: Promise<{ st
   const hasPdf = Boolean(report?.pdf);
   const actorCount = await getCourtActorCount(abbr);
 
-  const shareUrl = `https://my.standwithmeg.com/report/${abbr}`;
-  const shareText = `${name}: what families are reporting inside our family courts. ${families ?? ""} families on the record.`;
+  const shareUrl = `https://my.standwithmeg.com/report#states-heading`;
+  const shareText = `${name}: what families are reporting inside our family courts.${families == null ? "" : ` ${families} survey records counted.`}`;
 
   return (
     <main className="min-h-screen bg-[#0a1526] text-[#f5f5f5]">
@@ -127,15 +106,14 @@ export default async function StateReportPage({ params }: { params: Promise<{ st
         {/* HERO */}
         <div className="mt-8">
           <div className="text-[11px] font-extrabold uppercase tracking-[0.18em]" style={{ color: GOLD }}>
-            {abbr === "Canada" ? "Regional report" : "State report"}
+            {abbr.length > 2 ? "Regional report" : "State report"}
           </div>
           <h1 className="mt-2 text-4xl font-black leading-tight sm:text-5xl">
             {name}: what families are reporting.
           </h1>
           {families != null && (
             <p className="mt-3 text-sm text-white/60">
-              <b style={{ color: GOLD }}>{families.toLocaleString()}</b> {name} families have put their experience on
-              the public record.
+              <b style={{ color: GOLD }}>{families.toLocaleString()}</b> survey records counted for {name}. PDF totals reflect the cover date.
             </p>
           )}
         </div>
@@ -147,7 +125,7 @@ export default async function StateReportPage({ params }: { params: Promise<{ st
 
         {/* STAT TILES */}
         <div className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3">
-          {families != null && <Stat k="Families documented" v={families.toLocaleString()} />}
+          {families != null && <Stat k="Survey records" v={families.toLocaleString()} />}
           {actorCount != null && <Stat k="Court actors named" v={String(actorCount)} />}
           {median.months != null && <Stat k="Median months of parenting time lost" v={`${median.months} mo`} />}
           {median.loss != null && <Stat k="Median family loss" v={`$${median.loss.toLocaleString()}`} />}
@@ -159,7 +137,7 @@ export default async function StateReportPage({ params }: { params: Promise<{ st
           <ul className="mt-3 space-y-2 text-[13px] text-white/65">
             <li className="flex gap-2"><span style={{ color: GOLD }}>•</span> Real, family-submitted accounts of what happened in {name}&apos;s family courts and CPS</li>
             <li className="flex gap-2"><span style={{ color: GOLD }}>•</span> The court actors families named — judges, attorneys, and GALs, by the public threshold</li>
-            <li className="flex gap-2"><span style={{ color: GOLD }}>•</span> {name} data: families on record, parenting time lost, and financial impact</li>
+            <li className="flex gap-2"><span style={{ color: GOLD }}>•</span> {name} data: survey records, parenting time lost, and financial impact</li>
           </ul>
         </section>
 
@@ -182,14 +160,14 @@ export default async function StateReportPage({ params }: { params: Promise<{ st
               {families != null && families < THRESHOLD ? (
                 <>
                   <p className="text-sm text-white/70">
-                    The {name} report unlocks at <b>{THRESHOLD} families</b> — <b style={{ color: GOLD }}>{families}</b> so far.
+                    The {name} report unlocks at <b>{THRESHOLD} survey records</b> — <b style={{ color: GOLD }}>{families}</b> so far.
                   </p>
                   <Link href="/survey" target="_blank" rel="noopener noreferrer" className="mt-3 inline-block rounded-xl bg-[#d8332f] px-5 py-2.5 text-sm font-extrabold text-white hover:opacity-90">
                     Add your story →
                   </Link>
                 </>
               ) : (
-                <p className="text-sm text-white/70">The {name} report has reached the threshold and is being prepared — check back soon.</p>
+                <p className="text-sm text-white/70">A PDF for {name} is currently unavailable. Check the national report for current figures.</p>
               )}
               <div className="mt-3 text-xs">
                 <Link href="/sponsor" target="_blank" rel="noopener noreferrer" style={{ color: GOLD }} className="font-bold">
