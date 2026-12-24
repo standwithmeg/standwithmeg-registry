@@ -18,9 +18,9 @@
     "public_family_count_source": "independent_reporters",
     "actor_report_count": 7,
     "supabase_row_ids": [
+      "df212944-61b3-4be0-8299-e0e264518d2a",
       "98f30050-6a21-429e-9fc0-533d559969c7",
-      "46c0fa30-0e70-4ada-8f1f-03a6cbabf959",
-      "df212944-61b3-4be0-8299-e0e264518d2a"
+      "46c0fa30-0e70-4ada-8f1f-03a6cbabf959"
     ],
     "actor_row_id": null,
     "actor_bucket_key": "sean perdue|KY"
@@ -39,10 +39,10 @@
     "pro_se_pct": 41.0,
     "pro_se_count": 59,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "movement_total": 6926,
+    "movement_total": 6933,
     "total_submissions": 144
   },
-  "movement_total": 6926,
+  "movement_total": 6933,
   "supabase": {
     "report_count": 7,
     "actor_report_count": 7,

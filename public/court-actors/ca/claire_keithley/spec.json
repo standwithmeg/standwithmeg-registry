@@ -32,17 +32,17 @@
   },
   "state_stats": {
     "state_abbr": "CA",
-    "state_family_count": 551,
-    "median_financial_loss": 222000,
-    "median_burden_sample_size": 241,
+    "state_family_count": 552,
+    "median_financial_loss": 221250,
+    "median_burden_sample_size": 242,
     "median_months_lost": 20,
-    "pro_se_pct": 59.7,
-    "pro_se_count": 329,
+    "pro_se_pct": 59.8,
+    "pro_se_count": 330,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "movement_total": 6926,
-    "total_submissions": 551
+    "movement_total": 6933,
+    "total_submissions": 552
   },
-  "movement_total": 6926,
+  "movement_total": 6933,
   "supabase": {
     "report_count": 7,
     "actor_report_count": 7,
