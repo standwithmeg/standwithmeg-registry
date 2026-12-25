@@ -32,17 +32,17 @@
   },
   "state_stats": {
     "state_abbr": "NY",
-    "state_family_count": 207,
+    "state_family_count": 208,
     "median_financial_loss": 188050,
     "median_burden_sample_size": 73,
     "median_months_lost": 18,
-    "pro_se_pct": 39.6,
-    "pro_se_count": 82,
+    "pro_se_pct": 39.9,
+    "pro_se_count": 83,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "movement_total": 6933,
-    "total_submissions": 207
+    "movement_total": 6935,
+    "total_submissions": 208
   },
-  "movement_total": 6933,
+  "movement_total": 6935,
   "supabase": {
     "report_count": 4,
     "actor_report_count": 4,

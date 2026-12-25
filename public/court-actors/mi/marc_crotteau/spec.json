@@ -19,9 +19,9 @@
     "actor_report_count": 3,
     "supabase_row_ids": [
       "2fd21470-0439-4bd5-a006-c787e430d702",
+      "9f829ed5-6ce8-442a-8fc6-1635925cb690",
       "5ae2043d-2764-4598-b871-f76f68662a34",
-      "9ccef2a5-5db6-4291-a17a-1093310ccda1",
-      "9f829ed5-6ce8-442a-8fc6-1635925cb690"
+      "9ccef2a5-5db6-4291-a17a-1093310ccda1"
     ],
     "actor_row_id": null,
     "actor_bucket_key": "marc croteau|MI"
@@ -40,10 +40,10 @@
     "pro_se_pct": 42.7,
     "pro_se_count": 85,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "movement_total": 6933,
+    "movement_total": 6935,
     "total_submissions": 199
   },
-  "movement_total": 6933,
+  "movement_total": 6935,
   "supabase": {
     "report_count": 3,
     "actor_report_count": 3,
