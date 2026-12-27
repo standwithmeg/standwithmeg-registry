@@ -31,17 +31,17 @@
   },
   "state_stats": {
     "state_abbr": "AZ",
-    "state_family_count": 101,
+    "state_family_count": 102,
     "median_financial_loss": 140250,
     "median_burden_sample_size": 52,
     "median_months_lost": 14,
-    "pro_se_pct": 51.5,
-    "pro_se_count": 52,
+    "pro_se_pct": 52.0,
+    "pro_se_count": 53,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "movement_total": 6943,
-    "total_submissions": 101
+    "movement_total": 6951,
+    "total_submissions": 102
   },
-  "movement_total": 6943,
+  "movement_total": 6951,
   "supabase": {
     "report_count": 3,
     "actor_report_count": 3,

@@ -1,0 +1,121 @@
+{
+  "schema_version": 2,
+  "actor": {
+    "slug": "mary_wells",
+    "display_name": "Mary Wells",
+    "title": "",
+    "first_name": "Mary",
+    "last_name": "Wells",
+    "role": "Judge",
+    "court": "Johnston county",
+    "county": "Johnston",
+    "court_or_county": "Johnston county",
+    "state": "NC",
+    "state_abbr": "NC",
+    "mention_count": 4,
+    "family_count": 3,
+    "public_family_count": 3,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 3,
+    "supabase_row_ids": [
+      "73b3f1ff-c611-4407-8d99-d82c537369da",
+      "a37fb41a-5015-4406-a933-fc683fbb8a87",
+      "abb10e5c-0143-40ac-9298-89fa8e3d5440",
+      "27f38279-d30d-46f5-a59b-9808bacf2b32"
+    ],
+    "actor_row_id": null,
+    "actor_bucket_key": "mary wels|NC"
+  },
+  "photo": {
+    "path": null,
+    "exists": false,
+    "policy": "covers_only"
+  },
+  "state_stats": {
+    "state_abbr": "NC",
+    "state_family_count": 238,
+    "median_financial_loss": 140000,
+    "median_burden_sample_size": 77,
+    "median_months_lost": 18,
+    "pro_se_pct": 47.5,
+    "pro_se_count": 113,
+    "source": "scripts/pdf/state_stats_for_share.py",
+    "movement_total": 6951,
+    "total_submissions": 238
+  },
+  "movement_total": 6951,
+  "supabase": {
+    "report_count": 3,
+    "actor_report_count": 3,
+    "family_count": 3,
+    "family_reports": [
+      {
+        "body": "They have systematically degraded my relationship with my children, and enabled the parallel parent to alienate me and caused untold damage to the children resulting in mental health issues and prescriptions that are normally reserved for severe mental disorders.",
+        "state": "NC",
+        "county": "Johnston County",
+        "row_id": "2e0caa59-f44f-4254-aef7-98ffda600c3b"
+      },
+      {
+        "body": "This custody battle has taught me that protecting children is not about winning against the other parent; it is about preserving stability, truth, and peace when conflict tries to rewrite the story. I will keep choosing documentation over drama, boundaries over bitterness, and my children’s well-being over public revenge.",
+        "state": "NC",
+        "county": "Johnston County",
+        "row_id": "59b36385-33a9-450d-8eff-13dfa48b6bac"
+      }
+    ],
+    "public_comments": [
+      {
+        "comment_text": "He turned the water off to the house, and I had proof of it by taking the statement from the water company to court. Water is a minimum requirement for a house, especially when you have children. I presented that evidence that he intentionally turned the water off to frustrate me knowing that the kids were on my time and this judge awarded my ex [redacted] custody and told me that the attorneys would let me know what’s next. When I went to get protection for myself from the things that submitted for stalking and bringing the evidence to the courtroom, it was not even allowed to be presented. The judge refused it and closed the case and then provided my ex with a paper that said that I did not provide substantial evidence which is a complete contradiction.",
+        "author": "Anonymous parent",
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Johnston"
+      },
+      {
+        "comment_text": "Removed overnight time and legal custody because of medication misadministration one single time with no medical evidence submitted.",
+        "author": "Anonymous parent",
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Johnston"
+      }
+    ]
+  },
+  "export_dir": "New Final Post and Capcut template/export/mary_wells",
+  "unresolved": [
+    "public_family_count_api: no actors returned for state='NC'"
+  ],
+  "guardrails": {
+    "voice": "families reported / submitted / alleged — never 'this person did X'",
+    "footer": "Family-reported submissions.",
+    "strike_through_reserved_for": [
+      "isolated",
+      "dismissed",
+      "ignored"
+    ],
+    "no_minors": true,
+    "no_case_numbers": true
+  },
+  "public_share": {
+    "recommended_route": "/court-actors/nc/mary_wells/share.html",
+    "draft_only": true
+  },
+  "render": {
+    "selected_quotes": [
+      {
+        "body": "He turned the water off to the house, and I had proof of it by taking the statement from the water company to court. Water is a minimum requirement for a house, especially when you have children. I presented that evidence that he intentionally turned the water off to frustrate me knowing that the kids were on my time and this judge awarded my ex [redacted] custody and told me that the attorneys would let me know what’s next. When I went to get protection for myself from the things that submitted for stalking and bringing the evidence to the courtroom, it was not even allowed to be presented. The judge refused it and closed the case and then provided my ex with a paper that said that I did not provide substantial evidence which is a complete contradiction.",
+        "kind": "comment"
+      },
+      {
+        "body": "Removed overnight time and legal custody because of medication misadministration one single time with no medical evidence submitted.",
+        "kind": "comment"
+      },
+      {
+        "body": "They have systematically degraded my relationship with my children, and enabled the parallel parent to alienate me and caused untold damage to the children resulting in mental health issues and prescriptions that are normally reserved for severe mental disorders.",
+        "kind": "family_report"
+      },
+      {
+        "body": "This custody battle has taught me that protecting children is not about winning against the other parent; it is about preserving stability, truth, and peace when conflict tries to rewrite the story. I will keep choosing documentation over drama, boundaries over bitterness, and my children’s well-being over public revenge.",
+        "kind": "family_report"
+      }
+    ],
+    "quote_page_count": 4
+  },
+  "cta": "STANDWITHMEG.COM ↗"
+}

@@ -9,14 +9,14 @@
     "role": "Judge",
     "court": "Monterey",
     "county": "Monterey",
-    "court_or_county": "Monterey",
+    "court_or_county": "Monterey Court House",
     "state": "CA",
     "state_abbr": "CA",
     "mention_count": 1,
-    "family_count": 4,
-    "public_family_count": 4,
+    "family_count": 5,
+    "public_family_count": 5,
     "public_family_count_source": "independent_reporters",
-    "actor_report_count": 4,
+    "actor_report_count": 5,
     "supabase_row_ids": [
       "039b3c8b-3ce6-4be0-a1d7-f2c052c8dadf"
     ],
@@ -30,21 +30,21 @@
   },
   "state_stats": {
     "state_abbr": "CA",
-    "state_family_count": 553,
+    "state_family_count": 554,
     "median_financial_loss": 220500,
     "median_burden_sample_size": 243,
     "median_months_lost": 20,
     "pro_se_pct": 59.7,
-    "pro_se_count": 330,
+    "pro_se_count": 331,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "movement_total": 6943,
-    "total_submissions": 553
+    "movement_total": 6951,
+    "total_submissions": 554
   },
-  "movement_total": 6943,
+  "movement_total": 6951,
   "supabase": {
-    "report_count": 4,
-    "actor_report_count": 4,
-    "family_count": 4,
+    "report_count": 5,
+    "actor_report_count": 5,
+    "family_count": 5,
     "family_reports": [],
     "public_comments": []
   },

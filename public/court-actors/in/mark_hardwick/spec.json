@@ -1,0 +1,98 @@
+{
+  "schema_version": 2,
+  "actor": {
+    "slug": "mark_hardwick",
+    "display_name": "Mark Hardwick",
+    "title": "",
+    "first_name": "Mark",
+    "last_name": "Hardwick",
+    "role": "Judge",
+    "court": "Porter",
+    "county": "Porter",
+    "court_or_county": "Porter",
+    "state": "IN",
+    "state_abbr": "IN",
+    "mention_count": 1,
+    "family_count": 3,
+    "public_family_count": 3,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 3,
+    "supabase_row_ids": [
+      "ba08da40-79f6-41d8-9fe1-5ee886700886"
+    ],
+    "actor_row_id": null,
+    "actor_bucket_key": "mark hardwick|IN"
+  },
+  "photo": {
+    "path": null,
+    "exists": false,
+    "policy": "covers_only"
+  },
+  "state_stats": {
+    "state_abbr": "IN",
+    "state_family_count": 216,
+    "median_financial_loss": 79000,
+    "median_burden_sample_size": 105,
+    "median_months_lost": 19,
+    "pro_se_pct": 50.9,
+    "pro_se_count": 110,
+    "source": "scripts/pdf/state_stats_for_share.py",
+    "movement_total": 6951,
+    "total_submissions": 216
+  },
+  "movement_total": 6951,
+  "supabase": {
+    "report_count": 3,
+    "actor_report_count": 3,
+    "family_count": 3,
+    "family_reports": [
+      {
+        "body": "I just recently saw my kids for about an hour after not seeing them for three years. I have missed so much of their life due to all of the false allegations and this ongoing narrative that depicts me as a monster. So many other aspects of my life have been negatively affected. The damage the system has caused my family is beyond repairable.",
+        "state": "IN",
+        "county": "Porter",
+        "row_id": "56b42e05-aa4e-4180-a737-56311727d836"
+      }
+    ],
+    "public_comments": [
+      {
+        "comment_text": "Turned away evidence. Went against his own court orders. Biased toward the opposing party. Repeatedly verbally abused me and slammed his hand down on his bench so loud it promoted the response of court officers putting me in fear of him.",
+        "author": "Anonymous parent",
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Porter"
+      }
+    ]
+  },
+  "export_dir": "New Final Post and Capcut template/export/mark_hardwick",
+  "unresolved": [
+    "public_family_count_api: no actors returned for state='IN'"
+  ],
+  "guardrails": {
+    "voice": "families reported / submitted / alleged — never 'this person did X'",
+    "footer": "Family-reported submissions.",
+    "strike_through_reserved_for": [
+      "isolated",
+      "dismissed",
+      "ignored"
+    ],
+    "no_minors": true,
+    "no_case_numbers": true
+  },
+  "public_share": {
+    "recommended_route": "/court-actors/in/mark_hardwick/share.html",
+    "draft_only": true
+  },
+  "render": {
+    "selected_quotes": [
+      {
+        "body": "Turned away evidence. Went against his own court orders. Biased toward the opposing party. Repeatedly verbally abused me and slammed his hand down on his bench so loud it promoted the response of court officers putting me in fear of him.",
+        "kind": "comment"
+      },
+      {
+        "body": "I just recently saw my kids for about an hour after not seeing them for three years. I have missed so much of their life due to all of the false allegations and this ongoing narrative that depicts me as a monster. So many other aspects of my life have been negatively affected. The damage the system has caused my family is beyond repairable.",
+        "kind": "family_report"
+      }
+    ],
+    "quote_page_count": 2
+  },
+  "cta": "STANDWITHMEG.COM ↗"
+}

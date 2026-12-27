@@ -12,16 +12,15 @@
     "court_or_county": "Cook County, Illinois - Daily Center",
     "state": "IL",
     "state_abbr": "IL",
-    "mention_count": 4,
-    "family_count": 3,
-    "public_family_count": 3,
+    "mention_count": 3,
+    "family_count": 4,
+    "public_family_count": 4,
     "public_family_count_source": "independent_reporters",
-    "actor_report_count": 3,
+    "actor_report_count": 4,
     "supabase_row_ids": [
       "967293f1-83a3-4424-bf0f-f6ff3239ca57",
       "89872530-ba9d-4ebd-b844-8ff3dd3fe8a1",
-      "f475ca90-d1d0-4dda-8436-1e73171d7eec",
-      "6048a027-8b11-4dab-bf2b-64beae4462ae"
+      "f475ca90-d1d0-4dda-8436-1e73171d7eec"
     ],
     "actor_row_id": null,
     "actor_bucket_key": "david finn|IL"
@@ -33,21 +32,21 @@
   },
   "state_stats": {
     "state_abbr": "IL",
-    "state_family_count": 192,
-    "median_financial_loss": 126750,
-    "median_burden_sample_size": 113,
+    "state_family_count": 193,
+    "median_financial_loss": 126875,
+    "median_burden_sample_size": 114,
     "median_months_lost": 15,
-    "pro_se_pct": 47.9,
+    "pro_se_pct": 47.7,
     "pro_se_count": 92,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "movement_total": 6943,
-    "total_submissions": 192
+    "movement_total": 6951,
+    "total_submissions": 193
   },
-  "movement_total": 6943,
+  "movement_total": 6951,
   "supabase": {
-    "report_count": 3,
-    "actor_report_count": 3,
-    "family_count": 3,
+    "report_count": 4,
+    "actor_report_count": 4,
+    "family_count": 4,
     "family_reports": [
       {
         "body": "The court system allowed years of costly, endless interventions and unchecked abuses of power that destroyed my relationship with my son and fractured my family beyond repair. I was forced to navigate an exhausting maze of custody evaluations, therapy, supervised visits, and ever-changing requirements that ultimately deprived me of my son and the irreplaceable milestones of his childhood. What was presented as a system designed to protect children instead became a system that isolated me from my son, exhausted my resources, and robbed our family of years we can never get back.” The abuse of power I experienced through the family court system left me emotionally devastated, financially drained, and permanently separated from the everyday joys and milestones of my son’s life",

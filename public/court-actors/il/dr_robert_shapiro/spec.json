@@ -32,17 +32,17 @@
   },
   "state_stats": {
     "state_abbr": "IL",
-    "state_family_count": 192,
-    "median_financial_loss": 126750,
-    "median_burden_sample_size": 113,
+    "state_family_count": 193,
+    "median_financial_loss": 126875,
+    "median_burden_sample_size": 114,
     "median_months_lost": 15,
-    "pro_se_pct": 47.9,
+    "pro_se_pct": 47.7,
     "pro_se_count": 92,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "movement_total": 6943,
-    "total_submissions": 192
+    "movement_total": 6951,
+    "total_submissions": 193
   },
-  "movement_total": 6943,
+  "movement_total": 6951,
   "supabase": {
     "report_count": 3,
     "actor_report_count": 3,
