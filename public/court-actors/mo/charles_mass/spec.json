@@ -1,0 +1,86 @@
+{
+  "schema_version": 2,
+  "actor": {
+    "slug": "charles_mass",
+    "display_name": "Charles Mass",
+    "title": "",
+    "first_name": "Charles",
+    "last_name": "Mass",
+    "role": "Attorney / GAL / Child Representative",
+    "court": "Jefferson",
+    "county": "Jefferson",
+    "court_or_county": "Jefferson",
+    "state": "MO",
+    "state_abbr": "MO",
+    "mention_count": null,
+    "family_count": 3,
+    "public_family_count": 3,
+    "public_family_count_source": "independent_reporters",
+    "actor_report_count": 3,
+    "supabase_row_ids": null,
+    "actor_row_id": null,
+    "actor_bucket_key": "charles mass|MO"
+  },
+  "photo": {
+    "path": null,
+    "exists": false,
+    "policy": "covers_only"
+  },
+  "state_stats": {
+    "state_abbr": "MO",
+    "state_family_count": 346,
+    "median_financial_loss": 75000,
+    "median_burden_sample_size": 171,
+    "median_months_lost": 23,
+    "pro_se_pct": 48.8,
+    "pro_se_count": 169,
+    "source": "scripts/pdf/state_stats_for_share.py",
+    "movement_total": 6962,
+    "total_submissions": 346
+  },
+  "movement_total": 6962,
+  "supabase": {
+    "report_count": 3,
+    "actor_report_count": 3,
+    "family_count": 3,
+    "family_reports": [],
+    "public_comments": [
+      {
+        "comment_text": "Ignored evidence",
+        "author": "Anonymous parent",
+        "source": "scripts/pdf/lib_supabase_rows.py",
+        "court_or_county": "Jefferson"
+      }
+    ]
+  },
+  "export_dir": "New Final Post and Capcut template/export/charles_mass",
+  "unresolved": [
+    "court_actors: no rows match name~'Charles Mass' state='MO'",
+    "public_family_count_api: no actors returned for state='MO'"
+  ],
+  "guardrails": {
+    "voice": "families reported / submitted / alleged — never 'this person did X'",
+    "footer": "Family-reported submissions.",
+    "strike_through_reserved_for": [
+      "isolated",
+      "dismissed",
+      "ignored"
+    ],
+    "no_minors": true,
+    "no_case_numbers": true
+  },
+  "public_share": {
+    "recommended_route": "/court-actors/mo/charles_mass/share.html",
+    "draft_only": true
+  },
+  "render": {
+    "selected_quotes": [
+      {
+        "body": "Ignored evidence",
+        "kind": "comment"
+      }
+    ],
+    "quote_page_count": 1
+  },
+  "cta": "STANDWITHMEG.COM ↗"
+}
