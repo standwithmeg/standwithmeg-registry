@@ -21,14 +21,14 @@ export default function CircleStatsPage() {
 
   useEffect(() => {
     fetch("/api/public/circle-stats", { cache: "no-store" })
-      .then(res => res.json().catch(() => null))
+      .then(res => res.ok ? res.json() : null)
       .then(data => {
         if (!data || typeof data.connected_families !== "number") {
-          throw new Error("Could not load stats.");
+          throw new Error("Statistics are temporarily unavailable. Please try again later.");
         }
         setStats(data as Stats);
       })
-      .catch(err => setError(err instanceof Error ? err.message : "Could not load stats."))
+      .catch(err => setError(err instanceof Error ? err.message : "Statistics are temporarily unavailable. Please try again later."))
       .finally(() => setLoading(false));
   }, []);
 
@@ -45,7 +45,7 @@ export default function CircleStatsPage() {
             The movement is <em style={{ color: GOLD, fontStyle: "normal" }}>growing</em>.
           </h1>
           <p className="mx-auto mt-4 max-w-2xl text-sm leading-relaxed text-white/60 md:text-base">
-            Real-time stats from Stand With Meg&apos;s private community of verified families. Auto-updating, screenshot-ready, and free to share.
+            Public totals from Stand With Meg&apos;s private community of verified families. Refresh for the latest activity.
           </p>
         </div>
 
@@ -135,7 +135,7 @@ export default function CircleStatsPage() {
                 <p className="text-sm text-white/60">Verified families. Private handles. Real support.</p>
               </div>
               <Link
-                href="/connect"
+                href="https://my.standwithmeg.com/connect"
                 className="rounded-xl px-6 py-3 text-sm font-black transition-opacity hover:opacity-90"
                 style={{ backgroundColor: RED, color: "white" }}
               >
