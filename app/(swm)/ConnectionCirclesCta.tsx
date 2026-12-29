@@ -25,33 +25,27 @@ type CircleStats = {
   messages_today: number;
 };
 
-export function ConnectionCirclesCta({ placement = "report", stateName, className = "" }: Props) {
-  const [stats, setStats] = useState<CircleStats>({
-    connected_families: 0,
-    handles_created: 0,
-    total_messages: 0,
-    messages_today: 0,
-  });
+export function ConnectionCirclesCta({ placement = "report", className = "" }: Props) {
+  const [stats, setStats] = useState<CircleStats | null>(null);
 
   useEffect(() => {
-    fetch("/api/public/circle-stats", { cache: "no-store" })
-      .then(res => res.json().catch(() => ({ connected_families: 0 })))
-      .then(data =>
-        setStats({
-          connected_families: typeof data.connected_families === "number" ? data.connected_families : 0,
-          handles_created: typeof data.handles_created === "number" ? data.handles_created : 0,
-          total_messages: typeof data.total_messages === "number" ? data.total_messages : 0,
-          messages_today: typeof data.messages_today === "number" ? data.messages_today : 0,
-        })
-      )
-      .catch(() => setStats(s => s));
+    const controller = new AbortController();
+    fetch("/api/public/circle-stats", { cache: "no-store", signal: controller.signal })
+      .then(res => res.ok ? res.json() : null)
+      .then(data => {
+        if (data && [data.connected_families, data.handles_created, data.messages_today].every(Number.isSafeInteger)) {
+          setStats(data);
+        }
+      })
+      .catch(() => { /* Keep the links available without showing invented totals. */ });
+    return () => controller.abort();
   }, []);
 
-  const statItems = [
-    { value: stats.connected_families, label: stateName ? `${stateName} families` : "connected" },
+  const statItems = stats ? [
+    { value: stats.connected_families, label: "connected across all states" },
     { value: stats.handles_created, label: "handles" },
     { value: stats.messages_today, label: "messages today" },
-  ];
+  ] : [];
 
   return (
     <section
@@ -102,7 +96,7 @@ export function ConnectionCirclesCta({ placement = "report", stateName, classNam
 
           <div className="mt-4 flex flex-wrap items-center gap-2">
             <Link
-              href="/connect"
+              href="https://my.standwithmeg.com/connect"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center rounded-lg px-5 py-2.5 text-sm font-black transition-opacity hover:opacity-90"
@@ -111,7 +105,7 @@ export function ConnectionCirclesCta({ placement = "report", stateName, classNam
               Join Connection Circles ↗
             </Link>
             <Link
-              href="/survey"
+              href="https://my.standwithmeg.com/survey"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center rounded-lg px-4 py-2.5 text-xs font-bold text-white/80 transition-colors hover:text-white"
