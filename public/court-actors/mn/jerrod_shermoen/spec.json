@@ -19,8 +19,8 @@
     "actor_report_count": 3,
     "supabase_row_ids": [
       "ac0ba84f-a9a8-4e1e-8db0-021c96337c3b",
-      "671271cc-3ac4-4627-9b4c-2e66cc36ba39",
-      "32010b3a-5be4-477e-a8f8-140281051546"
+      "32010b3a-5be4-477e-a8f8-140281051546",
+      "671271cc-3ac4-4627-9b4c-2e66cc36ba39"
     ],
     "actor_row_id": null,
     "actor_bucket_key": "jerod shermoen|MN"
@@ -32,17 +32,17 @@
   },
   "state_stats": {
     "state_abbr": "MN",
-    "state_family_count": 106,
+    "state_family_count": 107,
     "median_financial_loss": 78000,
     "median_burden_sample_size": 45,
     "median_months_lost": 14,
-    "pro_se_pct": 57.5,
+    "pro_se_pct": 57.0,
     "pro_se_count": 61,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "movement_total": 6968,
-    "total_submissions": 106
+    "movement_total": 6971,
+    "total_submissions": 107
   },
-  "movement_total": 6968,
+  "movement_total": 6971,
   "supabase": {
     "report_count": 3,
     "actor_report_count": 3,

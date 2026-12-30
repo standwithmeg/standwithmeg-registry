@@ -32,17 +32,17 @@
   },
   "state_stats": {
     "state_abbr": "TX",
-    "state_family_count": 377,
-    "median_financial_loss": 129000,
-    "median_burden_sample_size": 179,
+    "state_family_count": 378,
+    "median_financial_loss": 129600,
+    "median_burden_sample_size": 180,
     "median_months_lost": 18,
-    "pro_se_pct": 46.2,
+    "pro_se_pct": 46.0,
     "pro_se_count": 174,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "movement_total": 6968,
-    "total_submissions": 377
+    "movement_total": 6971,
+    "total_submissions": 378
   },
-  "movement_total": 6968,
+  "movement_total": 6971,
   "supabase": {
     "report_count": 3,
     "actor_report_count": 3,
