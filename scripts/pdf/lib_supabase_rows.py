@@ -322,6 +322,70 @@ def _most_common(counter: Counter):
     return counter.most_common(1)[0][0] if counter else None
 
 
+# Keep the public role rules in sync with the survey's court-actor-roles.ts
+# and court-actor-buckets.ts. A reviewed role wins over raw entry frequency.
+_ROLE_LABELS = {
+    "Judge", "Justice", "General Magistrate", "Magistrate", "Commissioner",
+    "Attorney", "GAL / Child Representative", "Attorney / GAL / Child Representative",
+    "CPS Worker", "Custody Evaluator", "Psychological Evaluator", "Therapist / Counselor",
+    "Reunification Therapist", "Mediator", "Supervised Visitation Supervisor",
+    "Parenting Coordinator", "Family Doctor", "Hospital", "Government Agency",
+    "Law Enforcement", "Court Clerk / Court Staff", "School / District", "Expert Witness",
+    "Bar Association / Local Chapter", "Bar Association Official / Member",
+    "Judicial Review / Conduct Committee", "Judicial Review / Conduct Committee Member",
+    "Professional Responsibility / Attorney Discipline Committee",
+    "Professional Responsibility / Attorney Discipline Committee Member", "Legislator", "Other",
+}
+_ROLE_BY_KEY = {label.lower().replace(" / ", "/"): label for label in _ROLE_LABELS}
+_ROLE_BY_KEY.update({
+    "attorney mine": "Attorney", "attorney opposing": "Attorney", "attorney other": "Attorney",
+    "lawyer": "Attorney", "counsel": "Attorney", "judge/gal": "Judge",
+    "gal/childre representative": "GAL / Child Representative",
+    "guardian ad litem": "GAL / Child Representative", "child representative": "GAL / Child Representative",
+    "attorney/gal": "Attorney / GAL / Child Representative",
+    "attorney/guardian ad litem": "Attorney / GAL / Child Representative",
+    "therapist": "Therapist / Counselor", "counselor": "Therapist / Counselor",
+    "family physician": "Family Doctor", "doctor": "Family Doctor", "medical doctor": "Family Doctor",
+    "agency": "Government Agency", "government": "Government Agency", "police": "Law Enforcement",
+    "sheriff": "Law Enforcement", "court clerk": "Court Clerk / Court Staff",
+    "court staff": "Court Clerk / Court Staff", "school": "School / District",
+    "school district": "School / District", "expert": "Expert Witness",
+})
+
+
+def _role_label(role):
+    clean = " ".join(str(role or "").split())
+    key = re.sub(r"\s*/\s*", "/", re.sub(r"[()]", " ", clean.lower().replace("&", " and ")))
+    key = " ".join(key.split())
+    return _ROLE_BY_KEY.get(key) or _ROLE_BY_KEY.get(key.split("/")[0]) or clean
+
+
+def _role_summary(counts):
+    parts = {label: {p.strip().lower() for p in label.split("/")} for label in counts}
+    folded = Counter()
+    for label, count in counts.items():
+        supersets = [s for s in counts if parts[label] < parts[s]]
+        target = max(supersets, key=lambda s: len(parts[s]), default=label)
+        folded[target] += count
+    labels = sorted(folded, key=lambda s: (-folded[s], s.lower()))
+    if len(labels) > 3:
+        return " / ".join(labels[:2]) + f" + {len(labels) - 2} more roles"
+    return " / ".join(labels) or "Court Actor"
+
+
+def _display_role(override, bucket):
+    if not override:
+        return bucket.get("decided_role") or _role_summary(bucket["role_counts"])
+    # A saved display override can repeat parts of a compound role. Only
+    # collapse it when the same components form an existing survey option.
+    parts = [part.strip() for part in override.split("/")]
+    if len(parts) != len(set(parts)):
+        for label in _ROLE_LABELS:
+            if set(label.split(" / ")) == set(parts):
+                return label
+    return override
+
+
 def _joined_submission(row: dict) -> dict:
     joined = row.get("survey_submissions") or {}
     if isinstance(joined, list):
@@ -573,7 +637,11 @@ def load_public_court_actors_from_supabase(state_filter: str | None = None) -> d
                 "reviewed_identity": reviewed_identity,
             },
         )
-        bucket["role_counts"][role] += 1
+        bucket["role_counts"][_role_label(role)] += 1
+        if alias_hit and alias_hit.get("canonical_role"):
+            decided = _role_label(alias_hit["canonical_role"])
+            if decided in _ROLE_LABELS and decided != "Other":
+                bucket.setdefault("decided_role", decided)
         bucket["name_counts"][effective_name] += 1
         bucket["name_aliases"].add(name)
         court = str(row.get("court_or_county") or "").strip()
@@ -651,7 +719,7 @@ def load_public_court_actors_from_supabase(state_filter: str | None = None) -> d
         # the PDF can never expose text the share page suppressed.
         comments = _apply_comment_safety_overrides(comments, display_override)
         display_name = str(display_override.get("display_name") or actor_name).strip() or actor_name
-        display_role = str(display_override.get("role") or _most_common(bucket["role_counts"]) or "Court Actor").strip() or "Court Actor"
+        display_role = _display_role(display_override.get("role"), bucket)
         display_court = str(
             display_override.get("court_or_county")
             or display_override.get("county")

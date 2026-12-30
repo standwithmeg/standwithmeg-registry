@@ -125,10 +125,17 @@ def write_pdf_cache(cache: dict) -> None:
 
 
 def state_input_hash(state_abbr: str, rows: list, court_actors: list, version_hash: str, source: str, sponsor: dict | None = None) -> str:
+    def actor_inputs(actor):
+        fields = {k: v for k, v in actor.items() if k != "artwork_uri"}
+        if fields.get("artwork_source") == "rebuilt" and fields.get("cover_html_sha256"):
+            # Only locally rendered JPEGs are outputs. Published slides are inputs.
+            fields.pop("artwork_sha256", None)
+        return fields
+
     payload = {
         "state_abbr": state_abbr,
         "rows": rows,
-        "court_actors": [{k: v for k, v in actor.items() if k != "artwork_uri"} for actor in court_actors],
+        "court_actors": [actor_inputs(actor) for actor in court_actors],
         "template_version": version_hash,
         "source": source,
         # Regenerate when the cover sponsor changes (added/removed/edited).
@@ -1542,7 +1549,9 @@ def main():
         sponsor = load_state_exclusive_sponsor(state) if load_state_exclusive_sponsor else None
         input_hash = state_input_hash(state, sr, court_actors, version_hash, source_name, sponsor)
         cached = cache.get(state) if isinstance(cache.get(state), dict) else None
-        if not force and cached and cached.get("input_hash") == input_hash and (PUBLIC_STATE_REPORTS_DIR / f"{state}.pdf").exists():
+        if (not force and cached and cached.get("input_hash") == input_hash
+                and cached.get("pdf_sha256")
+                and cached["pdf_sha256"] == sha256_file(PUBLIC_STATE_REPORTS_DIR / f"{state}.pdf")):
             print(f"  {state}: skipped (unchanged)")
             skipped += 1
             continue
@@ -1551,9 +1560,10 @@ def main():
         print(f"\n  Generating {report_location_name(state)} ({state}) — {len(sr)} submissions")
         rebuilt_at = datetime.now(ZoneInfo("America/Chicago"))
         layout = {}
-        generate_pdf(state, sr, court_actors=court_actors, sponsor=sponsor, registry_total=len(rows), rebuilt_at=rebuilt_at, layout_metadata=layout)
+        output = generate_pdf(state, sr, court_actors=court_actors, sponsor=sponsor, registry_total=len(rows), rebuilt_at=rebuilt_at, layout_metadata=layout)
         cache[state] = {
             "input_hash": input_hash,
+            "pdf_sha256": sha256_file(output),
             "registry_total": len(rows),
             **layout,
             "rebuilt_at": rebuilt_at.isoformat(),

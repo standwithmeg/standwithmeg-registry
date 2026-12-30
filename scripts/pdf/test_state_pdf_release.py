@@ -149,6 +149,19 @@ class StatePdfReleaseTests(unittest.TestCase):
         notes = [c["note"] for page in pages for fragment in page for c in fragment["comments"]]
         self.assertEqual(_normalized(" ".join(notes)), _normalized(actor["comments"][0]["note"]))
 
+    def test_rebuilt_cover_uses_render_input_but_still_checks_content(self) -> None:
+        actor = {**_actor("Example Actor", []), "artwork_source": "rebuilt",
+                 "cover_html_sha256": "html", "artwork_sha256": "first"}
+        def digest(**changes):
+            return state_input_hash("KS", [], [{**actor, **changes}], "v1", "supabase")
+        self.assertEqual(digest(), digest(artwork_sha256="repainted"))
+        self.assertNotEqual(digest(), digest(cover_html_sha256="changed"))
+        self.assertNotEqual(digest(), digest(artwork_photo_sha256="new"))
+        self.assertNotEqual(digest(), digest(submission_count=4))
+        self.assertNotEqual(digest(), digest(comments=[{"note": "Revised"}]))
+        self.assertNotEqual(digest(artwork_source="published"),
+                            digest(artwork_source="published", artwork_sha256="different"))
+
     def test_artwork_changes_invalidate_cache_without_local_file_paths(self) -> None:
         actor = _actor("Example Actor", [])
         old = state_input_hash("KS", [], [{**actor, "artwork_sha256": "old"}], "v1", "supabase")

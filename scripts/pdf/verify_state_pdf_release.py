@@ -35,6 +35,7 @@ from generate_state_pdf import (  # noqa: E402
     normalize_report_location,
     pdf_template_version,
     report_location_name,
+    sha256_file,
     state_input_hash,
 )
 from lib_supabase_rows import (  # noqa: E402
@@ -294,6 +295,8 @@ def verify(expected_report_count: int | None = None, only_location: str | None =
         pdf_path = PUBLIC_STATE_REPORTS_DIR / f"{location}.pdf"
         if not pdf_path.exists():
             continue
+        if not cached.get("pdf_sha256") or cached["pdf_sha256"] != sha256_file(pdf_path):
+            failures.append(f"{location}: PDF bytes differ from the generated file")
         try:
             reader = PdfReader(str(pdf_path), strict=True)
         except Exception as exc:

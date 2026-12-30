@@ -83,7 +83,11 @@ def render_pending_covers(actors: list[dict], state: str) -> list[dict]:
                     suffix = {"image/png": ".png", "image/jpeg": ".jpg", "image/webp": ".webp"}[mime]
                     photo_path = Path(directory) / f"portrait-{index}{suffix}"
                     photo_path.write_bytes(body)
-                page.set_content(_cover_html(actor, state, pending, photo_path), wait_until="networkidle")
+                html = _cover_html(actor, state, pending, photo_path)
+                # Fingerprint the actual template inputs, including embedded portrait bytes.
+                # A second Chromium paint of the same HTML may produce different JPEG bytes.
+                actor["cover_html_sha256"] = hashlib.sha256(html.encode("utf-8")).hexdigest()
+                page.set_content(html, wait_until="networkidle")
                 # Playwright's animations="disabled" does not freeze SVG SMIL.
                 # Keep the website's waving flag at a fixed frame so identical
                 # rebuild inputs produce identical artwork/cache hashes.

@@ -84,6 +84,19 @@ class SubmissionModerationTests(unittest.TestCase):
         for decision in ["duplicate", "submitter_hidden"]:
             self.assertEqual(self.load_actors(source, reviews={"row-3": decision})["KS"][0]["submission_count"], 3)
 
+    def test_reviewed_role_beats_frequency_and_distinct_roles_are_preserved(self):
+        source = self.actors()
+        for actor, role in zip(source, ["Attorney (Mine)", "Attorney (Opposing)", "Judge", "Judge"]):
+            actor["role"] = role
+        self.assertEqual(self.load_actors(source)["KS"][0]["role"], "Attorney / Judge")
+        decision = {"canonical_name": "Example Judge", "canonical_role": "Therapist"}
+        actor = self.load_actors(source, aliases={"example judge|KS": decision})["KS"][0]
+        self.assertEqual((actor["role"], actor["count"]), ("Therapist / Counselor", 4))
+        self.assertEqual(rows._role_summary({"Attorney": 2, "Attorney / GAL / Child Representative": 1}),
+                         "Attorney / GAL / Child Representative")
+        self.assertEqual(rows._display_role("GAL / Child Representative / Attorney / GAL / Child Representative", {}),
+                         "Attorney / GAL / Child Representative")
+
     def test_actor_total_counts_each_family_once_across_repeat_submissions_and_roles(self):
         source = self.actors()
         source[3]["survey_submissions"]["email"] = source[0]["survey_submissions"]["email"]
