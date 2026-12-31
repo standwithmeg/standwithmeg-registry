@@ -32,17 +32,17 @@
   },
   "state_stats": {
     "state_abbr": "IA",
-    "state_family_count": 119,
+    "state_family_count": 120,
     "median_financial_loss": 175000,
     "median_burden_sample_size": 29,
     "median_months_lost": 20,
-    "pro_se_pct": 48.7,
+    "pro_se_pct": 48.3,
     "pro_se_count": 58,
     "source": "scripts/pdf/state_stats_for_share.py",
-    "movement_total": 6971,
-    "total_submissions": 119
+    "movement_total": 6978,
+    "total_submissions": 120
   },
-  "movement_total": 6971,
+  "movement_total": 6978,
   "supabase": {
     "report_count": 6,
     "actor_report_count": 6,
