@@ -651,6 +651,10 @@ def _edit_distance_lte(a: str, b: str, limit: int = 2) -> bool:
     return prev[-1] <= limit
 
 
+def allow_unconfirmed_spelling_expansion(actor_bucket_key: str | None) -> bool:
+    return not (actor_bucket_key or "").strip()
+
+
 def _likely_same_actor_name(candidate: Any, canonical: Any) -> bool:
     candidate_tokens = _name_tokens_for_actor_match(candidate)
     canonical_tokens = _name_tokens_for_actor_match(canonical)
@@ -836,7 +840,7 @@ def resolve_actor(
     # inherit each other's public notes.
     canonical_for_match = (head or {}).get(block["name_column"]) or name_search
     canonical_tokens = _name_tokens_for_actor_match(canonical_for_match)
-    if canonical_tokens:
+    if canonical_tokens and allow_unconfirmed_spelling_expansion(actor_bucket_key):
         surname = canonical_tokens[-1]
         surname_filters = [f"{block['name_column']}=ilike.*{surname}*"]
         if state_abbr:
@@ -1040,6 +1044,10 @@ def resolve_public_family_count_via_api(
       2. loose-name-key equality with display_name.
       3. loose-name-key equality with the manifest bucket-key prefix.
     """
+    # Scheduled builds already carry the current, moderated PDF snapshot.
+    # The legacy public endpoint is absent on the primary site.
+    if PUBLIC_ACTORS_CACHE_FILE is not None and PUBLIC_ACTORS_CACHE_FILE.exists():
+        return None, None
     actors = _fetch_public_actors_for_state(state_abbr)
     if not actors:
         return None, f"public_family_count_api: no actors returned for state={state_abbr!r}"
@@ -1717,7 +1725,9 @@ def write_spec(base: Path, resolved: Resolved, args: argparse.Namespace) -> Path
                 first_name_key
                 and display_first_key.startswith(f"{first_name_key} ")
             )
-            if not first_name or display_has_more_given_names:
+            pinned_name = args.actor_bucket_key and args.actor_bucket_key == _actor_bucket_key_with_location(
+                args.display_name, "", args.state_abbr)
+            if not first_name or display_has_more_given_names or (pinned_name and display_first_key != first_name_key):
                 title = title or display_title
                 first_name = display_first
                 last_name = display_last
@@ -1930,6 +1940,12 @@ def get_observed_columns() -> dict[str, list[str]]:
     return {}
 
 
+def verified_public_count(pdf_actor: dict | None) -> int | None:
+    """Only the independent, moderated count can authorize a public share."""
+    count = int((pdf_actor or {}).get("count") or 0)
+    return count if count >= 3 else None
+
+
 def main(argv: list[str]) -> int:
     p = argparse.ArgumentParser(description="Build a per-actor spec.json for the Court Actor Spotlight pack.")
     p.add_argument("--introspect", action="store_true", help="Dump live schema for the 5 tables to spotlight_columns_observed.json.")
@@ -2057,11 +2073,11 @@ def main(argv: list[str]) -> int:
                 })
             # An empty approved-comments list also supersedes the raw fallback.
             resolved.public_comments = pdf_comments
-        if not pdf_actor or int(pdf_actor.get("count") or 0) < 3:
+        family_count = verified_public_count(pdf_actor)
+        if family_count is None:
             print("No verified public actor for this build", file=sys.stderr)
             return 1
         # An old slide, report volume or stale API must never override a recount.
-        family_count = int(pdf_actor["count"])
         resolved.public_family_count = family_count
         resolved.public_family_count_source = "independent_reporters"
         resolved.report_count = family_count

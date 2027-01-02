@@ -11,6 +11,7 @@ import unittest
 from datetime import datetime, timezone
 from pathlib import Path
 from unittest.mock import patch
+from urllib.error import HTTPError
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
@@ -25,7 +26,7 @@ from generate_state_pdf import (
     state_input_hash,
     _paginate_measured_actors,
 )
-from actor_slides import _match_actor, _attach_slide, _merge_manifests, _slide_count_matches
+from actor_slides import _download, _match_actor, _attach_slide, _merge_manifests, _slide_count_matches
 from actor_cover_renderer import _cover_html
 import verify_state_pdf_release as release
 from verify_state_pdf_release import _actor_heading_present, _cover_failures, _fragment_present
@@ -365,6 +366,29 @@ class StatePdfReleaseTests(unittest.TestCase):
             for index in range(len(original_comments))
         ]
         self.assertEqual(reconstructed, [_normalized(text) for text in original_comments])
+
+    def test_short_fractional_seconds_preserve_the_newest_utc_date(self) -> None:
+        for digits in ("1", "12", "123", "1234", "12345", "123456"):
+            rows = [_row("KS", "2026-12-18T12:00:00Z"), _row("KS", f"2026-12-21T23:28:31.{digits}-08:00")]
+            self.assertEqual(build_template_context("KS", rows)["data_as_of_date"], "December 22, 2026")
+
+    @patch("actor_slides.time.sleep")
+    @patch("actor_slides.urlopen")
+    def test_retries_interrupted_asset_reads_but_keeps_permanent_failures(self, fetch, sleep) -> None:
+        response = fetch.return_value.__enter__.return_value
+        response.read.side_effect = [TimeoutError(), b"complete"]
+        response.headers = {"Content-Type": "image/png"}
+        self.assertEqual(_download("/example"), (b"complete", "image/png"))
+        self.assertEqual(fetch.call_count, 2)
+        sleep.assert_called_once()
+        fetch.side_effect = HTTPError("example", 404, "missing", {}, None)
+        with self.assertRaises(HTTPError):
+            _download("/example")
+        self.assertEqual(fetch.call_count, 3)
+        fetch.side_effect = TimeoutError()
+        with self.assertRaises(TimeoutError):
+            _download("/example")
+        self.assertEqual(fetch.call_count, 6)
 
     def test_data_as_of_uses_latest_source_submission(self) -> None:
         rows = [

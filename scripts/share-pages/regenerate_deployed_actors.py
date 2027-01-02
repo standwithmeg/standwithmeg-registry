@@ -179,7 +179,7 @@ def meg_intro_path(state_abbr: str) -> Path:
     return MEG_INTRO_DIR / f"meg_intro_{state_abbr.lower()}.jpg"
 
 
-def actor_name_key(name: Any) -> str:
+def actor_name_key(name: Any, *, legacy: bool = False) -> str:
     text = unicodedata.normalize("NFKD", str(name or "").lower())
     text = "".join(ch for ch in text if not unicodedata.combining(ch))
     text = re.sub(r"[.,'\"`´‘’]", " ", text)
@@ -192,7 +192,7 @@ def actor_name_key(name: Any) -> str:
     if len(tokens) >= 2:
         tokens[0] = GIVEN_NAME_ALIASES.get(tokens[0], tokens[0])
     return " ".join(
-        re.sub(r"([a-z])\1+", r"\1", token) if len(token) >= 5 else token
+        re.sub(r"([a-z])\1+" if legacy else r"([a-z])\1{2,}", r"\1", token) if len(token) >= 5 else token
         for token in tokens
     )
 
@@ -201,6 +201,25 @@ def spotlight_slug(name: Any) -> str:
     text = unicodedata.normalize("NFKD", str(name or ""))
     text = text.encode("ascii", "ignore").decode("ascii").lower()
     return re.sub(r"^_+|_+$", "", re.sub(r"[^a-z0-9]+", "_", text))
+
+
+def verified_label(entry: dict, label: str, actors_by_state: dict) -> str:
+    """Repair a stale display spelling only when both folder and bucket agree."""
+    state = str(entry.get("state_abbr") or "").upper()
+    bucket = entry.get("actor_bucket_key")
+    if not bucket or bucket == f"{actor_name_key(label)}|{state}":
+        return label
+    # Only correct the former double-letter collapse. Other name changes
+    # need review before applying a different person's name to a portrait.
+    if bucket != f"{actor_name_key(label, legacy=True)}|{state}" or public_actor_for_entry(actors_by_state, state, label):
+        return label
+    matches = []
+    for actor in actors_by_state.get(state) or []:
+        name = str(actor.get("name") or "").strip()
+        if (name and int(actor.get("count") or 0) >= 3 and spotlight_slug(name) == entry.get("slug")
+                and f"{actor_name_key(name)}|{state}" == bucket):
+            matches.append(name)
+    return matches[0] if len(matches) == 1 else label
 
 
 def public_actor_for_entry(public_actors_by_state: dict[str, Any], state_abbr: str, display_name: str) -> dict[str, Any] | None:
@@ -236,6 +255,7 @@ def actor_input_hash(
     state_abbr = str(entry["state_abbr"]).upper()
     actor = (deployed_spec or {}).get("actor") or {}
     label = str(entry.get("display_name") or actor.get("display_name") or entry.get("canonical_name") or slug)
+    label = verified_label(entry, label, public_actors_by_state)
     photo_path = PUBLIC_ACTORS_DIR / state_abbr.lower() / slug / "image_1080.png"
     public_actor = public_actor_for_entry(public_actors_by_state, state_abbr, label)
     public_payload = public_actor if public_actor is not None else {
@@ -473,7 +493,8 @@ def public_actor_entries(
                 continue
             actor_bucket_key = f"{name_key}|{state}"
             state_slug = f"{state}/{slug}"
-            if state_slug in existing_state_slugs or actor_bucket_key in existing_bucket_keys:
+            legacy_bucket = f"{actor_name_key(display_name, legacy=True)}|{state}"
+            if state_slug in existing_state_slugs or {actor_bucket_key, legacy_bucket} & existing_bucket_keys:
                 continue
             state_lower = state.lower()
             out.append({
@@ -689,6 +710,7 @@ def main(argv: list[str]) -> int:
             or (bool(entry.get("share_url")) and not share_path.exists())
         )
         label = str(entry.get("display_name") or actor.get("display_name") or entry.get("canonical_name") or slug)
+        label = verified_label(entry, label, public_actors_by_state)
         public_actor = public_actor_for_entry(public_actors_by_state, state_abbr, label)
         if not public_actor or int(public_actor.get("count") or 0) < 3:
             print("Skipping unverified historical folder, no current independent count")

@@ -12,6 +12,7 @@ import os
 import re
 import unicodedata
 from collections import Counter, defaultdict
+from datetime import datetime, timezone
 from functools import lru_cache
 from pathlib import Path
 from typing import Any
@@ -920,15 +921,22 @@ _LEGACY_COLS = (
 )
 
 
+def parse_submission_time(iso) -> datetime:
+    """Support variable Postgres fractional seconds on Python 3.9 and newer."""
+    stamp = str(iso).strip().replace("Z", "+00:00")
+    stamp = re.sub(r"(?<=\d:\d\d:\d\d)\.(\d{1,5})(?=[+-]|$)",
+                   lambda m: "." + m.group(1).ljust(6, "0"), stamp)
+    value = datetime.fromisoformat(stamp)
+    return value if value.tzinfo else value.replace(tzinfo=timezone.utc)
+
+
 def _iso_epoch(iso) -> int:
     """Parse an ISO timestamp to a sortable int (seconds). 0 for None/invalid.
     Used only for dedup tiebreak ordering (newest wins)."""
     if not iso:
         return 0
     try:
-        from datetime import datetime
-        s = str(iso).replace("Z", "+00:00")
-        return int(datetime.fromisoformat(s).timestamp())
+        return int(parse_submission_time(iso).timestamp())
     except Exception:
         return 0
 
