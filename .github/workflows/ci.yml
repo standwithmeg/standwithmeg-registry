@@ -41,7 +41,10 @@ jobs:
         run: python scripts/share-pages/test_photo_preservation.py
 
       - name: Verify share quote consistency gate
-        run: python scripts/share-pages/test_share_consistency.py
+        run: |
+          python scripts/share-pages/test_share_consistency.py
+          python scripts/share-pages/test_actor_identity_overrides.py
+          python scripts/share-pages/test_public_family_count_resolution.py
 
       - name: Run PDF pagination and threshold regressions
         run: python -m unittest scripts/ci/test_should_run_regeneration.py scripts/pdf/test_state_pdf_release.py scripts/pdf/test_submission_moderation.py

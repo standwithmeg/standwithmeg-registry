@@ -17,6 +17,7 @@ from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
 
 from actor_slides import attach_actor_slides, load_slide_manifest
+from lib_supabase_rows import parse_submission_time
 
 import openpyxl
 from jinja2 import Environment, FileSystemLoader
@@ -1045,11 +1046,9 @@ def _data_as_of_date(rows: list, fallback: datetime | None = None) -> str:
         if not raw:
             continue
         try:
-            parsed = datetime.fromisoformat(raw.replace("Z", "+00:00"))
+            parsed = parse_submission_time(raw)
         except ValueError:
             continue
-        if parsed.tzinfo is None:
-            parsed = parsed.replace(tzinfo=timezone.utc)
         parsed = parsed.astimezone(timezone.utc)
         if newest is None or parsed > newest:
             newest = parsed

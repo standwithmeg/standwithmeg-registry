@@ -48,6 +48,19 @@ def test_explicit_bucket_key_disables_unconfirmed_spelling_expansion() -> None:
     assert spotlight_build.allow_unconfirmed_spelling_expansion("michelle bell|CA") is False
 
 
+def test_scheduled_label_requires_exact_bucket_folder_and_public_name() -> None:
+    entry = {"state_abbr": "CA", "actor_bucket_key": "michele bell|CA", "slug": "michele_bell"}
+    verified = {"CA": [{"name": "Michele Bell", "count": 5}]}
+    stale = "Michelle Bell"
+    assert regenerate.public_actor_for_entry(verified, "CA", stale) is None
+    assert regenerate.verified_label(entry, stale, verified) == "Michele Bell"
+    assert regenerate.verified_label(entry, "Other Bell", verified) == "Other Bell"
+    for change in ({"slug": "michelle_bell"}, {"actor_bucket_key": "michelle bell|CA"}, {"state_abbr": "WA"}):
+        assert regenerate.verified_label({**entry, **change}, stale, verified) == stale
+    verified["CA"][0]["count"] = 2
+    assert regenerate.verified_label(entry, stale, verified) == stale
+
+
 def test_cover_count_prefers_public_family_count_over_report_counts() -> None:
     # Regression: cover showed 7 (report/mention) while public API said 5.
     spec = {

@@ -9,9 +9,11 @@ import base64
 import hashlib
 import json
 import re
+import time
+from http.client import IncompleteRead
 from concurrent.futures import ThreadPoolExecutor
 from email.utils import parsedate_to_datetime
-from urllib.error import HTTPError
+from urllib.error import HTTPError, URLError
 from urllib.parse import urlsplit
 from urllib.request import Request, urlopen
 
@@ -25,11 +27,19 @@ MAX_ASSET_BYTES = 12 * 1024 * 1024
 
 def _download(path: str, *, origin: str = PUBLIC_ORIGIN, headers: dict | None = None) -> tuple[bytes, str]:
     request = Request(origin + path, headers={"Cache-Control": "no-cache", **(headers or {})})
-    with urlopen(request, timeout=45) as response:
-        body = response.read(MAX_ASSET_BYTES + 1)
-        if len(body) > MAX_ASSET_BYTES:
-            raise ValueError(f"Actor asset exceeds size limit: {path}")
-        return body, response.headers.get("Content-Type", "").split(";")[0]
+    for attempt in range(3):
+        try:
+            with urlopen(request, timeout=45) as response:
+                body = response.read(MAX_ASSET_BYTES + 1)
+                if len(body) > MAX_ASSET_BYTES:
+                    raise ValueError(f"Actor asset exceeds size limit: {path}")
+                return body, response.headers.get("Content-Type", "").split(";")[0]
+        except (URLError, TimeoutError, ConnectionError, IncompleteRead) as error:
+            if isinstance(error, HTTPError) and error.code not in (408, 429, 500, 502, 503, 504):
+                raise
+            if attempt == 2:
+                raise
+            time.sleep(2 ** attempt)
 
 
 def load_slide_manifest() -> list[dict]:
